@@ -1,0 +1,393 @@
+/* The Bench: Workbench instrumentation, power units & radio physics */
+
+.bench-header {
+  border-bottom: 1px solid var(--line);
+  background: #f0ecdff7;
+}
+
+.bench-hero {
+  padding-top: 60px;
+  padding-bottom: 50px;
+  border-bottom: 1px solid var(--line);
+}
+
+.bench-hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font: 8px var(--mono);
+  letter-spacing: 1.2px;
+  color: #727c5e;
+  margin-bottom: 20px;
+}
+
+.bench-hero-tag .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #8b9973;
+}
+
+.bench-hero h1 {
+  font-size: clamp(48px, 6vw, 84px);
+  line-height: .96;
+  letter-spacing: -2px;
+  margin-bottom: 24px;
+}
+
+.bench-hero-lead {
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 680px;
+  color: #555d47;
+}
+
+.bench-nav-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px dashed #cad2b9;
+}
+
+.bench-nav-pill {
+  font: 8px var(--mono);
+  letter-spacing: .8px;
+  padding: 8px 14px;
+  border: 1px solid #b2bc9d;
+  background: #e7e2d0;
+  color: #535e40;
+  transition: all .2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bench-nav-pill:hover {
+  background: #535e40;
+  color: #f6f1e2;
+  border-color: #535e40;
+}
+
+/* Power & Gear Section */
+.power-schematic-card {
+  margin-top: 36px;
+  border: 1px solid #c2caa9;
+  background: #eae5d4;
+  padding: 28px;
+  position: relative;
+}
+
+.power-flow-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.power-stage-box {
+  border: 1px solid #c0cab0;
+  background: #f4f0e2;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.power-stage-box .stage-num {
+  font: 7px var(--mono);
+  letter-spacing: 1px;
+  color: #8c9878;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.power-stage-box h3 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: #404834;
+}
+
+.power-stage-box p {
+  font-size: 12px;
+  line-height: 1.85;
+  color: #626955;
+}
+
+.power-stage-specs {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px dashed #d1d8c2;
+  font: 8px var(--mono);
+  color: #727e5e;
+  line-height: 1.7;
+}
+
+.power-stage-specs strong {
+  color: #434c35;
+}
+
+/* Image Placeholder Box */
+.image-placeholder-card {
+  margin-top: 28px;
+  border: 2px dashed #b7c1a0;
+  background: #e3ded0;
+  padding: 34px 24px;
+  text-align: center;
+  position: relative;
+}
+
+.image-placeholder-card .blueprint-icon {
+  width: 44px;
+  height: 44px;
+  margin: 0 auto 14px;
+  color: #7a8867;
+}
+
+.image-placeholder-card h4 {
+  font: 600 20px var(--serif);
+  color: #4e573e;
+  margin-bottom: 6px;
+}
+
+.image-placeholder-card p {
+  font: 8px var(--mono);
+  letter-spacing: .5px;
+  color: #7a836a;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+/* Why Vintage Radios Section */
+.why-radios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 28px;
+  margin-top: 36px;
+}
+
+.why-radio-card {
+  border: 1px solid #c5cdb2;
+  background: #f2eee0;
+  padding: 26px;
+  transition: transform .2s ease;
+}
+
+.why-radio-card:hover {
+  transform: translateY(-3px);
+}
+
+.why-radio-card .badge {
+  font: 7px var(--mono);
+  letter-spacing: .9px;
+  color: #8a9675;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.why-radio-card h3 {
+  font-size: 26px;
+  line-height: 1.1;
+  color: #414a34;
+  margin-bottom: 14px;
+}
+
+.why-radio-card p {
+  font-size: 12px;
+  line-height: 1.9;
+  color: #5d6550;
+}
+
+/* What is MW and SW Section */
+.spectrum-container {
+  margin-top: 36px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+@media (max-width: 820px) {
+  .spectrum-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.spectrum-card {
+  border: 1px solid #c2caa9;
+  background: #ebe6d5;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.spectrum-header {
+  border-bottom: 1px solid #cbd3b9;
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+}
+
+.spectrum-tag {
+  font: 8px var(--mono);
+  letter-spacing: 1px;
+  color: #828f6e;
+}
+
+.spectrum-header h3 {
+  font-size: 34px;
+  color: #3f4733;
+  margin-top: 6px;
+}
+
+.spectrum-metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 18px;
+  padding: 12px;
+  background: #e2dcc8;
+  border: 1px solid #ccd4ba;
+}
+
+.metric-item span {
+  display: block;
+  font: 7px var(--mono);
+  color: #808c6a;
+}
+
+.metric-item strong {
+  display: block;
+  font: 11px var(--mono);
+  color: #3b422f;
+  margin-top: 2px;
+}
+
+.spectrum-body p {
+  font-size: 12px;
+  line-height: 1.9;
+  color: #565e49;
+  margin-bottom: 14px;
+}
+
+.spectrum-footer-note {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px dashed #cfd7be;
+  font: 8px var(--mono);
+  color: #6d775a;
+  line-height: 1.6;
+}
+
+/* Radio Dossiers on the Bench */
+.radio-dossier-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.radio-dossier-card {
+  border: 1px solid #bcc6a4;
+  background: #f4efe2;
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .radio-dossier-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+.dossier-photos {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dossier-photo-plate {
+  margin: 0;
+  border: 1px solid #c6ceb2;
+  background: #ebe5d3;
+  padding: 10px;
+}
+
+.dossier-photo-plate img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+
+.dossier-photo-plate figcaption {
+  font: 8px var(--mono);
+  color: #6a7457;
+  padding: 10px 4px 4px;
+  line-height: 1.6;
+}
+
+.dossier-info .eyebrow {
+  font-size: 8px;
+  letter-spacing: .8px;
+  color: #7b8867;
+}
+
+.dossier-info h2 {
+  font-size: 42px;
+  line-height: 1.05;
+  margin: 8px 0 14px;
+  color: #3b4231;
+}
+
+.dossier-status-alert {
+  padding: 14px 18px;
+  background: #eae4d0;
+  border-left: 3px solid #8e9a74;
+  margin-bottom: 20px;
+  font-size: 12px;
+  line-height: 1.8;
+  color: #4b543c;
+}
+
+.dossier-status-alert strong {
+  font: 8px var(--mono);
+  letter-spacing: .7px;
+  display: block;
+  margin-bottom: 4px;
+  color: #707e5b;
+}
+
+.dossier-specs-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 22px 0;
+  font: 11px var(--mono);
+}
+
+.dossier-specs-table tr {
+  border-bottom: 1px dashed #cfd7be;
+}
+
+.dossier-specs-table td {
+  padding: 8px 6px;
+  color: #444c37;
+}
+
+.dossier-specs-table td:first-child {
+  font: 7px var(--mono);
+  color: #818e6c;
+  letter-spacing: .5px;
+  width: 130px;
+}
+
+.dossier-notes-list {
+  margin: 18px 0 0;
+  padding-left: 20px;
+  font-size: 12px;
+  line-height: 1.9;
+  color: #555d47;
+}
