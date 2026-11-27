@@ -50,7 +50,7 @@ document.querySelector('#app').innerHTML = `
       </div>
       <a href="/bench.html" class="mobile-bench-link">
         <span class="mobile-bench-title">The Bench Dossier <span>↗</span></span>
-        <span class="mobile-bench-desc">19V DC supply, Series Tester Board & superhet teardowns</span>
+        <span class="mobile-bench-desc">19V 2A DC supply, Series Tester Board & superhet teardowns</span>
       </a>
     </div>
     <div class="mobile-nav-kicker">NOTEBOOK SECTIONS</div>

@@ -154,8 +154,8 @@ export const journey = [
     date: '2024 — PRESENT',
     type: 'APPARATUS',
     title: 'Workbench Power & Diagnostic Instrumentation',
-    place: 'Salvaged 19V Eliminator PSU & LM2596 Buck Regulation',
-    description: 'Rebuilding a salvaged car cassette battery eliminator into a dedicated 19V DC bench power unit. Regulating precision voltages with LM2596 step-down modules for delicate Germanium transistor biasing.',
+    place: 'Salvaged 19V 2A Eliminator PSU & LM2596 Buck Regulation',
+    description: 'Rebuilding a salvaged car cassette battery eliminator into a dedicated 19V 2A DC bench power unit. Regulating precision voltages with LM2596 step-down modules for delicate Germanium transistor biasing.',
   },
   {
     date: '2024 — PRESENT',
@@ -223,12 +223,12 @@ export const benchGallery = [
 export const benchEquipment = [
   {
     id: 'psu-19v',
-    title: 'Salvaged 19V Bench Power Unit',
+    title: 'Salvaged 19V 2A Bench Power Unit',
     category: 'BENCH POWER SUPPLY',
     origin: 'Car Cassette Battery Eliminator (Scrap Salvage)',
-    specs: 'Input: 230V AC Mains · Output: 19.0V DC (Tested Stable)',
-    description: 'Rescued from a scrap market junk bin, cleaned, recapped, and rebuilt into the primary power rail for the RetroForge bench. Supplies clean 19V DC to feed secondary regulators and test loads.',
-    status: 'Repaired & In Active Service',
+    specs: 'Input: 230V AC Mains · Output: 19.0V DC @ 2.0 Amps (Tested Stable)',
+    description: 'Rescued from a scrap market junk bin, cleaned, recapped, and rebuilt into the primary power rail for the RetroForge bench. Supplies clean 19V 2A DC to feed secondary regulators and test loads.',
+    status: 'Repaired & In Active Service (2A Continuous)',
   },
   {
     id: 'lm2596-buck',
