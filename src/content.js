@@ -157,6 +157,13 @@ export const journey = [
     place: 'Salvaged 19V Eliminator PSU & LM2596 Buck Regulation',
     description: 'Rebuilding a salvaged car cassette battery eliminator into a dedicated 19V DC bench power unit. Regulating precision voltages with LM2596 step-down modules for delicate Germanium transistor biasing.',
   },
+  {
+    date: '2024 — PRESENT',
+    type: 'APPARATUS',
+    title: 'Series Tester Board (Dim Bulb Limiter) Build',
+    place: 'Mains Safety Apparatus & Non-Destructive Fault Testing',
+    description: 'Designing and fabricating a dedicated wooden series test lamp board with tungsten filament bulb sockets and bypass switching. Essential protection preventing catastrophic shorts when firing up newly acquired vintage radios.',
+  },
 ];
 
 export const hobbies = [
@@ -231,6 +238,15 @@ export const benchEquipment = [
     specs: 'Input: 19V DC · Output: 1.25V – 18V Variable · 3A Peak',
     description: 'Steps down the 19V supply to target voltages required by vintage sets: 6.0V DC for the Murphy Mini Master 4, 9V DC for portable superhets, and low-voltage bias rails for Germanium stages.',
     status: 'Calibrated & In Active Service',
+  },
+  {
+    id: 'series-tester',
+    title: 'Series Tester Board (Dim Bulb Limiter)',
+    category: 'MAINS SAFETY & CURRENT LIMITING',
+    origin: 'Custom Hardwood Fabricated Bench Unit',
+    specs: '230V AC Mains · Tungsten Filament Bulbs (40W/60W/100W) · Shuttered Output Socket · Safe Bypass Switch',
+    description: 'A life-saving workbench apparatus that limits catastrophic fault current when powering unknown or repaired vintage radios. Prevents blown transformer windings, destroyed components, and fires.',
+    status: 'Fabrication & Video Build in Documentation',
   },
   {
     id: 'rf-tools',

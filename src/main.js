@@ -29,17 +29,31 @@ document.querySelector('#app').innerHTML = `
       <span>retroforge<small>THE NOTEBOOK OF ${profile.name.toUpperCase()}</small></span>
     </a>
     <nav class="desktop-nav" aria-label="Main navigation">
-      <a href="/bench.html">The Bench</a>
       <a href="#about">About</a>
       <a href="#work">Projects</a>
       <a href="#journey">Work & study</a>
       <a href="#off-duty">Field notes</a>
     </nav>
+    <a href="/bench.html" class="nav-bench-pill" aria-label="Open The Bench dossier">
+      <span class="bench-pill-dot" aria-hidden="true"></span>
+      <span class="bench-pill-label">THE BENCH</span>
+      <span class="bench-pill-tag">DOSSIER ↗</span>
+    </a>
     <a href="#contact" class="nav-contact">Contact / Intake <span>05</span></a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">Menu</button>
   </header>
   <nav class="mobile-nav" aria-label="Mobile navigation" inert>
-    <a href="/bench.html">The Bench <span>★</span></a>
+    <div class="mobile-bench-panel">
+      <div class="mobile-bench-badge">
+        <span class="bench-pill-dot" aria-hidden="true"></span>
+        <span>LABORATORY & INSTRUMENTATION</span>
+      </div>
+      <a href="/bench.html" class="mobile-bench-link">
+        <span class="mobile-bench-title">The Bench Dossier <span>↗</span></span>
+        <span class="mobile-bench-desc">19V DC supply, Series Tester Board & superhet teardowns</span>
+      </a>
+    </div>
+    <div class="mobile-nav-kicker">NOTEBOOK SECTIONS</div>
     <a href="#about">About <span>01</span></a>
     <a href="#work">Projects <span>02</span></a>
     <a href="#journey">Work & study <span>03</span></a>
@@ -125,7 +139,7 @@ document.querySelector('#app').innerHTML = `
       <div class="section-kicker"><span>02 / APPARATUS & TEARDOWNS</span><span>VINTAGE RADIOS ON THE BENCH</span></div>
       <div class="section-heading">
         <h2 id="work-title"><span class="heading-line">On the bench.</span></h2>
-        <p class="section-aside">Three apparatus case studies.<br/>Visit <a href="/bench.html" class="text-link" style="border-bottom:1px solid #7c8965;font-weight:600">The Bench</a> for power supplies, MW/SW guides & workbench equipment.</p>
+        <p class="section-aside">Three apparatus case studies.<br/>Visit <a href="/bench.html" class="text-link" style="border-bottom:1px solid #7c8965;font-weight:600">The Bench</a> for power supplies, Series Tester Board, MW/SW guides & workbench equipment.</p>
       </div>
       <div class="project-grid">
         ${projects.map(p => `
