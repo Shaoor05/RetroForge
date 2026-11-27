@@ -25,7 +25,7 @@ document.querySelector('#app').innerHTML = `
   <div class="reading-progress" aria-hidden="true"></div>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="RetroForge home">
-      <span class="brand-monogram">${profile.initials}</span>
+      <img src="/images/retroforge-logo.png" alt="RetroForge Lab Logo" class="brand-logo-img" />
       <span>retroforge<small>THE NOTEBOOK OF ${profile.name.toUpperCase()}</small></span>
     </a>
     <nav class="desktop-nav" aria-label="Main navigation">
@@ -254,7 +254,10 @@ document.querySelector('#app').innerHTML = `
     </section>
   </main>
   <footer class="site-footer">
-    <a class="footer-brand" href="#home">retroforge</a>
+    <a class="footer-brand" href="#home">
+      <img src="/images/retroforge-logo.png" alt="RetroForge Lab Logo" class="footer-logo-img" />
+      <span>retroforge</span>
+    </a>
     <span>${profile.name.toUpperCase()} / HARDWARE RESTORATION & LOGIC</span>
     <button class="motion-toggle" aria-pressed="${motionEnabled}" aria-label="${motionEnabled?'Pause':'Enable'} animations">MOTION: ${motionEnabled?'ON':'OFF'}</button>
     <a class="back-top" href="#home">BACK TO TOP</a>

@@ -13,7 +13,7 @@ import './bench.css';
 document.querySelector('#bench-app').innerHTML = `
   <header class="site-header bench-header">
     <a class="brand" href="/index.html" aria-label="RetroForge home">
-      <span class="brand-monogram">RF</span>
+      <img src="/images/retroforge-logo.png" alt="RetroForge Lab Logo" class="brand-logo-img" />
       <span>retroforge<small>THE BENCH DOSSIER // SHAOOR AHMAD</small></span>
     </a>
     <a href="/index.html" class="nav-back-notebook" title="Return to Main Notebook">
@@ -557,12 +557,12 @@ document.querySelector('#bench-app').innerHTML = `
 
           <div class="apparatus-summary">
             <div class="summary-media">
-              <img src="/images/philips-radio-teardown-open.jpg" alt="Philips 15A313L Teardown Open" loading="lazy" />
-              <div class="summary-media-tag">PLATE 05 // PHILIPS 15A313L SPLIT CHASSIS</div>
+              <img src="/images/philips-philetta-front.jpg" alt="Philips 15A313L Philetta Front Panel" loading="lazy" />
+              <div class="summary-media-tag">PLATE 05 // RESTORED FRONT PANEL</div>
             </div>
 
             <div class="summary-content">
-              <h3>Philips 15A313L Dual-Power Multi-Band Radio</h3>
+              <h3>Philips 15A313L Philetta Multi-Band Radio</h3>
               <p>
                 An early-1980s dual-power portable superhet receiver featuring an integrated 230V AC mains step-down transformer and internal DC battery bay, with an auxiliary IC daughterboard and multi-band RF front-end. Arrived dead on AC mains due to fractured secondary transformer leads at the casing hinge; running on battery produced severe audio "motorboating" oscillation. Both faults have been successfully resolved on the bench.
               </p>
@@ -644,12 +644,16 @@ document.querySelector('#bench-app').innerHTML = `
 
             <div class="expanded-photo-gallery">
               <figure class="expanded-photo-plate">
+                <img src="/images/philips-philetta-front.jpg" alt="Philips Philetta Front Panel" loading="lazy" />
+                <figcaption>PLATE 05: Restored Philips Philetta front panel with SW1/SW2/MW vertical scale, flywheel tuning dial, and aluminum carry handle.</figcaption>
+              </figure>
+              <figure class="expanded-photo-plate">
                 <img src="/images/philips-radio-teardown-open.jpg" alt="Philips 15A313L Teardown Open" loading="lazy" />
-                <figcaption>PLATE 05: Philips 15A313L split clamshell teardown showing rear mains transformer, battery bay, and front PCB assembly.</figcaption>
+                <figcaption>PLATE 06: Philips 15A313L split clamshell teardown showing rear mains transformer, battery bay, and front PCB assembly.</figcaption>
               </figure>
               <figure class="expanded-photo-plate">
                 <img src="/images/philips-radio-rf-pcb-detail.jpg" alt="Philips 15A313L PCB Detail" loading="lazy" />
-                <figcaption>PLATE 06: Detailed view of Philips 15A313L PCB showing ferrite rod aerial, local oscillator coils, ceramic filter, and audio daughterboard.</figcaption>
+                <figcaption>PLATE 07: Detailed view of Philips 15A313L PCB showing ferrite rod aerial, local oscillator coils, ceramic filter, and audio daughterboard.</figcaption>
               </figure>
             </div>
 
@@ -857,7 +861,10 @@ document.querySelector('#bench-app').innerHTML = `
   </main>
 
   <footer class="site-footer" style="padding:40px 72px 30px;background:#eeeadb">
-    <a class="footer-brand" href="/index.html">retroforge</a>
+    <a class="footer-brand" href="/index.html">
+      <img src="/images/retroforge-logo.png" alt="RetroForge Lab Logo" class="footer-logo-img" />
+      <span>retroforge</span>
+    </a>
     <span>SHAOOR AHMAD // ELECTRONICS & RADIO RESTORATION</span>
     <a class="back-top" href="#top">BACK TO TOP</a>
     <div class="demo-notice">

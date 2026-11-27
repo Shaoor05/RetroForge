@@ -64,15 +64,19 @@ export const projects = [
     id: 'philips',
     number: '02',
     code: 'RF-02',
-    title: 'Philips 15A313L Multi-Band Radio',
+    title: 'Philips 15A313L Philetta Multi-Band Radio',
     subtitle: '1982 portable dual-power superhet — repaired mains hinge fatigue & cured rail motorboating.',
     category: 'ANALOG / POWER & RF',
     year: 1982,
     decade: '1980s',
-    tags: ['Philips 15A313L', 'Mains Transformer', 'Audio Feedback', 'Teardown'],
+    tags: ['Philips Philetta', '15A313L', 'Mains Transformer', 'Audio Feedback', 'Teardown'],
     color: 'sand',
-    heroImage: '/images/philips-radio-teardown-open.jpg',
+    heroImage: '/images/philips-philetta-front.jpg',
     images: [
+      {
+        url: '/images/philips-philetta-front.jpg',
+        caption: 'Philips Philetta multi-band front panel showing speaker grille, vertical SW1/SW2/MW tuning scale, flywheel tuning knob, and original Philetta badge.',
+      },
       {
         url: '/images/philips-radio-teardown-open.jpg',
         caption: 'Philips 15A313L split clamshell teardown showing integrated mains transformer in rear casing, battery bay, and main RF/Audio PCB.',
