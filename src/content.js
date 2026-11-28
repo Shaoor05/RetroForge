@@ -11,7 +11,7 @@ export const profile = {
   intro: "I take apart things other people throw away — radios, phones, tape decks from the 1940s to the 2000s — and figure out what's inside them. This is my notebook: authentic superhet teardowns, salvaged bench power units, and lessons from the workbench.",
   about: "I'm an Electronics & Telecommunication engineering student at Vishwakarma Institute of Information Technology (VIIT), Pune (2023–present). Outside of coursework, I hunt through scrap markets and junkyards for discarded electronics, driven by curiosity about embedded hardware and circuit working principles, documenting it all on RetroForge.",
   philosophy: "I'm not an expert. I'm a few years into a hobby that started with curiosity about what's actually inside these things, and most of what I know I've learned from getting it wrong first. RetroForge is where I document that process — the repairs that worked, the ones that didn't, and the bench apparatus I build along the way.",
-  email: 'shaoorahmad25@gmail.com',
+  email: 'shaoor.retroforge@gmail.com',
   upiId: 'shaoor.retroforge@upi',
   github: '',
   linkedin: '',
