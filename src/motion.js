@@ -100,8 +100,8 @@ export function createMotion({ gsap, ScrollTrigger, isMotionEnabled, getInstrume
       draw(timeline, [...section.querySelectorAll('.journey-circuit path')], .48);
     }
     if (section.id === 'off-duty') {
-      timeline.fromTo('.hobby-card', { y: 48, rotation: index => ([-7, 6, -4, 5][index] ?? 0), opacity: 0 }, {
-        y: 0, rotation: index => ([-2, 1.4, -1, 1.8][index] ?? 0), opacity: 1,
+      timeline.fromTo('.hobby-card', { y: 48, rotation: index => [-7, 5, -4][index] || 0, opacity: 0 }, {
+        y: 0, rotation: index => [-2, 1.3, -1][index] || 0, opacity: 1,
         duration: 1, stagger: .12, ease: 'power3.out', clearProps: 'transform,opacity',
       }, .22);
       rise(timeline, section.querySelectorAll('.section-aside'), .4);

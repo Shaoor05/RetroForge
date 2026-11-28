@@ -219,12 +219,6 @@ export const hobbies = [
     label: 'MAGNETIC AUDIO / REEL & CASSETTE',
     text: 'Cracking open inductive cassette adapters and servicing mechanical tape transports. Rebuilding broken strain reliefs, rewiring inductive heads, and keeping analog audio gear alive.',
   },
-  {
-    id: 'mountain',
-    title: 'On lifted pads & heat',
-    label: 'FIELD NOTE / DESOLDERING LESSONS',
-    text: 'Spent two hours lifting a pad clean off a 1990s PCB trying to remove a capacitor with too much heat. Switched to quality copper wick and flux. Every mistake is documented so it doesn\'t happen twice.',
-  },
 ];
 
 export const benchGallery = [

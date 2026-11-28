@@ -600,20 +600,8 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   margin-top: 4px;
 }
 
-.hobby-card:nth-child(4) {
-  transform: rotate(1.4deg);
-  margin-top: 8px;
-}
-
 .hobby-card.expanded .hobby-note {
   max-height: 260px;
-}
-
-@media (min-width: 992px) {
-  .hobby-grid {
-    grid-template-columns: repeat(4, 1fr) !important;
-    gap: 20px !important;
-  }
 }
 
 
