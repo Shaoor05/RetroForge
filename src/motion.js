@@ -167,7 +167,7 @@ export function createMotion({ gsap, ScrollTrigger, isMotionEnabled, getInstrume
     introTimeline
       .fromTo('.hero-line .line-inner', { yPercent: 110 }, { yPercent: 0, duration: 1.1, stagger: .12, ease: 'power3.out', clearProps: 'transform' }, 0)
       .fromTo('.hero-intro', { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: .6, clearProps: 'transform,opacity' }, .08)
-      .fromTo('.hero-description,.hero-actions,.hero-footnote', { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: .7, stagger: .09, clearProps: 'transform,opacity' }, .32)
+      .fromTo('.hero-clarity-card,.hero-description,.hero-actions,.hero-footnote', { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: .7, stagger: .09, clearProps: 'transform,opacity' }, .32)
       .fromTo('.instrument-column', { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: .8, ease: 'power3.out', clearProps: 'transform,opacity' }, .1)
       .fromTo('.workbench-underline path', { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: .85, ease: 'power2.inOut', clearProps: 'strokeDasharray,strokeDashoffset' }, .8)
       .call(() => getInstrument()?.enter(), null, .12);

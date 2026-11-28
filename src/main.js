@@ -34,10 +34,15 @@ document.querySelector('#app').innerHTML = `
       <a href="#journey">Work & study</a>
       <a href="#off-duty">Field notes</a>
     </nav>
-    <a href="/bench.html" class="nav-bench-pill" aria-label="Open The Bench dossier">
+    <a href="/bench.html" class="nav-bench-pill" aria-label="Open The Bench Laboratory Dossier">
+      <span class="bench-pill-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+        </svg>
+      </span>
       <span class="bench-pill-dot" aria-hidden="true"></span>
-      <span class="bench-pill-label">THE BENCH</span>
-      <span class="bench-pill-tag">DOSSIER ↗</span>
+      <span class="bench-pill-label">THE BENCH LAB</span>
+      <span class="bench-pill-tag">19V PSU & RADIOS ↗</span>
     </a>
     <a href="#contact" class="nav-contact">Contact / Intake <span>05</span></a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">Menu</button>
@@ -63,12 +68,44 @@ document.querySelector('#app').innerHTML = `
   <main>
     <section class="hero section-shell" id="home" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <div class="eyebrow hero-intro">${profile.name.toUpperCase()} <span class="intro-dash">/</span> ${profile.role.toUpperCase()}</div>
+        <div class="eyebrow hero-intro">
+          <span class="hero-live-badge"><span class="badge-dot"></span>INDEPENDENT HARDWARE & RADIO LAB</span>
+          <span class="intro-dash">/</span>
+          <span>${profile.name.toUpperCase()}</span>
+        </div>
         <h1 id="hero-title"><span class="hero-line"><span class="line-inner">Built at</span></span><span class="hero-line hero-final-line"><span class="line-inner">the <span class="ink-word">workbench<span class="workbench-underline" aria-hidden="true"><svg viewBox="0 0 480 24" preserveAspectRatio="none"><path pathLength="1" d="M3 13 C17 4 28 21 44 12 S71 4 88 12 S116 21 134 11 S160 5 179 13 S207 20 224 11 S252 4 270 12 S297 21 316 11 S343 5 362 13 S390 20 407 11 S436 5 452 12 S469 16 477 10"/></svg></span></span>.</span></span></h1>
+
+        <div class="hero-clarity-card">
+          <div class="clarity-header">
+            <span class="clarity-stamp">LAB DOSSIER // RF-2026</span>
+            <span class="clarity-loc">VIIT PUNE · HARDWARE RESTORATION</span>
+          </div>
+          <p class="clarity-lead">
+            <strong>RetroForge</strong> is the hands-on engineering bench of Shaoor Ahmad — dedicated to <strong>rescuing, diagnosing, and rebuilding vintage analog electronics</strong>: 1960s–70s superhet radios, salvaged 19V bench DC power units, cassette transports, and mains safety limiters.
+          </p>
+          <div class="clarity-pills">
+            <span class="clarity-pill">📻 Superhet Radios</span>
+            <span class="clarity-pill">⚡ 19V Bench Power Rebuilds</span>
+            <span class="clarity-pill">🛡️ Mains Safety Limiters</span>
+            <span class="clarity-pill">🔬 Analog Signal Diagnostics</span>
+          </div>
+        </div>
+
         <p class="hero-description">${profile.intro}</p>
         <div class="hero-actions">
-          <a class="button button-solid" href="#work">Explore the bench <span class="button-index">02</span></a>
-          <a class="text-link" href="#about">A bit about me</a>
+          <a class="button button-bench-hero" href="/bench.html" aria-label="Explore The Bench Laboratory Dossier">
+            <span class="bench-hero-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </span>
+            <span class="bench-hero-text">
+              <span class="bench-hero-eyebrow">ACTIVE LAB DOSSIER</span>
+              <span class="bench-hero-title">EXPLORE THE BENCH <span>➔</span></span>
+            </span>
+          </a>
+          <a class="button button-solid" href="#work">Explore Teardowns <span class="button-index">02</span></a>
+          <a class="text-link" href="#about">The Philosophy</a>
         </div>
         <div class="hero-footnote"><span class="folio-tab">RF / 01</span> VINTAGE RF · SUPERHET RESTORATION · APPARATUS TEARDOWNS</div>
       </div>

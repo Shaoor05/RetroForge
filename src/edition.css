@@ -5,31 +5,31 @@ h1,h2,h3{font-family:var(--serif);font-weight:600}
 h1{font-size:clamp(58px,6.35vw,96px);line-height:.99;letter-spacing:-2.3px}
 h2{font-size:clamp(48px,4.8vw,72px);line-height:1.05;letter-spacing:-1.5px}
 h2 em{font-style:normal;color:inherit;font-weight:600}
-p{color:var(--muted);line-height:1.9}
-.brand{font-weight:600;font-size:29px;gap:15px}
-.brand small{font-size:7px;letter-spacing:1.1px}
+p{color:var(--muted);font-size:16px;line-height:1.85}
+.brand{font-weight:600;font-size:30px;gap:15px}
+.brand small{font-size:9.5px;letter-spacing:1.2px}
 .brand-monogram{font:12px var(--mono);letter-spacing:-1px;border:1px solid #8c9479;outline:1px solid #a7ae921f;outline-offset:3px;width:35px;height:41px;display:grid;place-items:center;color:#677153}
-.nav-contact{border:0;border-bottom:1px solid #a3aa8d;border-radius:0;padding:10px 0;font-size:12px;gap:19px}
-.nav-contact span{font:8px var(--mono);color:#9a9d85}
+.nav-contact{border:0;border-bottom:1px solid #a3aa8d;border-radius:0;padding:10px 0;font-size:13.5px;gap:16px}
+.nav-contact span{font:10px var(--mono);color:#9a9d85}
 .nav-contact:hover{background:none;color:var(--rust)}
-.menu-toggle{font:10px var(--mono);padding:10px 0}
+.menu-toggle{font:11px var(--mono);padding:10px 0}
 .hero{min-height:716px}
-.hero-copy{padding-top:44px}
-.hero-intro{font-size:8px;letter-spacing:1.2px;margin-bottom:27px}
+.hero-copy{padding-top:40px}
+.hero-intro{font-size:11px;letter-spacing:1px;margin-bottom:22px}
 .hero-line{overflow:hidden;padding-bottom:5px}
 .line-inner,.heading-type{display:block;will-change:transform}
 .ink-word{color:var(--olive)}
-.hero-description{max-width:390px;font-size:13px;margin-top:27px;line-height:1.9}
-.hero-actions{margin-top:27px}
+.hero-description{max-width:500px;font-size:16px;margin-top:22px;line-height:1.85}
+.hero-actions{margin-top:28px;gap:22px;flex-wrap:wrap}
 .button{border-radius:0;letter-spacing:.2px}
-.button-solid{background:#5b634b;color:#f4f0e4;box-shadow:none;border:1px solid #48503c;padding:17px 21px}
+.button-solid{background:#5b634b;color:#f4f0e4;box-shadow:none;border:1px solid #48503c;padding:16px 22px;font-size:13px}
 .button-solid:hover{background:#4d563f;box-shadow:none}
-.button-index{font:8px var(--mono);padding-left:14px;border-left:1px solid #99a187}
-.text-link{border-bottom:1px solid #abae95;font-size:11px}
+.button-index{font:10px var(--mono);padding-left:14px;border-left:1px solid #99a187}
+.text-link{border-bottom:1px solid #abae95;font-size:13px}
 .text-link:hover{color:var(--rust)}
-.hero-footnote{font-size:8px;letter-spacing:.6px;gap:13px;margin-top:38px}
-.folio-tab{font:7px var(--mono);padding:6px 7px;border:1px solid #a8af9210;border-left:2px solid #8c9675;background:#dfe2cd70;color:#6c7756}
-.hero-bottom{font-size:7px;letter-spacing:.7px}
+.hero-footnote{font-size:11px;letter-spacing:.8px;gap:14px;margin-top:34px}
+.folio-tab{font:10px var(--mono);padding:6px 9px;border:1px solid #a8af9210;border-left:2px solid #8c9675;background:#dfe2cd70;color:#6c7756}
+.hero-bottom{font-size:11px;letter-spacing:.7px}
 .hero-bottom a span{font:8px var(--mono);border-left:1px solid #b0b69a;padding-left:15px}
 .instrument-meta{font-size:9px;letter-spacing:.7px}
 .instrument-stage{background:radial-gradient(ellipse at 50% 57%,#d9dec038,transparent 67%)}
@@ -390,69 +390,359 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   border-color: #466c46;
 }
 
-/* Distinct Bench Pill Button in Main Navigation */
+/* Distinct Bench Pill Button in Main Navigation - High Prominence & Tactile */
 .nav-bench-pill {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 6px 14px;
-  border: 1px solid #7c8a66;
-  background: #e4dfce;
-  border-radius: 3px;
-  color: #38422c;
+  gap: 10px;
+  padding: 8px 16px;
+  border: 1.5px solid #63714e;
+  background: linear-gradient(180deg, #ede7d6, #ded7c2);
+  border-radius: 4px;
+  color: #2e3820;
   font-family: var(--mono);
-  font-size: 11px;
-  letter-spacing: .5px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .6px;
   text-decoration: none;
   transition: all .25s ease;
-  box-shadow: 0 1px 3px rgba(60, 68, 48, 0.08);
+  box-shadow: 0 2px 5px rgba(50, 58, 38, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  position: relative;
+  overflow: hidden;
 }
 .nav-bench-pill:hover {
-  background: #505c3d;
-  color: #f7f4e6;
-  border-color: #3b452c;
-  transform: translateY(-1px);
-  box-shadow: 0 4px 10px rgba(55, 65, 45, 0.18);
+  background: linear-gradient(180deg, #4d593a, #3c462c);
+  color: #faf6ea;
+  border-color: #2c351f;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(45, 55, 35, 0.25);
 }
 .nav-bench-pill:active {
   transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(45, 55, 35, 0.2);
+}
+.bench-pill-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #b27533;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+.bench-pill-icon svg {
+  width: 17px;
+  height: 17px;
+  filter: drop-shadow(0 1px 2px rgba(178, 117, 51, 0.35));
+}
+.nav-bench-pill:hover .bench-pill-icon {
+  color: #f7ca68;
+  transform: scale(1.15) rotate(-6deg);
 }
 .bench-pill-dot {
-  width: 7px;
-  height: 7px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
-  background: #599b38;
-  box-shadow: 0 0 0 3px rgba(89, 155, 56, 0.25);
-  animation: bench-pulse 2.2s infinite ease-in-out;
+  background: #4ca626;
+  box-shadow: 0 0 0 3px rgba(76, 166, 38, 0.28);
+  animation: bench-pulse 2s infinite ease-in-out;
   flex-shrink: 0;
 }
 @keyframes bench-pulse {
-  0%, 100% { box-shadow: 0 0 0 2px rgba(89, 155, 56, 0.3); opacity: 0.9; }
-  50% { box-shadow: 0 0 0 5px rgba(89, 155, 56, 0.15); opacity: 1; }
+  0%, 100% { box-shadow: 0 0 0 2px rgba(76, 166, 38, 0.35); opacity: 0.9; }
+  50% { box-shadow: 0 0 0 6px rgba(76, 166, 38, 0.15); opacity: 1; }
 }
 .nav-bench-pill:hover .bench-pill-dot {
-  background: #9fe27a;
-  box-shadow: 0 0 0 4px rgba(159, 226, 122, 0.4);
+  background: #8bf05a;
+  box-shadow: 0 0 0 4px rgba(139, 240, 90, 0.45);
 }
 .bench-pill-label {
-  font-weight: 500;
-  font-size: 11px;
-  letter-spacing: .6px;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: .7px;
 }
 .bench-pill-tag {
-  font-size: 8px;
+  font-size: 9.5px;
   letter-spacing: .8px;
-  background: #cfd8bf;
-  color: #495438;
-  padding: 2px 6px;
-  border-radius: 2px;
-  font-weight: 600;
+  background: #cbceba;
+  color: #3e482f;
+  padding: 3px 7px;
+  border-radius: 3px;
+  font-weight: 700;
   transition: all .2s;
+  border: 1px solid rgba(75, 85, 60, 0.2);
 }
 .nav-bench-pill:hover .bench-pill-tag {
-  background: #657451;
-  color: #f7f4e6;
+  background: #6b7a54;
+  color: #fffef7;
+  border-color: rgba(255, 255, 255, 0.2);
 }
+
+/* Hero Live Eyebrow Badge */
+.hero-live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font: 11px var(--mono);
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #495438;
+  background: #ded7c2;
+  border: 1px solid #9aa585;
+  padding: 3px 9px;
+  border-radius: 2px;
+}
+.hero-live-badge .badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #4ca626;
+  box-shadow: 0 0 0 2px rgba(76, 166, 38, 0.35);
+  animation: bench-pulse 2s infinite ease-in-out;
+}
+
+/* Hero Clarity Card - First Impression Definition */
+.hero-clarity-card {
+  margin-top: 24px;
+  margin-bottom: 22px;
+  padding: 20px 24px 22px;
+  background: #e9e3d0;
+  border: 1.5px solid #8e9a78;
+  border-left: 5px solid #586544;
+  box-shadow: 2px 4px 10px rgba(50, 56, 40, 0.08), inset 0 0 0 1px #f5f0e1;
+  border-radius: 2px;
+}
+.clarity-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px dashed #bcc5a8;
+  margin-bottom: 14px;
+}
+.clarity-stamp {
+  font: 11px var(--mono);
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: #556240;
+}
+.clarity-loc {
+  font: 10.5px var(--mono);
+  letter-spacing: .8px;
+  color: #838e6e;
+}
+.clarity-lead {
+  font-size: 15.5px !important;
+  line-height: 1.75 !important;
+  color: #3b4330 !important;
+  margin: 0 0 16px 0 !important;
+}
+.clarity-lead strong {
+  color: #242c19;
+  font-weight: 600;
+}
+.clarity-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.clarity-pill {
+  font: 11px var(--mono);
+  font-weight: 500;
+  letter-spacing: .4px;
+  padding: 5px 10px;
+  background: #d8d1bc;
+  border: 1px solid #adb797;
+  color: #424c32;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+
+/* Big Hero Bench Button CTA */
+.button-bench-hero {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  padding: 13px 22px;
+  background: linear-gradient(180deg, #444f33, #353e27);
+  color: #f7f4e7 !important;
+  border: 1.5px solid #28301e;
+  border-radius: 3px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(40, 48, 30, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  transition: all .25s ease;
+  cursor: pointer;
+}
+.button-bench-hero:hover {
+  background: linear-gradient(180deg, #52603e, #3e482f);
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(40, 48, 30, 0.32);
+}
+.button-bench-hero:active {
+  transform: translateY(0);
+}
+.bench-hero-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background: #252b1b;
+  border: 1px solid #5a6645;
+  border-radius: 50%;
+  color: #f5b746;
+  flex-shrink: 0;
+  transition: transform .25s ease, color .25s ease;
+}
+.bench-hero-icon svg {
+  filter: drop-shadow(0 0 5px rgba(245, 183, 70, 0.5));
+}
+.button-bench-hero:hover .bench-hero-icon {
+  transform: scale(1.1) rotate(-8deg);
+  color: #ffd678;
+}
+.bench-hero-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 2px;
+}
+.bench-hero-eyebrow {
+  font: 9.5px var(--mono);
+  letter-spacing: 1.4px;
+  color: #afbaa0;
+  text-transform: uppercase;
+}
+.bench-hero-title {
+  font-family: var(--mono);
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: .8px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.bench-hero-title span {
+  color: #f5b746;
+  transition: transform .2s ease;
+}
+.button-bench-hero:hover .bench-hero-title span {
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   GLOBAL TYPOGRAPHY SCALE BOOST (Legibility & Hierarchy)
+   ========================================================================== */
+.desktop-nav {
+  font-size: 14px;
+  gap: 26px;
+}
+.desktop-nav a {
+  font-size: 14px;
+}
+.section-kicker {
+  font-size: 11.5px;
+  letter-spacing: 1.3px;
+}
+.section-aside {
+  font: 13px/1.8 var(--mono);
+  color: #798365;
+}
+.about-copy p {
+  font-size: 16px;
+  line-height: 1.85;
+}
+.about-lead {
+  font-size: 17px;
+}
+.skills span {
+  font: 12px var(--mono);
+  padding: 3px 0 6px;
+}
+.about-signature > span:first-child {
+  font: 14px var(--mono);
+}
+.about-signature > span:last-child {
+  font: 11px var(--mono);
+}
+.project-title {
+  font-size: 34px;
+}
+.project-info p {
+  font-size: 14.5px;
+  line-height: 1.8;
+  max-width: 360px;
+}
+.project-tags {
+  font-size: 11px;
+}
+.project-tags span {
+  font: 11px var(--mono);
+}
+.project-number {
+  font-size: 10px;
+}
+.visual-label {
+  font-size: 9.5px;
+}
+.journey-intro > p {
+  font-size: 15.5px;
+  max-width: 350px;
+}
+.timeline-item p {
+  font-size: 15px;
+  line-height: 1.85;
+  max-width: 540px;
+}
+.timeline h3 {
+  font-size: 32px;
+}
+.timeline-date {
+  font-size: 12px;
+}
+.timeline-date > span {
+  font-size: 11px;
+}
+.timeline-place {
+  font-size: 13px;
+}
+.timeline-marker {
+  font: 11px var(--mono);
+  width: 26px;
+  height: 26px;
+  left: -41px;
+}
+.hobby-card h3 {
+  font-size: 30px;
+}
+.hobby-card p,
+.hobby-note {
+  font-size: 14.5px;
+  line-height: 1.8;
+}
+.hobby-index {
+  font-size: 10px;
+}
+.hobby-toggle {
+  font-size: 10px;
+}
+.field-photo-caption {
+  font: 9.5px var(--mono);
+}
+.contact-content p {
+  font-size: 16px;
+}
+.contact-note {
+  font-size: 11px;
+}
+.site-footer {
+  font-size: 11.5px;
+}
+.site-footer span {
+  font-size: 11px;
+}
+
 
 /* Mobile Nav Bench Panel */
 .mobile-bench-panel {
