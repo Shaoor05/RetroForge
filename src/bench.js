@@ -1149,7 +1149,7 @@ document.querySelector('#bench-app').innerHTML = `
     <span>SHAOOR AHMAD // ELECTRONICS & RADIO RESTORATION</span>
     <a class="back-top" href="#top">BACK TO TOP</a>
     <div class="demo-notice">
-      RetroForge Bench Record · Fourth-Year B.Tech Electronics & Telecommunication · Documentation over polish.
+      RetroForge Bench Record · Shaoor Ahmad · B.Tech Electronics & Telecommunication (VIIT Pune) · Documentation over polish.
     </div>
   </footer>
 

@@ -261,7 +261,7 @@ document.querySelector('#app').innerHTML = `
     <span>${profile.name.toUpperCase()} / HARDWARE RESTORATION & LOGIC</span>
     <button class="motion-toggle" aria-pressed="${motionEnabled}" aria-label="${motionEnabled?'Pause':'Enable'} animations">MOTION: ${motionEnabled?'ON':'OFF'}</button>
     <a class="back-top" href="#home">BACK TO TOP</a>
-    <div class="demo-notice">RetroForge Field Archive · Shaoor Ahmad · Fourth-Year B.Tech Electronics & Telecommunication · Documentation over polish.</div>
+    <div class="demo-notice">RetroForge Field Archive · Shaoor Ahmad · B.Tech Electronics & Telecommunication (VIIT Pune) · Documentation over polish.</div>
   </footer>
 
   <dialog class="project-dialog" aria-labelledby="dialog-title">
