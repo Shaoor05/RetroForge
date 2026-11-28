@@ -192,7 +192,7 @@ document.querySelector('#app').innerHTML = `
       <div class="section-kicker"><span>04 / FIELD NOTES</span><span>SALVAGE / AUDIO / LESSONS</span></div>
       <div class="section-heading">
         <h2 id="hobbies-title"><span class="heading-line">Away from</span><span class="heading-line">the soldering iron.</span></h2>
-        <p class="section-aside">A scrap hunt, desoldering lessons, and tape heads.<br/>Lift a card for the notes.</p>
+        <p class="section-aside">Scrap hunts, veteran repairmen, desoldering lessons, and tape heads.<br/>Lift a card for the notes.</p>
       </div>
       <div class="hobby-grid">
         ${hobbies.map((h,i) => `

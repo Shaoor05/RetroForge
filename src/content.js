@@ -208,6 +208,12 @@ export const hobbies = [
     text: 'Early mornings digging through street stalls, scrap piles, and surplus electronic bins. Looking for heavy steel chassis, vintage Bakelite radios, and salvageable transformers with good iron cores.',
   },
   {
+    id: 'repairman',
+    title: 'The veteran repairman',
+    label: 'STREET WORKSHOP MENTORSHIP / PUNE',
+    text: 'I spent hours at the counter of an elderly roadside electronics repairman. He doesn\'t know formal academic jargon or textbook formulas, but carries decades of pure, intuitive practical knowledge gained over a lifetime of fixing radios, tape heads, and circuits. Learning from him gave me the hands-on diagnostic reality that university engineering curricula always lag behind.',
+  },
+  {
     id: 'vinyl',
     title: 'Tape heads & inductors',
     label: 'MAGNETIC AUDIO / REEL & CASSETTE',
@@ -222,6 +228,11 @@ export const hobbies = [
 ];
 
 export const benchGallery = [
+  {
+    url: '/images/shaoor-veteran-repairman-workshop.jpg',
+    title: 'Street Workshop Mentorship',
+    subtitle: 'Shaoor Ahmad learning practical radio diagnostics and cassette mechanism servicing with an elderly technician.',
+  },
   {
     url: '/images/philips-minor-297-front.jpg',
     title: 'Philips Minor 297 Mains Receiver',
