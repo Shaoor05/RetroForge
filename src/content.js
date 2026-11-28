@@ -192,13 +192,6 @@ export const journey = [
     description: 'Started scouring junk piles and scrap street stalls for discarded electronics. Developed an intense curiosity about embedded hardware, discrete component layouts, and reverse-engineering the working of circuits from first principles.',
   },
   {
-    date: '2025 — 2026',
-    type: 'APPARATUS',
-    title: 'Workbench Apparatus & Power Instrumentation',
-    place: 'Hardware Lab Prototyping & Safety Tools',
-    description: 'Fabricated foundational workbench gear needed for deep diagnostics: rebuilding a salvaged 19V 2A car cassette battery eliminator with LM2596 buck regulation, and building the custom Series Tester Board (dim bulb limiter) for non-destructive mains testing.',
-  },
-  {
     date: '2026 — PRESENT',
     type: 'FOUNDED',
     title: 'Created RetroForge & Hardware Archives',
