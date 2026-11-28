@@ -5,31 +5,31 @@ h1,h2,h3{font-family:var(--serif);font-weight:600}
 h1{font-size:clamp(58px,6.35vw,96px);line-height:.99;letter-spacing:-2.3px}
 h2{font-size:clamp(48px,4.8vw,72px);line-height:1.05;letter-spacing:-1.5px}
 h2 em{font-style:normal;color:inherit;font-weight:600}
-p{color:var(--muted);font-size:16px;line-height:1.85}
-.brand{font-weight:600;font-size:30px;gap:15px}
-.brand small{font-size:9.5px;letter-spacing:1.2px}
-.brand-monogram{font:12px var(--mono);letter-spacing:-1px;border:1px solid #8c9479;outline:1px solid #a7ae921f;outline-offset:3px;width:35px;height:41px;display:grid;place-items:center;color:#677153}
-.nav-contact{border:0;border-bottom:1px solid #a3aa8d;border-radius:0;padding:10px 0;font-size:13.5px;gap:16px}
-.nav-contact span{font:10px var(--mono);color:#9a9d85}
+p{color:var(--muted);font-size:14.5px;line-height:1.85}
+.brand{font-weight:600;font-size:28px;gap:14px}
+.brand small{font-size:8px;letter-spacing:1.1px}
+.brand-monogram{font:11px var(--mono);letter-spacing:-1px;border:1px solid #8c9479;outline:1px solid #a7ae921f;outline-offset:3px;width:34px;height:40px;display:grid;place-items:center;color:#677153}
+.nav-contact{border:0;border-bottom:1px solid #a3aa8d;border-radius:0;padding:10px 0;font-size:12px;gap:14px}
+.nav-contact span{font:9px var(--mono);color:#9a9d85}
 .nav-contact:hover{background:none;color:var(--rust)}
-.menu-toggle{font:11px var(--mono);padding:10px 0}
+.menu-toggle{font:10.5px var(--mono);padding:10px 0}
 .hero{min-height:716px}
 .hero-copy{padding-top:40px}
-.hero-intro{font-size:11px;letter-spacing:1px;margin-bottom:22px}
+.hero-intro{font-size:10px;letter-spacing:1px;margin-bottom:20px}
 .hero-line{overflow:hidden;padding-bottom:5px}
 .line-inner,.heading-type{display:block;will-change:transform}
 .ink-word{color:var(--olive)}
-.hero-description{max-width:500px;font-size:16px;margin-top:22px;line-height:1.85}
-.hero-actions{margin-top:28px;gap:22px;flex-wrap:wrap}
+.hero-description{max-width:480px;font-size:14.5px;margin-top:20px;line-height:1.85}
+.hero-actions{margin-top:24px;gap:20px;flex-wrap:wrap}
 .button{border-radius:0;letter-spacing:.2px}
-.button-solid{background:#5b634b;color:#f4f0e4;box-shadow:none;border:1px solid #48503c;padding:16px 22px;font-size:13px}
+.button-solid{background:#5b634b;color:#f4f0e4;box-shadow:none;border:1px solid #48503c;padding:14px 20px;font-size:12px}
 .button-solid:hover{background:#4d563f;box-shadow:none}
-.button-index{font:10px var(--mono);padding-left:14px;border-left:1px solid #99a187}
-.text-link{border-bottom:1px solid #abae95;font-size:13px}
+.button-index{font:9px var(--mono);padding-left:12px;border-left:1px solid #99a187}
+.text-link{border-bottom:1px solid #abae95;font-size:12px}
 .text-link:hover{color:var(--rust)}
-.hero-footnote{font-size:11px;letter-spacing:.8px;gap:14px;margin-top:34px}
-.folio-tab{font:10px var(--mono);padding:6px 9px;border:1px solid #a8af9210;border-left:2px solid #8c9675;background:#dfe2cd70;color:#6c7756}
-.hero-bottom{font-size:11px;letter-spacing:.7px}
+.hero-footnote{font-size:9.5px;letter-spacing:.8px;gap:12px;margin-top:28px}
+.folio-tab{font:9px var(--mono);padding:5px 7px;border:1px solid #a8af9210;border-left:2px solid #8c9675;background:#dfe2cd70;color:#6c7756}
+.hero-bottom{font-size:9.5px;letter-spacing:.7px}
 .hero-bottom a span{font:8px var(--mono);border-left:1px solid #b0b69a;padding-left:15px}
 .instrument-meta{font-size:9px;letter-spacing:.7px}
 .instrument-stage{background:radial-gradient(ellipse at 50% 57%,#d9dec038,transparent 67%)}
@@ -480,14 +480,14 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
 .hero-live-badge {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  font: 11px var(--mono);
+  gap: 6px;
+  font: 10px var(--mono);
   font-weight: 600;
-  letter-spacing: 1px;
+  letter-spacing: .8px;
   color: #495438;
   background: #ded7c2;
   border: 1px solid #9aa585;
-  padding: 3px 9px;
+  padding: 2px 8px;
   border-radius: 2px;
 }
 .hero-live-badge .badge-dot {
@@ -501,12 +501,12 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
 
 /* Hero Clarity Card - First Impression Definition */
 .hero-clarity-card {
-  margin-top: 24px;
-  margin-bottom: 22px;
-  padding: 20px 24px 22px;
+  margin-top: 20px;
+  margin-bottom: 18px;
+  padding: 16px 20px;
   background: #e9e3d0;
   border: 1.5px solid #8e9a78;
-  border-left: 5px solid #586544;
+  border-left: 4px solid #586544;
   box-shadow: 2px 4px 10px rgba(50, 56, 40, 0.08), inset 0 0 0 1px #f5f0e1;
   border-radius: 2px;
 }
@@ -515,54 +515,38 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding-bottom: 12px;
+  padding-bottom: 9px;
   border-bottom: 1px dashed #bcc5a8;
-  margin-bottom: 14px;
+  margin-bottom: 11px;
 }
 .clarity-stamp {
-  font: 11px var(--mono);
+  font: 10px var(--mono);
   font-weight: 700;
-  letter-spacing: 1.4px;
+  letter-spacing: 1.2px;
   color: #556240;
 }
 .clarity-loc {
-  font: 10.5px var(--mono);
-  letter-spacing: .8px;
+  font: 9.5px var(--mono);
+  letter-spacing: .7px;
   color: #838e6e;
 }
 .clarity-lead {
-  font-size: 15.5px !important;
+  font-size: 14px !important;
   line-height: 1.75 !important;
   color: #3b4330 !important;
-  margin: 0 0 16px 0 !important;
+  margin: 0 !important;
 }
 .clarity-lead strong {
   color: #242c19;
   font-weight: 600;
-}
-.clarity-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.clarity-pill {
-  font: 11px var(--mono);
-  font-weight: 500;
-  letter-spacing: .4px;
-  padding: 5px 10px;
-  background: #d8d1bc;
-  border: 1px solid #adb797;
-  color: #424c32;
-  border-radius: 2px;
-  white-space: nowrap;
 }
 
 /* Big Hero Bench Button CTA */
 .button-bench-hero {
   display: inline-flex;
   align-items: center;
-  gap: 15px;
-  padding: 13px 22px;
+  gap: 13px;
+  padding: 11px 18px;
   background: linear-gradient(180deg, #444f33, #353e27);
   color: #f7f4e7 !important;
   border: 1.5px solid #28301e;
@@ -585,8 +569,8 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 38px;
-  height: 38px;
+  width: 32px;
+  height: 32px;
   background: #252b1b;
   border: 1px solid #5a6645;
   border-radius: 50%;
@@ -595,7 +579,9 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   transition: transform .25s ease, color .25s ease;
 }
 .bench-hero-icon svg {
-  filter: drop-shadow(0 0 5px rgba(245, 183, 70, 0.5));
+  width: 17px;
+  height: 17px;
+  filter: drop-shadow(0 0 4px rgba(245, 183, 70, 0.5));
 }
 .button-bench-hero:hover .bench-hero-icon {
   transform: scale(1.1) rotate(-8deg);
@@ -605,23 +591,23 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   display: flex;
   flex-direction: column;
   text-align: left;
-  gap: 2px;
+  gap: 1px;
 }
 .bench-hero-eyebrow {
-  font: 9.5px var(--mono);
-  letter-spacing: 1.4px;
+  font: 8.5px var(--mono);
+  letter-spacing: 1.2px;
   color: #afbaa0;
   text-transform: uppercase;
 }
 .bench-hero-title {
   font-family: var(--mono);
-  font-size: 13.5px;
+  font-size: 12px;
   font-weight: 700;
-  letter-spacing: .8px;
+  letter-spacing: .6px;
   color: #ffffff;
   display: flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
 }
 .bench-hero-title span {
   color: #f5b746;
@@ -632,115 +618,115 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
 }
 
 /* ==========================================================================
-   GLOBAL TYPOGRAPHY SCALE BOOST (Legibility & Hierarchy)
+   GLOBAL TYPOGRAPHY SCALE (Balanced & Elegant)
    ========================================================================== */
 .desktop-nav {
-  font-size: 14px;
-  gap: 26px;
+  font-size: 13px;
+  gap: 24px;
 }
 .desktop-nav a {
-  font-size: 14px;
+  font-size: 13px;
 }
 .section-kicker {
-  font-size: 11.5px;
-  letter-spacing: 1.3px;
+  font-size: 10.5px;
+  letter-spacing: 1.2px;
 }
 .section-aside {
-  font: 13px/1.8 var(--mono);
+  font: 11.5px/1.8 var(--mono);
   color: #798365;
 }
 .about-copy p {
-  font-size: 16px;
+  font-size: 14.5px;
   line-height: 1.85;
 }
 .about-lead {
-  font-size: 17px;
+  font-size: 15.5px;
 }
 .skills span {
-  font: 12px var(--mono);
-  padding: 3px 0 6px;
+  font: 10.5px var(--mono);
+  padding: 2px 0 5px;
 }
 .about-signature > span:first-child {
-  font: 14px var(--mono);
+  font: 12px var(--mono);
 }
 .about-signature > span:last-child {
-  font: 11px var(--mono);
+  font: 9.5px var(--mono);
 }
 .project-title {
-  font-size: 34px;
-}
-.project-info p {
-  font-size: 14.5px;
-  line-height: 1.8;
-  max-width: 360px;
-}
-.project-tags {
-  font-size: 11px;
-}
-.project-tags span {
-  font: 11px var(--mono);
-}
-.project-number {
-  font-size: 10px;
-}
-.visual-label {
-  font-size: 9.5px;
-}
-.journey-intro > p {
-  font-size: 15.5px;
-  max-width: 350px;
-}
-.timeline-item p {
-  font-size: 15px;
-  line-height: 1.85;
-  max-width: 540px;
-}
-.timeline h3 {
   font-size: 32px;
 }
-.timeline-date {
-  font-size: 12px;
+.project-info p {
+  font-size: 13.5px;
+  line-height: 1.8;
+  max-width: 350px;
 }
-.timeline-date > span {
+.project-tags {
+  font-size: 10px;
+}
+.project-tags span {
+  font: 10px var(--mono);
+}
+.project-number {
+  font-size: 9px;
+}
+.visual-label {
+  font-size: 8.5px;
+}
+.journey-intro > p {
+  font-size: 14px;
+  max-width: 330px;
+}
+.timeline-item p {
+  font-size: 14px;
+  line-height: 1.85;
+  max-width: 520px;
+}
+.timeline h3 {
+  font-size: 30px;
+}
+.timeline-date {
   font-size: 11px;
 }
+.timeline-date > span {
+  font-size: 9.5px;
+}
 .timeline-place {
-  font-size: 13px;
+  font-size: 11.5px;
 }
 .timeline-marker {
-  font: 11px var(--mono);
-  width: 26px;
-  height: 26px;
-  left: -41px;
+  font: 9.5px var(--mono);
+  width: 22px;
+  height: 22px;
+  left: -39px;
 }
 .hobby-card h3 {
-  font-size: 30px;
+  font-size: 28px;
 }
 .hobby-card p,
 .hobby-note {
-  font-size: 14.5px;
+  font-size: 13.5px;
   line-height: 1.8;
 }
 .hobby-index {
-  font-size: 10px;
+  font-size: 9px;
 }
 .hobby-toggle {
-  font-size: 10px;
+  font-size: 9px;
 }
 .field-photo-caption {
-  font: 9.5px var(--mono);
+  font: 8.5px var(--mono);
 }
 .contact-content p {
-  font-size: 16px;
+  font-size: 14.5px;
 }
 .contact-note {
-  font-size: 11px;
+  font-size: 9.5px;
 }
 .site-footer {
-  font-size: 11.5px;
+  font-size: 10px;
 }
 .site-footer span {
-  font-size: 11px;
+  font-size: 9.5px;
 }
 
 

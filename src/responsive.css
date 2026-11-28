@@ -36,65 +36,64 @@
   .hero-intro{font-size:10px;letter-spacing:.8px;flex-wrap:wrap;gap:8px}
   .hero-live-badge{font-size:9.5px;padding:2px 7px}
   
-  .hero-clarity-card{padding:16px 18px;margin:16px 0}
-  .clarity-header{padding-bottom:10px;margin-bottom:10px;flex-direction:column;align-items:flex-start;gap:4px}
-  .clarity-stamp{font-size:10px}
-  .clarity-loc{font-size:9.5px}
-  .clarity-lead{font-size:14.5px !important;line-height:1.7 !important;margin-bottom:12px !important}
-  .clarity-pill{font-size:10px;padding:4px 8px}
+  .hero-clarity-card{padding:14px 16px;margin:14px 0}
+  .clarity-header{padding-bottom:8px;margin-bottom:8px;flex-direction:column;align-items:flex-start;gap:3px}
+  .clarity-stamp{font-size:9.5px}
+  .clarity-loc{font-size:9px}
+  .clarity-lead{font-size:13.5px !important;line-height:1.65 !important;margin:0 !important}
   
-  .hero-description{font-size:14.5px;max-width:100%;line-height:1.8}
-  .hero-actions{gap:14px;flex-direction:column;align-items:stretch}
-  .button-bench-hero{justify-content:center;padding:12px 18px;width:100%}
-  .button-solid{justify-content:center;padding:14px 20px;font-size:12px;width:100%}
-  .text-link{justify-content:center;font-size:12.5px;padding:8px 0}
-  .hero-footnote{font-size:10px;letter-spacing:.4px;flex-wrap:wrap}
+  .hero-description{font-size:14px;max-width:100%;line-height:1.8}
+  .hero-actions{gap:12px;flex-direction:column;align-items:stretch}
+  .button-bench-hero{justify-content:center;padding:11px 16px;width:100%}
+  .button-solid{justify-content:center;padding:13px 18px;font-size:11.5px;width:100%}
+  .text-link{justify-content:center;font-size:12px;padding:8px 0}
+  .hero-footnote{font-size:9.5px;letter-spacing:.4px;flex-wrap:wrap}
 
-  .instrument-meta{font-size:10px;padding:0 3px}
-  .technical-note{font-size:9.5px;letter-spacing:.3px}
+  .instrument-meta{font-size:9.5px;padding:0 3px}
+  .technical-note{font-size:9px;letter-spacing:.3px}
   .note-left{left:22px;bottom:22px}
   .note-right{right:22px;top:23px}
-  .instrument-controls{font-size:10px;padding:10px 0}
-  .instrument-controls label{font-size:10px}
-  .power-button{font-size:10px}
-  .reset-instrument{font-size:10px}
-  .waveform-selector{gap:12px;font-size:10px;flex-wrap:wrap;row-gap:10px}
-  .waveform-selector legend{font-size:10px;margin-right:0}
-  .waveform-selector .instrument-hint{font-size:10px}
-  .hero-bottom{font-size:10px;letter-spacing:.4px}
+  .instrument-controls{font-size:9.5px;padding:9px 0}
+  .instrument-controls label{font-size:9.5px}
+  .power-button{font-size:9.5px}
+  .reset-instrument{font-size:9.5px}
+  .waveform-selector{gap:10px;font-size:9.5px;flex-wrap:wrap;row-gap:8px}
+  .waveform-selector legend{font-size:9.5px;margin-right:0}
+  .waveform-selector .instrument-hint{font-size:9.5px}
+  .hero-bottom{font-size:9.5px;letter-spacing:.4px}
   
-  .about-grid{gap:36px}
-  .about-copy p{font-size:15px;line-height:1.8}
+  .about-grid{gap:32px}
+  .about-copy p{font-size:14px;line-height:1.75}
   .about-signature{gap:12px;flex-wrap:wrap}
-  .about-signature>span:first-child{font-size:12px}
-  .about-signature>span:last-child{font-size:10px}
+  .about-signature>span:first-child{font-size:11px}
+  .about-signature>span:last-child{font-size:9px}
   .notebook-parallax{max-width:410px;align-self:center}
-  .notebook-caption{font-size:11px;line-height:1.7}
-  .skills{gap:12px;row-gap:10px}
-  .skills span{font-size:11px}
+  .notebook-caption{font-size:10px;line-height:1.6}
+  .skills{gap:10px;row-gap:8px}
+  .skills span{font-size:10px}
   
-  .project-info p{max-width:none;font-size:14px}
-  .project-title{font-size:32px}
-  .project-tags{font-size:10.5px;row-gap:7px}
-  .project-tags span{font-size:10px}
-  .section-heading{gap:16px;padding:33px 0}
-  .section-aside{font-size:11.5px;max-width:none;text-align:left}
+  .project-info p{max-width:none;font-size:13px}
+  .project-title{font-size:30px}
+  .project-tags{font-size:9.5px;row-gap:6px}
+  .project-tags span{font-size:9.5px}
+  .section-heading{gap:14px;padding:30px 0}
+  .section-aside{font-size:10.5px;max-width:none;text-align:left}
   
-  .timeline-item p{font-size:14.5px;line-height:1.8}
-  .timeline-date{font-size:11px}
-  .timeline-place{font-size:12px}
-  .timeline-marker{width:24px;height:24px;font-size:10px;left:-35px}
+  .timeline-item p{font-size:13.5px;line-height:1.75}
+  .timeline-date{font-size:10px}
+  .timeline-place{font-size:11px}
+  .timeline-marker{width:22px;height:22px;font-size:9px;left:-33px}
 
   .off-duty .section-heading{align-items:flex-start;flex-wrap:wrap}
-  .hobby-card h3{font-size:30px}
-  .hobby-card p, .hobby-note{font-size:14px}
-  .hobby-index{font-size:9.5px}
-  .hobby-toggle{font-size:9.5px}
+  .hobby-card h3{font-size:28px}
+  .hobby-card p, .hobby-note{font-size:13px}
+  .hobby-index{font-size:8.5px}
+  .hobby-toggle{font-size:8.5px}
   
-  .contact{padding-top:47px;padding-bottom:55px}
-  .contact-body{grid-template-columns:minmax(0,1fr);gap:36px;padding:32px 0 10px}
-  .contact-content h2{font-size:clamp(54px,13vw,76px)}
-  .contact-content>p{font-size:15px;max-width:100%}
+  .contact{padding-top:45px;padding-bottom:50px}
+  .contact-body{grid-template-columns:minmax(0,1fr);gap:32px;padding:28px 0 10px}
+  .contact-content h2{font-size:clamp(50px,12vw,70px)}
+  .contact-content>p{font-size:14px;max-width:100%}
   .contact-email{font-size:clamp(20px,6vw,26px);letter-spacing:-.5px;max-width:100%;overflow-wrap:anywhere}
   .contact-email-block{margin-top:24px}
   .contact-actions{gap:20px;flex-wrap:wrap}

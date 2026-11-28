@@ -865,66 +865,66 @@
 }
 
 /* ==========================================================================
-   BENCH TYPOGRAPHY SCALE BOOST
+   BENCH TYPOGRAPHY SCALE (Balanced & Legible)
    ========================================================================== */
 .bench-hero-tag {
-  font: 11px var(--mono);
-  letter-spacing: 1.2px;
+  font: 9.5px var(--mono);
+  letter-spacing: 1.1px;
 }
 .bench-hero-lead {
-  font-size: 17px;
+  font-size: 15.5px;
   line-height: 1.85;
 }
 .bench-nav-pill {
-  font: 11px var(--mono);
-  padding: 9px 16px;
-  letter-spacing: .8px;
+  font: 9.5px var(--mono);
+  padding: 8px 14px;
+  letter-spacing: .7px;
 }
 .bench-apparatus-badge,
 .bench-dossier-ref,
 .apparatus-schema-tag,
 .bench-status-badge {
-  font: 11px var(--mono);
+  font: 9.5px var(--mono);
 }
 .apparatus-lead,
 .bench-article-lead {
-  font-size: 16px;
+  font-size: 15px;
   line-height: 1.85;
 }
 .apparatus-col p,
 .apparatus-notes p,
 .apparatus-steps li,
 .bench-card-body p {
-  font-size: 15px;
+  font-size: 14px;
   line-height: 1.8;
 }
 .bench-qa-card .qa-title {
-  font-size: 19px;
+  font-size: 17.5px;
 }
 .bench-qa-card .qa-answer {
-  font-size: 14.5px;
+  font-size: 13.5px;
   line-height: 1.8;
 }
 .bench-qa-card .qa-formula {
-  font: 12px var(--mono);
-  padding: 10px 14px;
+  font: 11px var(--mono);
+  padding: 8px 12px;
 }
 .bench-qa-card .qa-verdict {
-  font: 11px var(--mono);
+  font: 9.5px var(--mono);
   line-height: 1.6;
 }
 .bench-qa-card .qa-category {
-  font: 10.5px var(--mono);
+  font: 9.5px var(--mono);
 }
 .apparatus-step-num {
-  font: 12px var(--mono);
+  font: 11px var(--mono);
 }
 .bench-table th,
 .bench-table td {
-  font-size: 14px;
+  font-size: 13px;
 }
 .bench-table td code {
-  font-size: 12.5px;
+  font-size: 11.5px;
 }
 
 

@@ -83,12 +83,6 @@ document.querySelector('#app').innerHTML = `
           <p class="clarity-lead">
             <strong>RetroForge</strong> is the hands-on engineering bench of Shaoor Ahmad — dedicated to <strong>rescuing, diagnosing, and rebuilding vintage analog electronics</strong>: 1960s–70s superhet radios, salvaged 19V bench DC power units, cassette transports, and mains safety limiters.
           </p>
-          <div class="clarity-pills">
-            <span class="clarity-pill">📻 Superhet Radios</span>
-            <span class="clarity-pill">⚡ 19V Bench Power Rebuilds</span>
-            <span class="clarity-pill">🛡️ Mains Safety Limiters</span>
-            <span class="clarity-pill">🔬 Analog Signal Diagnostics</span>
-          </div>
         </div>
 
         <p class="hero-description">${profile.intro}</p>
