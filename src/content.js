@@ -193,6 +193,21 @@ export const hobbies = [
 
 export const benchGallery = [
   {
+    url: '/images/prestige-eliminator-chassis-cased.jpg',
+    title: 'Prestige Car Cassette Battery Eliminator',
+    subtitle: 'Original steel case with pilot lamp, fuse holder, and 6V / 12V selector toggle switch.',
+  },
+  {
+    url: '/images/prestige-eliminator-internal-wiring.jpg',
+    title: 'Eliminator Internal Wiring & Bridge Bypass',
+    subtitle: 'Secondary windings directly bridged to rectifier, bypassing the 6V / 12V switch and outputting 19V peak.',
+  },
+  {
+    url: '/images/prestige-eliminator-open-chassis.jpg',
+    title: 'Eliminator Chassis & Transformer Geometry',
+    subtitle: 'Laminated iron step-down transformer with multi-tap secondary windings mounted in steel enclosure.',
+  },
+  {
     url: '/images/shaoor-soldering-bench.jpg',
     title: 'Point-to-Point Soldering & Prototyping',
     subtitle: 'Shaoor at the bench wiring custom circuitry with flux smoke & schematic checks.',
@@ -227,11 +242,11 @@ export const benchGallery = [
 export const benchEquipment = [
   {
     id: 'psu-19v',
-    title: 'Salvaged 19V 2A Bench Power Unit',
+    title: 'Prestige 19V 2A Car Cassette Eliminator Bench Supply',
     category: 'BENCH POWER SUPPLY',
-    origin: 'Car Cassette Battery Eliminator (Scrap Salvage)',
-    specs: 'Input: 230V AC Mains · Output: 19.0V DC @ 2.0 Amps (Tested Stable)',
-    description: 'Rescued from a scrap market junk bin, cleaned, recapped, and rebuilt into the primary power rail for the RetroForge bench. Supplies clean 19V 2A DC to feed secondary regulators and test loads.',
+    origin: 'Prestige Car Cassette Battery Eliminator (Scrap Salvage Rebuild)',
+    specs: 'Input: 230V AC Mains · Switch: 6V / 12V Selector · Output: 19.0V DC (Unloaded) → Buck Regulated 6.0V & 12.0V @ 2.0A',
+    description: 'Rescued from a scrap market junk bin. Found the transformer secondary directly wired to the bridge rectifier (bypassing the 6V/12V switch) and outputting 19V DC peak. Diagnosed peak AC charging, re-established switch taps, and added buck regulation for safe bench use.',
     status: 'Repaired & In Active Service (2A Continuous)',
   },
   {

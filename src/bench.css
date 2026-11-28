@@ -783,3 +783,78 @@
   color: #f7f4e6;
   border-color: #525d3f;
 }
+
+/* Bench Q&A Diagnostic Cards */
+.bench-qa-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+  margin-bottom: 28px;
+}
+
+.bench-qa-card {
+  border: 1px solid #c0caa9;
+  background: #f7f3e8;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 2px;
+  box-shadow: 0 1px 3px rgba(60, 70, 40, 0.04);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.bench-qa-card:hover {
+  border-color: #9ba880;
+  transform: translateY(-1px);
+}
+
+.bench-qa-card .qa-kicker {
+  font: 7.5px var(--mono);
+  letter-spacing: 1px;
+  color: #7b8865;
+  display: block;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.bench-qa-card .qa-question {
+  font-size: 17px;
+  color: #373f2c;
+  line-height: 1.35;
+  margin-bottom: 10px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+
+.bench-qa-card .qa-answer {
+  font-size: 12.5px;
+  line-height: 1.75;
+  color: #555d47;
+}
+
+.bench-qa-card .qa-formula {
+  background: #ebe5d4;
+  border-left: 3px solid #8b9973;
+  padding: 8px 12px;
+  margin: 10px 0;
+  font: 9px var(--mono);
+  color: #384028;
+  line-height: 1.6;
+  border-radius: 1px;
+}
+
+.bench-qa-card .qa-verdict {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px dashed #ced6bf;
+  font: 8px var(--mono);
+  color: #677453;
+  line-height: 1.5;
+}
+
+.bench-qa-card .qa-verdict strong {
+  color: #2e3523;
+}
+

@@ -77,26 +77,26 @@ document.querySelector('#bench-app').innerHTML = `
         <article class="apparatus-card" id="power-setup">
           <div class="apparatus-header-strip">
             <span class="apparatus-kicker">APPARATUS 01 // SALVAGED PRIMARY POWER RAIL</span>
-            <span class="apparatus-badge badge-active">19.0V @ 2.0A DC (STABLE)</span>
+            <span class="apparatus-badge badge-active">19.0V DC UNLOADED → 6V / 12V @ 2.0A</span>
           </div>
 
           <div class="apparatus-summary">
             <div class="summary-media">
-              <img src="/images/shaoor-soldering-bench.jpg" alt="Shaoor Ahmad at the RetroForge Bench" loading="lazy" />
-              <div class="summary-media-tag">PLATE 01 // BENCH POWER RAIL & REGULATION</div>
+              <img src="/images/prestige-eliminator-chassis-cased.jpg" alt="Original Prestige Car Cassette Battery Eliminator 2 Amps" loading="lazy" />
+              <div class="summary-media-tag">PLATE 01 // PRESTIGE 2A ELIMINATOR CHASSIS</div>
             </div>
 
             <div class="summary-content">
-              <h3>19V 2A Car Cassette Eliminator + LM2596 Buck</h3>
+              <h3>Prestige Car Cassette Battery Eliminator (19V DC Salvage → 6V & 12V 2A Bench Supply)</h3>
               <p>
-                Commercial bench power supplies are expensive and often unnecessarily complex for vintage battery sets. At RetroForge, the core power rail comes from a <strong>car cassette battery eliminator rescued from a junk pile</strong>. Cleaned, recapped, and rebuilt with reinforced PCB traces, it delivers a rigid <strong>19.0V DC @ 2.0 Amps</strong> rail. To feed delicate Germanium transistor stages without blowing them, an <strong>LM2596 DC-DC step-down buck converter</strong> steps down with precision multiturn trim adjustment.
+                Rescued from a scrap market junk bin: an authentic <strong>Original Prestige Car Cassette Battery Eliminator (2 Amps)</strong> with steel casing, pilot lamp, fuse holder, and 6V / 12V selector toggle. During initial bench testing, the secondary was delivering a high <strong>19.0V DC</strong> unloaded because the transformer secondary was wired directly to the diode bridge, completely bypassing the 6V / 12V selector switch. Below is the full diagnostic investigation, the mathematical explanation of the 19V peak, and the step-by-step rebuild into a regulated 6V & 12V 2A bench power supply.
               </p>
 
               <div class="summary-chips">
-                <span class="summary-chip">INPUT: <strong>230V AC Mains</strong></span>
-                <span class="summary-chip">OUTPUT: <strong>19.0V DC @ 2.0A</strong></span>
-                <span class="summary-chip">BUCK: <strong>1.25V – 18V Variable</strong></span>
-                <span class="summary-chip">TARGETS: <strong>6.0V (Murphy), 9.0V (Philips)</strong></span>
+                <span class="summary-chip">INPUT: <strong>230V AC Mains (50 Hz)</strong></span>
+                <span class="summary-chip">RAW OUTPUT: <strong>19.0V DC (Unloaded Peak)</strong></span>
+                <span class="summary-chip">SWITCH: <strong>6V / 12V Selector</strong></span>
+                <span class="summary-chip">BENCH TARGET: <strong>Clean 6.0V & 12.0V @ 2.0A</strong></span>
               </div>
 
               <button type="button" class="dossier-toggle-btn" aria-expanded="false">
@@ -108,6 +108,104 @@ document.querySelector('#bench-app').innerHTML = `
 
           <!-- Expanded Content: 19V 2A Power Supply -->
           <div class="apparatus-expanded-drawer">
+            <!-- Bench Diagnostics Q&A Cards -->
+            <div class="guide-header-title">
+              <span class="step-eyebrow">BENCH DIAGNOSTICS & FAULT LOG // SHORT Q&A CARDS</span>
+              <h4>Why It Shows 19V & The 6V / 12V Bench Conversion</h4>
+            </div>
+
+            <div class="bench-qa-grid">
+              <!-- Q&A Card 1 -->
+              <div class="bench-qa-card">
+                <div>
+                  <span class="qa-kicker">QUESTION 01 // VOLTAGE ANOMALY</span>
+                  <h5 class="qa-question">Why does the 12V output measure ~19V DC on the multimeter?</h5>
+                  <p class="qa-answer">
+                    <strong>AC Peak vs. RMS Math:</strong> The transformer secondary outputs ~14.5V AC RMS unloaded. When rectified by a diode bridge into a smoothing capacitor with no load connected, the capacitor charges to the absolute <strong>peak AC voltage</strong> minus two diode forward drops:
+                  </p>
+                  <div class="qa-formula">
+                    V<sub>DC(no load)</sub> = (V<sub>AC RMS</sub> × √2) − (2 × V<sub>diode</sub>)<br/>
+                    (14.5V × 1.414) − 1.4V ≈ <strong>19.1V DC</strong>
+                  </div>
+                  <p class="qa-answer">
+                    Because a digital multimeter draws practically zero current (10MΩ input impedance), the capacitor holds this maximum 19V peak without discharging.
+                  </p>
+                </div>
+                <div class="qa-verdict">
+                  <strong>ROOT CAUSE:</strong> Mathematical peak AC charging on an unloaded capacitor.
+                </div>
+              </div>
+
+              <!-- Q&A Card 2 -->
+              <div class="bench-qa-card">
+                <div>
+                  <span class="qa-kicker">QUESTION 02 // SWITCH BYPASS FAULT</span>
+                  <h5 class="qa-question">Why was the secondary bypassing the 6V and 12V switch?</h5>
+                  <p class="qa-answer">
+                    The transformer has multi-tapped secondary windings: a 0V Common return, an intermediate ~7V AC tap (for 6V mode), and an outer ~14.5V AC tap (for 12V mode).
+                  </p>
+                  <p class="qa-answer" style="margin-top:6px;">
+                    Inside this chassis, a previous repair or factory miswire had the secondary wires <strong>soldered directly onto the bridge rectifier AC pins</strong>. This completely bypassed the front-panel 6V/12V SPDT toggle switch, permanently locking the supply to the full 14.5V AC winding.
+                  </p>
+                </div>
+                <div class="qa-verdict">
+                  <strong>FOUND FAULT:</strong> Switch bypassed; high tap hardwired straight to rectifier.
+                </div>
+              </div>
+
+              <!-- Q&A Card 3 -->
+              <div class="bench-qa-card">
+                <div>
+                  <span class="qa-kicker">QUESTION 03 // TRANSFORMER WINDING SPECS</span>
+                  <h5 class="qa-question">Why was the transformer wound to ~14.5V AC instead of 12V?</h5>
+                  <p class="qa-answer">
+                    <strong>1. Transformer Regulation Droop:</strong> Small laminated iron-core transformers have high internal winding resistance. Under a full 2.0 Amp continuous load, output voltage sags by 15% to 20%.
+                  </p>
+                  <p class="qa-answer" style="margin-top:6px;">
+                    <strong>2. Car Alternator Standard:</strong> An automobile electrical system runs at <strong>13.8V to 14.4V</strong> when running. Manufacturers wound the transformer hot so that under a heavy 2A cassette motor load, it settled right at ~13V DC.
+                  </p>
+                </div>
+                <div class="qa-verdict">
+                  <strong>DESIGN INTENT:</strong> Wound high to compensate for 2A sag & match 14V car rails.
+                </div>
+              </div>
+
+              <!-- Q&A Card 4 -->
+              <div class="bench-qa-card">
+                <div>
+                  <span class="qa-kicker">QUESTION 04 // BENCH CAUTION</span>
+                  <h5 class="qa-question">Can I use this raw eliminator directly as a bench power supply?</h5>
+                  <p class="qa-answer">
+                    <strong style="color:#b2351c;">NO — Never connect modern circuits without active regulation!</strong>
+                    This is an <em>unregulated linear supply</em>. Vintage car cassette players had rugged analog motors and amplifier ICs that easily tolerated wide 9V–16V voltage swings.
+                  </p>
+                  <p class="qa-answer" style="margin-top:6px;">
+                    Connecting delicate 5V, 6V, or 12V modern electronics (microcontrollers, ESP32, sensors, ICs) to an unregulated 19V rail will <strong>instantly blow them up</strong>. It also has severe 100 Hz ripple under load.
+                  </p>
+                </div>
+                <div class="qa-verdict" style="color:#b2351c;">
+                  <strong>DANGER:</strong> Raw 19V rail will destroy modern 6V/12V solid-state gear.
+                </div>
+              </div>
+
+              <!-- Q&A Card 5 -->
+              <div class="bench-qa-card">
+                <div>
+                  <span class="qa-kicker">QUESTION 05 // BENCH CONVERSION</span>
+                  <h5 class="qa-question">How do I turn this into a safe 6V and 12V 2A bench supply?</h5>
+                  <p class="qa-answer">
+                    <strong>1. Rewire Taps to Switch:</strong> Connect the 0V Common wire to bridge AC pin 1. Wire the 6V (~7V AC) and 12V (~14.5V AC) taps to the toggle switch outer lugs, and route the center lug to bridge AC pin 2.<br/>
+                    <strong>2. Replace Capacitor:</strong> Swap the dried vintage capacitor with a fresh 2200µF–4700µF 35V low-ESR electrolytic.<br/>
+                    <strong>3. Add Regulation:</strong> Add an <strong>LM2596/XL4015 buck converter</strong> or an <strong>LM350 (3A)</strong> linear regulator with heatsink for stable, ripple-free 6.0V & 12.0V @ 2.0A.
+                  </p>
+                </div>
+                <div class="qa-verdict" style="color:#3e6328;">
+                  <strong>SOLUTION:</strong> Rewire switch + Recap + Add buck/linear regulator.
+                </div>
+              </div>
+            </div>
+
+            <!-- Build Log Steps Grid -->
             <div class="guide-header-title">
               <span class="step-eyebrow">WORKBENCH BUILD LOG // FOUR-STAGE RECONSTRUCTION</span>
               <h4>Complete Step-by-Step Rebuild Guide</h4>
@@ -167,41 +265,54 @@ document.querySelector('#bench-app').innerHTML = `
               </div>
             </div>
 
+            <!-- Photographic Plates Gallery -->
             <div class="expanded-photo-gallery">
               <figure class="expanded-photo-plate">
-                <img src="/images/shaoor-soldering-bench.jpg" alt="Shaoor at the RetroForge Bench wiring power modules" loading="lazy" />
-                <figcaption>PLATE 01: Shaoor Ahmad at the RetroForge bench assembling custom regulation circuits, multimeter probing, and tuning multiturn voltage dividers.</figcaption>
+                <img src="/images/prestige-eliminator-chassis-cased.jpg" alt="Original Prestige Car Cassette Battery Eliminator 2 Amps front faceplate" loading="lazy" />
+                <figcaption>PLATE 01A: Original Prestige Car Cassette Battery Eliminator with 2 Amps rating, pilot lamp, 2A fuse holder, and 6V / 12V selector toggle switch.</figcaption>
+              </figure>
+              <figure class="expanded-photo-plate">
+                <img src="/images/prestige-eliminator-open-chassis.jpg" alt="Open chassis showing transformer, switches, and wiring" loading="lazy" />
+                <figcaption>PLATE 01B: Chassis interior teardown showing the heavy laminated iron step-down transformer, secondary winding taps, and front chassis controls.</figcaption>
+              </figure>
+              <figure class="expanded-photo-plate">
+                <img src="/images/prestige-eliminator-internal-wiring.jpg" alt="Top-down view of secondary wires directly connected to bridge bypassing switch" loading="lazy" />
+                <figcaption>PLATE 01C: Top-down wiring detail showing transformer secondary leads directly soldered to the bridge rectifier, completely bypassing the 6V / 12V switch.</figcaption>
               </figure>
             </div>
 
             <table class="dossier-specs-table">
               <tr>
-                <td>ORIGIN</td>
-                <td>Car Cassette Battery Eliminator (Scrap Salvage Rebuild)</td>
+                <td>APPARATUS</td>
+                <td>Original Prestige Car Cassette Battery Eliminator (2 AMPS)</td>
               </tr>
               <tr>
                 <td>INPUT</td>
-                <td>230V AC Mains (50 Hz Step-Down)</td>
+                <td>230V AC Mains (50 Hz Step-Down Transformer)</td>
               </tr>
               <tr>
-                <td>PRIMARY RAIL</td>
-                <td>19.0V DC @ 2.0 Amps Continuous (Tested Stable under Full Resistive Load)</td>
+                <td>SECONDARY VOLTAGE</td>
+                <td>Multi-tapped Secondary: ~7V AC (6V Tap) / ~14.5V AC (12V Tap)</td>
               </tr>
               <tr>
-                <td>REGULATION</td>
-                <td>LM2596 DC-DC Switching Buck with 10-Turn Precision Multiturn Trimmer</td>
+                <td>NO-LOAD OUTPUT</td>
+                <td>19.0V – 19.2V DC Peak (Across Unloaded Smoothing Filter Capacitor)</td>
               </tr>
               <tr>
-                <td>OUTPUT RANGE</td>
-                <td>1.25V – 18.0V DC Variable</td>
+                <td>DISCOVERED FAULT</td>
+                <td>Secondary directly soldered to Bridge Rectifier, bypassing 6V/12V selector switch</td>
               </tr>
               <tr>
-                <td>RIPPLE VOLTAGE</td>
-                <td>&lt; 15mV RMS Under 2.0A Load</td>
+                <td>BENCH REGULATION</td>
+                <td>LM2596 / XL4015 DC-DC Buck Step-Down with Precision Multiturn Potentiometer</td>
+              </tr>
+              <tr>
+                <td>SAFE BENCH OUTPUTS</td>
+                <td>Clean, regulated 6.0V DC and 12.0V DC @ 2.0 Amps Continuous (&lt; 15mV Ripple)</td>
               </tr>
               <tr>
                 <td>STATUS</td>
-                <td>Repaired, Calibrated & Serving as Primary Bench Power Supply</td>
+                <td>Diagnosed, Rewired & Upgraded for Benchtop Power Rail Duties</td>
               </tr>
             </table>
 
