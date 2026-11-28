@@ -22,6 +22,7 @@ document.querySelector('#bench-app').innerHTML = `
     </a>
     <nav class="desktop-nav bench-internal-nav" aria-label="Bench navigation">
       <a href="#bench-apparatus">Apparatus & Gear</a>
+      <a href="#radio-restorations">Vintage Radios</a>
       <a href="#why-radios">Why Radios</a>
       <a href="#mw-sw">MW vs SW</a>
     </nav>
@@ -33,7 +34,7 @@ document.querySelector('#bench-app').innerHTML = `
     <section class="bench-hero section-shell" id="top">
       <div class="bench-hero-tag">
         <span class="dot"></span>
-        <span>RETROFORGE BENCH RECORD // REV. 05</span>
+        <span>RETROFORGE BENCH RECORD // REV. 06</span>
         <span>·</span>
         <span>PUNE / MUMBAI</span>
       </div>
@@ -46,20 +47,22 @@ document.querySelector('#bench-app').innerHTML = `
 
       <div class="bench-nav-strip">
         <a href="#power-setup" class="bench-nav-pill"><span>01</span> 19V 2A Power Rail</a>
-        <a href="#series-tester" class="bench-nav-pill highlight-pill"><span>02</span> Series Tester Board <small class="pill-new">NEW</small></a>
-        <a href="#murphy-dossier" class="bench-nav-pill"><span>03</span> Murphy Mini Master 4</a>
-        <a href="#philips-dossier" class="bench-nav-pill"><span>04</span> Philips 15A313L</a>
-        <a href="#why-radios" class="bench-nav-pill"><span>05</span> Why Vintage Radios?</a>
-        <a href="#mw-sw" class="bench-nav-pill"><span>06</span> What is MW & SW?</a>
+        <a href="#series-tester" class="bench-nav-pill"><span>02</span> Series Tester Board</a>
+        <a href="#radio-restorations" class="bench-nav-pill highlight-pill"><span>03</span> Radios Overview</a>
+        <a href="#murphy-dossier" class="bench-nav-pill"><span>04</span> Murphy Mini Master</a>
+        <a href="#philips-dossier" class="bench-nav-pill"><span>05</span> Philips 15A313L</a>
+        <a href="#philips-minor-dossier" class="bench-nav-pill highlight-pill"><span>06</span> Philips Minor 297 <small class="pill-new">NEW</small></a>
+        <a href="#why-radios" class="bench-nav-pill"><span>07</span> Why Vintage Radios?</a>
+        <a href="#mw-sw" class="bench-nav-pill"><span>08</span> What is MW & SW?</a>
         <a href="/index.html" class="bench-nav-pill return-pill">← Return to Main Notebook</a>
       </div>
     </section>
 
-    <!-- 01: Bench Apparatus & Project Cards -->
+    <!-- 01: Bench Apparatus & Power Instrumentation -->
     <section class="section-shell chapter" id="bench-apparatus" style="padding-top:60px;padding-bottom:70px">
       <div class="section-kicker">
-        <span>01 / BENCH APPARATUS & RESTORATION DOSSIERS</span>
-        <span>INTERACTIVE STEP-BY-STEP WORKBENCH GUIDES & PHOTOGRAPHY</span>
+        <span>01 / BENCH APPARATUS & POWER INSTRUMENTATION</span>
+        <span>SALVAGED POWER RAILS, BUCK REGULATORS & MAINS LIMITING GEAR</span>
       </div>
 
       <div class="section-heading" style="padding-bottom:10px">
@@ -67,7 +70,7 @@ document.querySelector('#bench-app').innerHTML = `
           Apparatus on the Bench.
         </h2>
         <p class="section-aside" style="max-width:340px">
-          Click any apparatus card below to open its full step-by-step rebuild guide, specifications, and teardown photography plates.
+          Core workbench power supplies and mains fault protection gear fabricated and rebuilt at RetroForge. Click either card to expand its full build log.
         </p>
       </div>
 
@@ -513,10 +516,31 @@ document.querySelector('#bench-app').innerHTML = `
           </div>
         </article>
 
-        <!-- CARD 03: Murphy Mini Master 4 -->
+      </div>
+    </section>
+
+    <!-- 02: Vintage Radio Restorations & Teardowns -->
+    <section class="section-shell chapter" id="radio-restorations" style="padding-top:60px;padding-bottom:70px">
+      <div class="section-kicker">
+        <span>02 / VINTAGE RADIO RESTORATIONS & TEARDOWNS</span>
+        <span>HISTORIC INDIAN SUPERHETERODYNE RECEIVERS, TEARDOWNS & IF ALIGNMENTS</span>
+      </div>
+
+      <div class="section-heading" style="padding-bottom:10px">
+        <h2 style="font-size:clamp(40px,5.2vw,70px);color:#373f2c">
+          Radios on the Bench.
+        </h2>
+        <p class="section-aside" style="max-width:340px">
+          Rescued from scrap markets and junk stalls — teardown archives, IF alignments, stage decoupling diagnostics, and preservation records. Click any radio card to open its dossier.
+        </p>
+      </div>
+
+      <div class="apparatus-stack">
+
+        <!-- RADIO 01: Murphy Mini Master 4 -->
         <article class="apparatus-card" id="murphy-dossier">
           <div class="apparatus-header-strip">
-            <span class="apparatus-kicker">APPARATUS 03 // 1968 GERMANIUM SUPERHET</span>
+            <span class="apparatus-kicker">RADIO 01 // 1968 GERMANIUM SUPERHET</span>
             <span class="apparatus-badge badge-diag">DIAGNOSING FILTERING STAGES</span>
           </div>
 
@@ -659,10 +683,10 @@ document.querySelector('#bench-app').innerHTML = `
           </div>
         </article>
 
-        <!-- CARD 04: Philips 15A313L -->
+        <!-- RADIO 02: Philips 15A313L -->
         <article class="apparatus-card" id="philips-dossier">
           <div class="apparatus-header-strip">
-            <span class="apparatus-kicker">APPARATUS 04 // 1982 DUAL-POWER SUPERHET</span>
+            <span class="apparatus-kicker">RADIO 02 // 1982 DUAL-POWER SUPERHET</span>
             <span class="apparatus-badge badge-active">RESTORED & ALIGNED</span>
           </div>
 
@@ -809,13 +833,159 @@ document.querySelector('#bench-app').innerHTML = `
           </div>
         </article>
 
+        <!-- RADIO 03: Philips Minor 297 Two-Band Mains Receiver -->
+        <article class="apparatus-card" id="philips-minor-dossier">
+          <div class="apparatus-header-strip">
+            <span class="apparatus-kicker">RADIO 03 // 1970S 2-BAND MAINS SUPERHETERODYNE</span>
+            <span class="apparatus-badge badge-intake">ACQUIRED · INTAKE & PRE-OPENING ASSESSMENT</span>
+          </div>
+
+          <div class="apparatus-summary">
+            <div class="summary-media">
+              <img src="/images/philips-minor-297-front.jpg" alt="Philips Minor 297 Two-Band Mains Receiver front faceplate" loading="lazy" />
+              <div class="summary-media-tag">PLATE 06 // PHILIPS MINOR 297 INTAKE</div>
+            </div>
+
+            <div class="summary-content">
+              <h3>Philips Minor 297 Two-Band Mains Receiver (c. 1970s)</h3>
+              <p>
+                Recently acquired from a vintage scrap seller: an authentic <strong>Philips Minor 297</strong> two-band mains radio manufactured in India circa the mid-to-late 1970s. The unit is in complete, unrestored condition and is <strong>yet to be opened</strong>. Featuring a 230V AC mains-powered superheterodyne architecture with Medium Wave (MW) and Short Wave (SW) bands, horizontal acoustic loudspeaker grille, and front-panel analog controls for Volume/Power, Band selection, and Station tuning. Below is the full intake dossier, historical context, anticipated internal architecture, and the non-destructive bench protocol prepared for opening and testing.
+              </p>
+
+              <div class="summary-chips">
+                <span class="summary-chip">ORIGIN: <strong>Philips India Ltd. (c. 1970s)</strong></span>
+                <span class="summary-chip">CIRCUIT: <strong>2-Band Superheterodyne (MW/SW)</strong></span>
+                <span class="summary-chip">POWER: <strong>230V AC Mains Operation</strong></span>
+                <span class="summary-chip">STATUS: <strong>Acquired · Yet to be Opened</strong></span>
+              </div>
+
+              <button type="button" class="dossier-toggle-btn" aria-expanded="false">
+                <span class="toggle-symbol">＋</span>
+                <span class="btn-label">Open Complete Step-by-Step Guide & Photos</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Expanded Content: Philips Minor 297 -->
+          <div class="apparatus-expanded-drawer">
+            <div class="guide-header-title">
+              <span class="step-eyebrow">ACQUISITION & INTAKE LOG // NON-DESTRUCTIVE PRESERVATION PROTOCOL</span>
+              <h4>Chassis Intake, Historical Analysis & Bench Preparation Guide</h4>
+            </div>
+
+            <div class="guide-steps-grid">
+              <div class="guide-step-card">
+                <div>
+                  <span class="step-eyebrow">STEP 01 // VINTAGE INTAKE & VISUAL SURVEY</span>
+                  <h5>Scrap Acquisition & External Inspection</h5>
+                  <p>
+                    Recovered from a local scrap dealer with complete original chassis casing, intact front knobs (Volume/Power, Band Selector, Tuning), and unbroken dial glass. Heavy surface grime and dust indicative of decades of storage. Inspection confirms original mains cord attached. Cabinet joints intact with no structural fractures.
+                  </p>
+                </div>
+                <div class="step-field-note">
+                  <strong>CONDITION:</strong> 100% complete original exterior; intact knobs and dial scale.
+                </div>
+              </div>
+
+              <div class="guide-step-card">
+                <div>
+                  <span class="step-eyebrow">STEP 02 // PRE-OPENING SAFETY & ISOLATION CHECKS</span>
+                  <h5>Cold Resistance & Mains Isolation Testing</h5>
+                  <p>
+                    Critical rule of vintage restoration: never plug an untested 50-year-old radio directly into wall power. Degraded paper capacitors, filter electrolytics, or insulation breakdown in the 230V step-down transformer will short out violently. Before popping the back cover, a digital multimeter is used to test primary winding cold resistance and check for &gt;20MΩ isolation to any exposed chassis metal.
+                  </p>
+                </div>
+                <div class="step-field-note">
+                  <strong>SAFETY RULE:</strong> Mandatory cold resistance & isolation test before applying voltage.
+                </div>
+              </div>
+
+              <div class="guide-step-card">
+                <div>
+                  <span class="step-eyebrow">STEP 03 // SERIES TESTER BOARD INITIAL ENERGIZATION</span>
+                  <h5>Dim Bulb Current Limiting First Power-Up</h5>
+                  <p>
+                    When ready for its first turn-on, the Philips Minor 297 will be connected exclusively through the RetroForge Series Tester Board (Dim Bulb Limiter) loaded with a 40W tungsten lamp. If internal filter capacitors or transformer windings have shorted, the tungsten filament glows bright, harmlessly absorbing all fault current and preventing fire or blown components.
+                  </p>
+                </div>
+                <div class="step-field-note">
+                  <strong>MAINS DEFENSE:</strong> Power strictly clamped through Series Tester Board tungsten ballast.
+                </div>
+              </div>
+
+              <div class="guide-step-card">
+                <div>
+                  <span class="step-eyebrow">STEP 04 // ANTICIPATED CIRCUITRY & ALIGNMENT ROADMAP</span>
+                  <h5>RF Front-End, 455 kHz IF & Audio Driver Inspection</h5>
+                  <p>
+                    Once opened, the chassis will be surveyed: cleaning decades of settled dust, inspecting the internal ferrite rod antenna for cracked cores, tracing the local oscillator coils, checking for dried can electrolytics, and assessing the discrete transistor line-up (typically BEL/Philips silicon or germanium transistors) and 455 kHz IF transformers before RF signal generator alignment.
+                  </p>
+                </div>
+                <div class="step-field-note">
+                  <strong>ARCHITECTURE:</strong> Superhet 2-band receiver with internal ferrite aerial & 455 kHz IF.
+                </div>
+              </div>
+            </div>
+
+            <div class="expanded-photo-gallery">
+              <figure class="expanded-photo-plate">
+                <img src="/images/philips-minor-297-front.jpg" alt="Philips Minor 297 Two-Band Mains Receiver front faceplate intake photo" loading="lazy" />
+                <figcaption>PLATE 06: Philips Minor 297 Two-Band Mains Receiver — Authentic uncleaned intake photo showing horizontal acoustic speaker grille, dial display, power lamp, and rotary controls.</figcaption>
+              </figure>
+            </div>
+
+            <table class="dossier-specs-table">
+              <tr>
+                <td>MODEL</td>
+                <td>Philips Minor 297 (Model 15RB297 / 2-Band Mains Receiver)</td>
+              </tr>
+              <tr>
+                <td>MANUFACTURER</td>
+                <td>Philips India Ltd. (Peico Electronics & Electricals Ltd.)</td>
+              </tr>
+              <tr>
+                <td>ERA</td>
+                <td>Circa mid-to-late 1970s (1975–1979)</td>
+              </tr>
+              <tr>
+                <td>WAVEBANDS</td>
+                <td>Medium Wave (MW 525–1605 kHz) & Short Wave (SW ~16–49m / 6–18 MHz)</td>
+              </tr>
+              <tr>
+                <td>MAINS POWER</td>
+                <td>230V AC Mains Operation (50 Hz Internal Step-Down Transformer)</td>
+              </tr>
+              <tr>
+                <td>CONTROLS</td>
+                <td>Power Indicator Lamp, Combined Off/Volume Switch, Band Selector, Flywheel Tuning</td>
+              </tr>
+              <tr>
+                <td>AERIAL SYSTEM</td>
+                <td>Internal High-Q Ferrite Rod (MW) + Rear External Antenna & Earth Terminals (SW)</td>
+              </tr>
+              <tr>
+                <td>LOUDSPEAKER</td>
+                <td>Internal High-Compliance Permanent Magnet Dynamic Loudspeaker</td>
+              </tr>
+              <tr>
+                <td>STATUS</td>
+                <td>Acquired from Scrap · Unopened & Intact · Awaiting Isolation & Series Test</td>
+              </tr>
+            </table>
+
+            <div class="drawer-collapse-bar">
+              <button type="button" class="btn-collapse-drawer">▲ Collapse Guide</button>
+            </div>
+          </div>
+        </article>
+
       </div>
     </section>
 
-    <!-- 02: Why Vintage Radios? -->
+    <!-- 03: Why Vintage Radios? -->
     <section class="section-shell chapter" id="why-radios" style="padding-top:60px;padding-bottom:70px;background:#ece8d8;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
       <div class="section-kicker">
-        <span>02 / PHILOSOPHY & CRAFT</span>
+        <span>03 / PHILOSOPHY & CRAFT</span>
         <span>WHY RESTORE VINTAGE RADIOS?</span>
       </div>
 
@@ -875,10 +1045,10 @@ document.querySelector('#bench-app').innerHTML = `
       </div>
     </section>
 
-    <!-- 03: What is MW and SW? -->
+    <!-- 04: What is MW and SW? -->
     <section class="section-shell chapter" id="mw-sw" style="padding-top:60px;padding-bottom:70px">
       <div class="section-kicker">
-        <span>03 / ELECTROMAGNETIC PHYSICS</span>
+        <span>04 / ELECTROMAGNETIC PHYSICS</span>
         <span>WHAT IS MEDIUM WAVE (MW) & SHORT WAVE (SW)?</span>
       </div>
 

@@ -530,6 +530,12 @@
   border-color: #dfb395;
 }
 
+.apparatus-badge.badge-intake {
+  background: #eee8d5;
+  color: #765622;
+  border-color: #cbbe97;
+}
+
 /* Compact Card Summary */
 .apparatus-summary {
   display: grid;

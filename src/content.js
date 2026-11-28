@@ -16,7 +16,7 @@ export const profile = {
   github: '',
   linkedin: '',
   location: 'Pune / Mumbai, India',
-  status: 'Diagnosing Murphy filtering stages & aligning Philips 15A313L',
+  status: 'Diagnosing Murphy filtering stages & intake assessment of Philips Minor 297',
 };
 
 export const projects = [
@@ -104,9 +104,46 @@ export const projects = [
     ],
   },
   {
-    id: 'panasonic',
+    id: 'philips-minor',
     number: '03',
     code: 'RF-03',
+    title: 'Philips Minor 297 Two-Band Mains Receiver',
+    subtitle: 'c. 1970s Indian 2-band superheterodyne mains radio — acquired from scrap, intake & pre-power assessment.',
+    category: 'VINTAGE RF / MAINS SUPERHET',
+    year: 1975,
+    decade: '1970s',
+    tags: ['Philips Minor', '297', '2-Band Mains', 'MW / SW', 'Pre-Teardown'],
+    color: 'ochre',
+    heroImage: '/images/philips-minor-297-front.jpg',
+    images: [
+      {
+        url: '/images/philips-minor-297-front.jpg',
+        caption: 'Philips Minor 297 front fascia showing horizontal acoustic speaker grille, 2-band MW/SW dial, power lamp, volume switch, band selector & flywheel tuning.',
+      },
+    ],
+    specs: {
+      Model: 'Philips Minor 297 Two-Band Mains Receiver',
+      Manufacturer: 'Philips India Ltd. (Peico Electronics & Electricals Ltd.)',
+      Era: 'Circa mid-to-late 1970s',
+      Bands: 'Medium Wave (MW 525–1605 kHz) & Short Wave (SW ~16–49m)',
+      PowerSupply: '230V AC Mains Operation (Internal Step-Down Transformer)',
+      Antenna: 'Internal Ferrite Rod Loopstick (MW) + External Aerial/Earth Terminals (SW)',
+      AudioOutput: 'Internal High-Efficiency Permanent Magnet Dynamic Loudspeaker',
+      Status: 'Acquired from scrap; intact chassis awaiting bench isolation & Series Tester check',
+    },
+    description: 'Rescued from a vintage scrap seller in uncleaned condition. An authentic 1970s Indian household mains radio featuring a solid horizontal plastic enclosure, acoustic loudspeaker grille, illuminated dial scale, and discrete rotary controls for Volume, Bands, and Station tuning.',
+    challenge: 'Currently completely unpowered and unopened. Powering a 50-year-old AC mains radio directly from 230V wall power without inspection risks catastrophic short-circuit if the power transformer insulation has broken down or if electrolytic filter capacitors have failed short.',
+    approach: 'Bench protocol requires non-destructive intake: first performing chassis external cleaning and back-cover removal, measuring transformer primary cold DC resistance and insulation resistance, followed by initial power-up strictly through the RetroForge Series Tester Board (Dim Bulb Limiter) to safely monitor fault current.',
+    notes: [
+      'Recently acquired from scrap seller — pristine unmolested chassis awaiting opening',
+      'Non-destructive intake protocol: isolation testing before initial power application',
+      'Mandatory first power-up through Series Tester Board to protect internal transformer',
+    ],
+  },
+  {
+    id: 'panasonic',
+    number: '04',
+    code: 'RF-04',
     title: 'Panasonic Cordless Handset',
     subtitle: '2002 DECT 6.0 1.9 GHz telephony teardown, keypad carbon matrix restoration.',
     category: 'TELEPHONY / RF',
@@ -192,6 +229,11 @@ export const hobbies = [
 ];
 
 export const benchGallery = [
+  {
+    url: '/images/philips-minor-297-front.jpg',
+    title: 'Philips Minor 297 Mains Receiver',
+    subtitle: '1970s 2-band MW/SW mains radio acquired from scrap, awaiting first bench opening & isolation testing.',
+  },
   {
     url: '/images/prestige-eliminator-chassis-cased.jpg',
     title: 'Prestige Car Cassette Battery Eliminator',
