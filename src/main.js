@@ -41,8 +41,7 @@ document.querySelector('#app').innerHTML = `
         </svg>
       </span>
       <span class="bench-pill-dot" aria-hidden="true"></span>
-      <span class="bench-pill-label">THE BENCH LAB</span>
-      <span class="bench-pill-tag">19V PSU & RADIOS ↗</span>
+      <span class="bench-pill-label">THE BENCH ↗</span>
     </a>
     <a href="#contact" class="nav-contact">Contact / Intake <span>05</span></a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">Menu</button>
@@ -140,10 +139,6 @@ document.querySelector('#app').innerHTML = `
           <div class="bench-photo-card">
             <div class="bench-photo-frame">
               <img src="/images/shaoor-soldering-bench.jpg" alt="Shaoor Ahmad Soldering at RetroForge Bench" loading="lazy" />
-            </div>
-            <div class="bench-photo-caption">
-              <strong>PLATE I // POINT-TO-POINT PROTOTYPING</strong>
-              <span>Shaoor wiring logic buses with flux smoke extraction at RetroForge.</span>
             </div>
           </div>
         </div>
