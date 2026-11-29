@@ -232,7 +232,13 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   height: 230px;
   object-fit: cover;
   display: block;
-  filter: contrast(1.04) brightness(.98);
+  /* Brown old paper / vintage warm print theme */
+  filter: sepia(0.68) contrast(1.12) brightness(0.93) saturate(1.18) hue-rotate(-14deg) !important;
+  transition: filter 0.35s ease, transform 0.35s ease;
+}
+.bench-photo-card:hover .bench-photo-frame img {
+  filter: sepia(0.58) contrast(1.15) brightness(0.96) saturate(1.22) hue-rotate(-12deg) !important;
+  transform: scale(1.02);
 }
 .bench-photo-caption {
   padding: 11px 4px 4px;
@@ -850,14 +856,11 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   transform: scale(1.02) !important;
 }
 
-/* Black & white imagery for laboratory apparatus & field archives */
-.img-bw,
-.media-bw img,
+/* "On the bench" section apparatus photos: crisp B&W only */
 .book-hero-img,
-.field-photo-img,
-.bench-photo-frame img,
-.dialog-photo-wrap img {
-  filter: grayscale(100%) contrast(1.18) brightness(0.96) !important;
+.media-bw img,
+.img-bw {
+  filter: grayscale(100%) contrast(1.16) brightness(0.97) !important;
   transition: filter 0.35s ease, transform 0.35s ease;
 }
 
@@ -877,11 +880,13 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   margin: 0 auto;
 }
 
+/* Field note photos: full rich natural color, perfectly squared and aligned */
 .field-photo-img {
   width: 100%;
   height: 128px;
   object-fit: cover;
   display: block;
+  filter: contrast(1.05) saturate(1.08) brightness(1.0) !important;
   border: 1px solid #b2ba9f;
   border-radius: 1px;
 }

@@ -138,7 +138,7 @@ document.querySelector('#app').innerHTML = `
           </div>
           <div class="bench-photo-card">
             <div class="bench-photo-frame">
-              <img src="/images/shaoor-soldering-bench.jpg" alt="Shaoor Ahmad Soldering at RetroForge Bench" class="img-bw" loading="lazy" />
+              <img src="/images/shaoor-soldering-bench.jpg" alt="Shaoor Ahmad Soldering at RetroForge Bench" loading="lazy" />
             </div>
           </div>
         </div>
@@ -459,7 +459,7 @@ document.querySelectorAll('[data-project]').forEach(button=>button.addEventListe
             ${p.images.map(img => `
               <figure class="dialog-photo-plate">
                 <div class="dialog-photo-wrap">
-                  <img src="${img.url}" alt="${img.caption || p.title}" class="img-bw" loading="lazy" />
+                  <img src="${img.url}" alt="${img.caption || p.title}" class="${p.isBw ? 'img-bw' : ''}" loading="lazy" />
                 </div>
                 <figcaption>${img.caption || ''}</figcaption>
               </figure>
