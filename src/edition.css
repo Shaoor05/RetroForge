@@ -830,66 +830,71 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   }
 }
 
-/* Repairman field note photo card & 4-card layout */
-.repairman-illustration {
+/* Repairman and Scrap field note photo card - aligned and upright */
+.repairman-illustration,
+.scrap-illustration {
   position: relative;
   width: 100%;
   height: 176px;
   display: flex;
   align-items: center;
   justify-content: center;
-  transform: rotate(-2.5deg);
-  transition: transform 0.4s ease;
+  transform: none !important;
+  margin: 0 auto;
 }
 
 .hobby-card:hover .repairman-illustration,
-.hobby-card.expanded .repairman-illustration {
-  transform: rotate(0deg) scale(1.02);
-}
-
-.scrap-illustration {
-  transform: rotate(2deg);
-}
-
+.hobby-card.expanded .repairman-illustration,
 .hobby-card:hover .scrap-illustration,
 .hobby-card.expanded .scrap-illustration {
-  transform: rotate(0deg) scale(1.02);
+  transform: scale(1.02) !important;
 }
 
-/* Black & white imagery for untested apparatus / pre-teardown log */
+/* Black & white imagery for laboratory apparatus & field archives */
 .img-bw,
-.media-bw img {
-  filter: grayscale(100%) contrast(1.15) brightness(0.96) !important;
-  transition: filter 0.35s ease;
+.media-bw img,
+.book-hero-img,
+.field-photo-img,
+.bench-photo-frame img,
+.dialog-photo-wrap img {
+  filter: grayscale(100%) contrast(1.18) brightness(0.96) !important;
+  transition: filter 0.35s ease, transform 0.35s ease;
 }
 
 .field-photo-frame {
   position: relative;
-  width: 195px;
-  background: #e8e2d4;
-  padding: 6px 6px 18px 6px;
-  border: 1px solid #c8c1ad;
-  box-shadow: 1px 3px 6px rgba(50, 45, 30, 0.12), inset 0 0 0 1px #f6f1e6;
-  border-radius: 1px;
+  width: 234px;
+  max-width: 90%;
+  background: #ebe5d5;
+  padding: 8px 8px 12px 8px;
+  border: 1.5px solid #aeb6a1;
+  box-shadow: 0 4px 12px rgba(45, 52, 35, 0.12), inset 0 0 0 1px #f8f4ea;
+  border-radius: 2px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  margin: 0 auto;
 }
 
 .field-photo-img {
   width: 100%;
-  height: 124px;
+  height: 128px;
   object-fit: cover;
-  object-position: center 30%;
   display: block;
-  filter: contrast(1.05) saturate(0.88) sepia(0.14);
-  border: 1px solid #b8b19c;
+  border: 1px solid #b2ba9f;
+  border-radius: 1px;
 }
 
 .field-photo-caption {
   display: block;
-  font: 6px var(--mono);
-  letter-spacing: 0.8px;
-  color: #7a7560;
+  font: 8.5px var(--mono);
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  color: #4b563a;
   text-align: center;
-  margin-top: 4px;
+  margin-top: 7px;
+  text-transform: uppercase;
 }
 
 .hobby-card.expanded .hobby-note {
@@ -1093,53 +1098,110 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
 /* Left Leaf (Plate Visual) */
 .book-leaf-left {
   position: relative;
-  padding: 24px 22px 24px 34px;
+  padding: 22px 24px 22px 32px;
   background: #f7f3e8;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  border-right: 1px solid #e2dac9;
-}
-.leaf-corner-stamp {
-  display: flex;
-  justify-content: space-between;
-  font: 9px var(--mono);
-  color: #7a846c;
-  letter-spacing: 0.9px;
-  border-bottom: 1px dashed #cfc7b4;
-  padding-bottom: 6px;
-  margin-bottom: 12px;
-}
-.leaf-corner-stamp strong {
-  color: #3a442a;
+  border-right: 1px solid #e0d8c6;
+  gap: 12px;
 }
 
-.leaf-visual-wrap {
+.leaf-plate-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font: 10px var(--mono);
+  border-bottom: 1px dashed #b8c1a9;
+  padding-bottom: 8px;
+}
+.plate-stamp {
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: #3b462c;
+  text-transform: uppercase;
+}
+.plate-cat {
+  letter-spacing: 0.8px;
+  color: #727c62;
+}
+
+.book-plate-visual {
   flex: 1;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 16px;
-  background: #eee8d8;
-  border: 1px solid #d2cab6;
-  border-radius: 2px;
-  box-shadow: inset 0 0 12px rgba(60, 50, 30, 0.05);
-  min-height: 220px;
+  width: 100%;
+  min-height: 250px;
+  max-height: 310px;
+  background: #eae4d2;
+  border: 1.5px solid #b8c1a9;
+  border-radius: 3px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 0 16px rgba(45, 52, 35, 0.08);
 }
-.leaf-visual-wrap svg {
+
+.book-plate-visual .project-visual {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 250px !important;
+  border: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  position: relative !important;
+  cursor: pointer;
+  box-shadow: none !important;
+}
+
+.book-photo-display {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+.book-hero-img {
   max-width: 100%;
   max-height: 220px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  border-radius: 2px;
+  box-shadow: 0 4px 14px rgba(35, 42, 26, 0.16);
+  border: 1px solid #b2ba9e;
+}
+
+.book-plate-visual svg {
+  max-width: 90%;
+  max-height: 200px;
   filter: drop-shadow(0 4px 10px rgba(40, 48, 30, 0.12));
 }
 
-.leaf-visual-meta {
+.leaf-plate-footer {
   display: flex;
   justify-content: space-between;
-  margin-top: 12px;
+  align-items: center;
+  border-top: 1px dashed #b8c1a9;
   padding-top: 8px;
-  border-top: 1px dashed #cfc7b4;
+}
+.leaf-inspect-hint {
   font: 9px var(--mono);
-  color: #798369;
+  color: #687357;
+  letter-spacing: 0.8px;
+}
+.leaf-tab-index {
+  font: 10px var(--mono);
+  font-weight: 700;
+  color: #3b462c;
   letter-spacing: 0.6px;
 }
 
@@ -1157,126 +1219,156 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
 
 /* Right Leaf (Engineering Log Content) */
 .book-leaf-right {
-  padding: 24px 30px 24px 24px;
+  padding: 24px 30px 24px 26px;
   background: #fbf7ee;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: 10px;
 }
 
-.leaf-header-sub {
+.leaf-log-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 8px;
+  margin-bottom: 4px;
 }
 .leaf-kicker {
   font: 10px var(--mono);
   font-weight: 700;
   letter-spacing: 1.2px;
-  color: #788562;
+  color: #556242;
   text-transform: uppercase;
 }
 .leaf-status-tag {
   font: 9px var(--mono);
-  background: #e2dac7;
-  color: #495437;
+  background: #dfe6d2;
+  color: #3d472c;
   padding: 2px 7px;
   border-radius: 2px;
-  border: 1px solid #bfb7a1;
+  border: 1px solid #b2bc9e;
   letter-spacing: 0.6px;
 }
+.leaf-status-tag.tag-bw {
+  background: #39422b;
+  color: #f7f4ea;
+  border-color: #262c1c;
+}
 
-.leaf-project-title {
-  display: block;
+.leaf-radio-title {
+  margin: 0;
+}
+.book-title-btn {
   font-family: var(--serif);
   font-size: clamp(24px, 2.5vw, 32px);
   font-weight: 600;
   line-height: 1.15;
-  color: #252d1a;
+  color: #232b17;
   background: none;
   border: none;
   padding: 0;
   text-align: left;
   cursor: pointer;
-  margin-bottom: 8px;
   transition: color 0.2s ease;
 }
-.leaf-project-title:hover {
-  color: #8c4c2f;
+.book-title-btn:hover {
+  color: #a46545;
   text-decoration: underline;
   text-decoration-thickness: 1.5px;
 }
 
-.leaf-subtitle {
+.leaf-radio-subtitle {
   font-size: 13.5px;
-  line-height: 1.65;
-  color: #4a543b;
-  margin-bottom: 14px;
+  line-height: 1.6;
+  color: #444e36;
+  margin: 0;
 }
 
-/* Spec Data Grid */
-.leaf-spec-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 6px 12px;
-  padding: 10px 14px;
-  background: #ede6d4;
-  border: 1px solid #cac1aa;
-  border-left: 3px solid #63714b;
+/* Archival Specs Panel - Laboratory Instrument Theme */
+.leaf-specs-panel {
+  background: #eae4d0;
+  border: 1.5px solid #bdc5ab;
+  border-left: 4px solid #4a5636;
   border-radius: 2px;
-  margin-bottom: 14px;
-}
-.leaf-spec-item {
+  padding: 11px 16px;
   display: flex;
   flex-direction: column;
   gap: 2px;
+  box-shadow: inset 0 0 8px rgba(60, 68, 45, 0.04);
 }
-.spec-label {
-  font: 8.5px var(--mono);
-  letter-spacing: 0.8px;
-  color: #7d876d;
+.leaf-spec-row {
+  display: grid;
+  grid-template-columns: 86px 1fr;
+  align-items: baseline;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px dashed #cfd6be;
+}
+.leaf-spec-row:last-child {
+  border-bottom: none;
+  padding-bottom: 2px;
+}
+.leaf-spec-row .spec-label {
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  color: #556240;
   text-transform: uppercase;
 }
-.spec-val {
-  font: 11px var(--mono);
-  font-weight: 600;
-  color: #2b331f;
+.leaf-spec-row .spec-value {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.55;
+  color: #272f1b;
+  text-align: left;
 }
 
-/* Tags */
-.leaf-tags-row {
+/* Archival Tags List - Clear Stamped Badge Theme */
+.leaf-tags-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 5px;
-  margin-bottom: 18px;
+  gap: 8px;
+  margin: 6px 0 10px 0;
 }
-.leaf-tags-row span {
-  font: 9.5px var(--mono);
-  padding: 3px 8px;
-  background: #e6dfcd;
-  color: #4b5539;
-  border: 1px solid #ccc3ae;
+.leaf-tag {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  padding: 4px 10px;
+  background: #e2dbca;
+  color: #3b462d;
+  border: 1px solid #b7c0a6;
   border-radius: 2px;
+  box-shadow: 1px 1px 2px rgba(45, 52, 35, 0.06);
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+.leaf-tag:hover {
+  background: #d8d0bd;
+  color: #202715;
+  border-color: #8c9779;
 }
 
-/* Bottom Action Row */
-.leaf-actions-row {
+/* Leaf Bottom Actions */
+.leaf-actions {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
   flex-wrap: wrap;
   padding-top: 10px;
   border-top: 1px dashed #cfc7b4;
 }
-.leaf-dossier-btn {
+.book-open-dossier-btn {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 9px 16px;
+  gap: 10px;
+  padding: 9px 18px;
   background: #475434;
-  color: #f7f3e8;
+  color: #f7f3e8 !important;
   border: 1px solid #333d24;
   border-radius: 2px;
   font: 11px var(--mono);
@@ -1285,23 +1377,24 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   transition: all 0.2s ease;
   box-shadow: 0 2px 5px rgba(35, 42, 26, 0.15);
 }
-.leaf-dossier-btn:hover {
+.book-open-dossier-btn:hover {
   background: #5b6a44;
-  color: #ffffff;
+  color: #ffffff !important;
   transform: translateY(-1px);
 }
-.leaf-bench-link {
+.book-bench-deep-link {
   display: inline-flex;
   align-items: center;
   gap: 6px;
   font: 10.5px var(--mono);
-  color: #5a6646;
+  font-weight: 600;
+  color: #556242;
   text-decoration: none;
-  border-bottom: 1px solid #9aa585;
+  border-bottom: 1px solid #8e9c78;
   padding-bottom: 1px;
-  transition: color 0.2s ease, border-color 0.2s ease;
+  transition: all 0.2s ease;
 }
-.leaf-bench-link:hover {
+.book-bench-deep-link:hover {
   color: #272f1b;
   border-color: #272f1b;
 }

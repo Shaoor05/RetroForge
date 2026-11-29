@@ -138,7 +138,7 @@ document.querySelector('#app').innerHTML = `
           </div>
           <div class="bench-photo-card">
             <div class="bench-photo-frame">
-              <img src="/images/shaoor-soldering-bench.jpg" alt="Shaoor Ahmad Soldering at RetroForge Bench" loading="lazy" />
+              <img src="/images/shaoor-soldering-bench.jpg" alt="Shaoor Ahmad Soldering at RetroForge Bench" class="img-bw" loading="lazy" />
             </div>
           </div>
         </div>
@@ -232,11 +232,11 @@ document.querySelector('#app').innerHTML = `
                     </div>
 
                     <div class="book-plate-visual">
-                      <button class="project-visual ${p.color} ${p.isBw ? 'img-bw' : ''}" data-project="${p.id}" aria-label="Examine ${p.title}">
+                      <button class="project-visual ${p.color}" data-project="${p.id}" aria-label="Examine ${p.title}">
                         <div class="project-depth">
                           ${p.heroImage ? `
-                            <div class="book-photo-display ${p.isBw ? 'img-bw' : ''}">
-                              <img src="${p.heroImage}" alt="${p.title}" class="book-hero-img ${p.isBw ? 'img-bw' : ''}" loading="lazy" />
+                            <div class="book-photo-display">
+                              <img src="${p.heroImage}" alt="${p.title}" class="book-hero-img img-bw" loading="lazy" />
                             </div>
                           ` : (illustrations[p.id] || illustrations.radio)}
                         </div>
@@ -459,7 +459,7 @@ document.querySelectorAll('[data-project]').forEach(button=>button.addEventListe
             ${p.images.map(img => `
               <figure class="dialog-photo-plate">
                 <div class="dialog-photo-wrap">
-                  <img src="${img.url}" alt="${img.caption || p.title}" class="${p.isBw ? 'img-bw' : ''}" loading="lazy" />
+                  <img src="${img.url}" alt="${img.caption || p.title}" class="img-bw" loading="lazy" />
                 </div>
                 <figcaption>${img.caption || ''}</figcaption>
               </figure>
