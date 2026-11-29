@@ -927,4 +927,76 @@
   font-size: 11.5px;
 }
 
+/* Black & White Media for Untested Radios Intake Archive */
+.media-bw img,
+.img-bw {
+  filter: grayscale(100%) contrast(1.16) brightness(0.96) !important;
+  transition: filter 0.35s ease;
+}
+
+.media-bw:hover img,
+.apparatus-card:hover .img-bw {
+  filter: grayscale(100%) contrast(1.22) brightness(1.0) !important;
+}
+
+.badge-queue {
+  background: #393f30 !important;
+  color: #e5ecd6 !important;
+  border: 1px solid #5a6646 !important;
+  letter-spacing: 0.9px;
+}
+
+/* Queue Models Grid within the Summary Card */
+.queue-models-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 16px 0 18px;
+}
+
+.queue-model-card {
+  background: #e6e0d0;
+  border: 1px solid #bcc4ab;
+  border-left: 3px solid #5f6c48;
+  padding: 8px 12px;
+  border-radius: 2px;
+}
+
+.queue-model-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 2px;
+}
+
+.queue-model-name {
+  font-family: var(--serif);
+  font-size: 15px;
+  font-weight: 600;
+  color: #272f1c;
+}
+
+.queue-model-year {
+  font: 9.5px var(--mono);
+  color: #825f38;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.queue-model-type {
+  display: block;
+  font: 9.5px var(--mono);
+  color: #5d674b;
+  line-height: 1.4;
+}
+
+@media (max-width: 760px) {
+  .queue-models-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+
+
 

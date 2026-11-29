@@ -847,6 +847,22 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   transform: rotate(0deg) scale(1.02);
 }
 
+.scrap-illustration {
+  transform: rotate(2deg);
+}
+
+.hobby-card:hover .scrap-illustration,
+.hobby-card.expanded .scrap-illustration {
+  transform: rotate(0deg) scale(1.02);
+}
+
+/* Black & white imagery for untested apparatus / pre-teardown log */
+.img-bw,
+.media-bw img {
+  filter: grayscale(100%) contrast(1.15) brightness(0.96) !important;
+  transition: filter 0.35s ease;
+}
+
 .field-photo-frame {
   position: relative;
   width: 195px;

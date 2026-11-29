@@ -174,6 +174,44 @@ export const projects = [
       'Dynamic transducer leads inspected and strain-relief clip reseated',
     ],
   },
+  {
+    id: 'radios-to-come',
+    number: '05',
+    code: 'RF-QUEUE',
+    title: 'Radios to Come (Awaiting Teardown)',
+    subtitle: 'Philips Tiger, Bahadur Deluxe, 155 Cassette Recorder & Champion — yet to be opened and analyzed.',
+    category: 'INTAKE BATCH / B&W ARCHIVE',
+    year: '1970s–90s',
+    decade: 'Pre-Teardown',
+    tags: ['Awaiting Teardown', 'Monochrome Log', 'Philips India', 'Series Test Queue'],
+    color: 'sand',
+    heroImage: '/images/radios-to-come-batch.jpg',
+    isBw: true,
+    images: [
+      {
+        url: '/images/radios-to-come-batch.jpg',
+        caption: 'B&W Intake photo of 4 vintage rescues: Philips Tiger (c. 1970s–80s), Philips Bahadur Deluxe (c. 1970s–80s), Philips 155 Cassette Recorder (c. late 1970s–80s), and Philips Champion (c. 1980s–90s).',
+      },
+    ],
+    specs: {
+      Batch: '4 Vintage Rescues (Philips India)',
+      PhilipsTiger: 'c. 1970s – 1980s (MW Portable Transistor)',
+      PhilipsBahadur: 'c. 1970s – 1980s (2-Band MW/SW Portable)',
+      Philips155Cassette: 'c. late 1970s – 1980s (Electronic Auto Stop Deck)',
+      PhilipsChampion: 'c. 1980s – 1990s (Multi-Band MW/FM/SW Receiver)',
+      Photography: 'Monochrome (Signifying Untested Pre-Teardown Status)',
+    },
+    description: 'A batch of four discarded vintage receivers and tape transports rescued from scrap street stalls. Photographed in black and white because they are yet to be opened, diagnosed on the series tester, and torn down.',
+    challenge: 'Completely untested and unopened. Degraded paper capacitors, dried electrolytics, or damaged mains transformer coils could short out if energized without bench current limiting.',
+    approach: 'Mandatory non-destructive intake: cold DC isolation measurement, casing cleaning, and first power-up strictly through the RetroForge Series Tester Board with a tungsten ballast before publishing teardown dossiers.',
+    notes: [
+      'Philips Tiger (c. 1970s–1980s): MW portable transistor',
+      'Philips Bahadur / Bahadur Deluxe (c. 1970s–1980s): 2-band MW/SW portable',
+      'Philips 155 Cassette Recorder (c. late 1970s–1980s): tape deck & radio',
+      'Philips Champion (c. 1980s–1990s): multi-band MW/FM/SW portable',
+      'Monochrome photography marks pre-diagnostic laboratory status',
+    ],
+  },
 ];
 
 export const journey = [
@@ -222,6 +260,17 @@ export const hobbies = [
 ];
 
 export const benchGallery = [
+  {
+    url: '/images/chor-bazaar-scrap-hunt.jpg',
+    title: 'Chor Bazaar Scrap Salvage Hunt',
+    subtitle: 'Street stalls and pavement tarpaulins loaded with discarded boomboxes, motors, and vintage electronics in Pune/Mumbai.',
+  },
+  {
+    url: '/images/radios-to-come-batch.jpg',
+    title: 'Intake Queue: Radios to Come (B&W)',
+    subtitle: 'Philips Tiger, Bahadur Deluxe, 155 Cassette Recorder, and Champion awaiting series limiter power diagnostics and chassis teardowns.',
+    isBw: true,
+  },
   {
     url: '/images/shaoor-veteran-repairman-workshop.jpg',
     title: 'Street Workshop Mentorship',

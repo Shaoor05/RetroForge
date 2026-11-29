@@ -979,6 +979,164 @@ document.querySelector('#bench-app').innerHTML = `
           </div>
         </article>
 
+        <!-- RADIO 04: Intake Queue — Radios to Come -->
+        <article class="apparatus-card" id="radios-to-come-dossier">
+          <div class="apparatus-header-strip">
+            <span class="apparatus-kicker">RADIO 04 // INTAKE BATCH · RADIOS TO COME</span>
+            <span class="apparatus-badge badge-queue">PRE-TEARDOWN QUEUE · B&amp;W ARCHIVE</span>
+          </div>
+
+          <div class="apparatus-summary">
+            <div class="summary-media media-bw">
+              <img src="/images/radios-to-come-batch.jpg" alt="Vintage radio intake batch awaiting teardown: Philips Tiger, Bahadur Deluxe, 155 Cassette Recorder, and Champion" class="img-bw" loading="lazy" />
+              <div class="summary-media-tag">PLATE 07 // RADIOS TO COME (B&amp;W LOG)</div>
+            </div>
+
+            <div class="summary-content">
+              <h3>Radios to Come (Awaiting Teardown &amp; Analysis)</h3>
+              <p>
+                Four authentic vintage units recently rescued from scrap street stalls and junk bins. These receivers are <strong>yet to be opened, torn down, or electrically analyzed</strong> on the bench. Per RetroForge lab convention, they are catalogued here in <strong>black and white</strong> to signify their untested, pre-diagnostic state — awaiting cold isolation testing and safe series limiter power-up before component teardown dossiers are documented.
+              </p>
+
+              <!-- Names and Tentative Years as requested -->
+              <div class="queue-models-grid">
+                <div class="queue-model-card">
+                  <div class="queue-model-header">
+                    <span class="queue-model-name">Philips Tiger</span>
+                    <span class="queue-model-year">c. 1970s – 1980s</span>
+                  </div>
+                  <span class="queue-model-type">Medium Wave Portable Transistor Radio</span>
+                </div>
+                <div class="queue-model-card">
+                  <div class="queue-model-header">
+                    <span class="queue-model-name">Philips Bahadur / Bahadur Deluxe</span>
+                    <span class="queue-model-year">c. 1970s – 1980s</span>
+                  </div>
+                  <span class="queue-model-type">Two-Band MW/SW Portable Transistor Radio</span>
+                </div>
+                <div class="queue-model-card">
+                  <div class="queue-model-header">
+                    <span class="queue-model-name">Philips 155 Cassette Recorder</span>
+                    <span class="queue-model-year">c. late 1970s – 1980s</span>
+                  </div>
+                  <span class="queue-model-type">Electronic Auto Stop Radio Cassette Deck</span>
+                </div>
+                <div class="queue-model-card">
+                  <div class="queue-model-header">
+                    <span class="queue-model-name">Philips Champion</span>
+                    <span class="queue-model-year">c. 1980s – 1990s</span>
+                  </div>
+                  <span class="queue-model-type">Multi-Band MW / FM / SW Portable Receiver</span>
+                </div>
+              </div>
+
+              <div class="summary-chips">
+                <span class="summary-chip">INTAKE: <strong>4 Vintage Rescues</strong></span>
+                <span class="summary-chip">STATUS: <strong>Yet to be Opened &amp; Analyzed</strong></span>
+                <span class="summary-chip">LOG: <strong>Black &amp; White Archive Plate</strong></span>
+                <span class="summary-chip">NEXT: <strong>Series Tester Board Isolation</strong></span>
+              </div>
+
+              <button type="button" class="dossier-toggle-btn" aria-expanded="false">
+                <span class="toggle-symbol">＋</span>
+                <span class="btn-label">Open Complete Step-by-Step Guide & Photos</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Expanded Content: Radios to Come -->
+          <div class="apparatus-expanded-drawer">
+            <div class="guide-header-title">
+              <span class="step-eyebrow">PRE-DIAGNOSTIC ARCHIVE // INTAKE PROTOCOL</span>
+              <h4>Batch Intake Protocol &amp; Upcoming Teardown Roadmap</h4>
+            </div>
+
+            <div class="guide-steps-grid">
+              <div class="guide-step-card">
+                <div>
+                  <span class="step-eyebrow">PROTOCOL 01 // WHY BLACK &amp; WHITE?</span>
+                  <h5>Visual Representation of Untested Circuitry</h5>
+                  <p>
+                    Units photographed in black and white denote hardware whose internal health, transformer insulation, and electrolytic status remain completely unknown. Until a chassis is safely opened, cleared of decades of scrap dust, and cold-checked on the bench, it remains in monochrome.
+                  </p>
+                </div>
+                <div class="step-field-note">
+                  <strong>LAB CONVENTION:</strong> Monochrome photography signifies pre-diagnostic status.
+                </div>
+              </div>
+
+              <div class="guide-step-card">
+                <div>
+                  <span class="step-eyebrow">PROTOCOL 02 // CASSETTE &amp; TRANSISTOR INTAKE</span>
+                  <h5>Mechanical Transport vs. Superhet RF Stages</h5>
+                  <p>
+                    This batch splits into two technical disciplines: the Philips 155 requires mechanical tape transport servicing (belt replacement, capstan pinch-roller resurfacing, and inductive head demagnetizing); while the Tiger, Bahadur, and Champion portable radios require RF front-end tracking, 455 kHz IF alignment, and recapping dried electrolytics.
+                  </p>
+                </div>
+                <div class="step-field-note">
+                  <strong>DUAL ROADMAP:</strong> Audio transport mechanics + superheterodyne RF stages.
+                </div>
+              </div>
+
+              <div class="guide-step-card">
+                <div>
+                  <span class="step-eyebrow">PROTOCOL 03 // MANDATORY BENCH ISOLATION</span>
+                  <h5>Current-Clamped Initial Power-Up</h5>
+                  <p>
+                    None of these receivers will ever be connected directly to unbuffered 230V mains. The mains-capable models will first undergo DC coil resistance tests and chassis leakage verification, followed by powered testing strictly clamped through the RetroForge Series Tester Board loaded with a 40W tungsten lamp.
+                  </p>
+                </div>
+                <div class="step-field-note">
+                  <strong>MAINS DEFENSE:</strong> First energization strictly via Series Tester current limiter.
+                </div>
+              </div>
+
+              <div class="guide-step-card">
+                <div>
+                  <span class="step-eyebrow">PROTOCOL 04 // SCHEMATIC RECONSTRUCTION</span>
+                  <h5>Tracing Discrete Layouts From First Principles</h5>
+                  <p>
+                    Because factory service documentation for vintage Indian-assembled consumer portables is rarely archived, each PCB layout, transistor pinout, and IF transformer lead will be traced and hand-drafted into the RetroForge notebook during teardown.
+                  </p>
+                </div>
+                <div class="step-field-note">
+                  <strong>DOCUMENTATION:</strong> Component tracing and notebook schematic capture.
+                </div>
+              </div>
+            </div>
+
+            <div class="expanded-photo-gallery">
+              <figure class="expanded-photo-plate media-bw">
+                <img src="/images/radios-to-come-batch.jpg" alt="Philips Tiger, Bahadur Deluxe, 155 Cassette Recorder, and Champion awaiting teardowns" class="img-bw" loading="lazy" />
+                <figcaption>PLATE 07: Intake batch of 4 vintage rescues awaiting teardowns — Philips Tiger (c. 1970s–80s), Philips Bahadur Deluxe (c. 1970s–80s), Philips 155 Cassette Recorder (c. late 1970s–80s), and Philips Champion (c. 1980s–90s) in black and white pre-teardown log.</figcaption>
+              </figure>
+            </div>
+
+            <table class="dossier-specs-table">
+              <tr>
+                <td>INTAKE BATCH</td>
+                <td>4 Discarded Vintage Portable Radios &amp; Cassette Decks</td>
+              </tr>
+              <tr>
+                <td>MODELS IN QUEUE</td>
+                <td>Philips Tiger · Philips Bahadur Deluxe · Philips 155 Cassette Recorder · Philips Champion</td>
+              </tr>
+              <tr>
+                <td>TENTATIVE DATES</td>
+                <td>Circa 1970s – 1990s (Manufactured in India by Philips)</td>
+              </tr>
+              <tr>
+                <td>STATUS</td>
+                <td>Intact &amp; Unopened · Awaiting Cold Isolation &amp; Series Tester Power Diagnostics</td>
+              </tr>
+            </table>
+
+            <div class="drawer-collapse-bar">
+              <button type="button" class="btn-collapse-drawer">▲ Collapse Guide</button>
+            </div>
+          </div>
+        </article>
+
       </div>
     </section>
 

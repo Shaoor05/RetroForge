@@ -165,7 +165,7 @@ document.querySelector('#app').innerHTML = `
       <div class="section-kicker"><span>02 / APPARATUS & TEARDOWNS</span><span>VINTAGE RADIOS ON THE BENCH</span></div>
       <div class="section-heading">
         <h2 id="work-title"><span class="heading-line">On the bench.</span></h2>
-        <p class="section-aside">Three apparatus case studies.<br/>Visit <a href="/bench.html" class="text-link" style="border-bottom:1px solid #7c8965;font-weight:600">The Bench</a> for power supplies, Series Tester Board, MW/SW guides & workbench equipment.</p>
+        <p class="section-aside">Apparatus case studies &amp; intake archives.<br/>Visit <a href="/bench.html" class="text-link" style="border-bottom:1px solid #7c8965;font-weight:600">The Bench</a> for power supplies, Series Tester Board, MW/SW guides &amp; workbench equipment.</p>
       </div>
       <div class="project-grid">
         ${projects.map(p => `
@@ -339,7 +339,7 @@ document.querySelectorAll('[data-project]').forEach(button=>button.addEventListe
             ${p.images.map(img => `
               <figure class="dialog-photo-plate">
                 <div class="dialog-photo-wrap">
-                  <img src="${img.url}" alt="${img.caption || p.title}" loading="lazy" />
+                  <img src="${img.url}" alt="${img.caption || p.title}" class="${p.isBw ? 'img-bw' : ''}" loading="lazy" />
                 </div>
                 <figcaption>${img.caption || ''}</figcaption>
               </figure>
