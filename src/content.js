@@ -7,15 +7,15 @@ export const profile = {
   personalInitials: 'SA',
   brand: 'RetroForge',
   role: 'Electronics & Telecommunication Engineer',
-  subrole: 'B.Tech EnTC Student at VIIT Pune · Vintage Radio Restorer & Maker',
+  subrole: 'B.Tech EnTC Student at VIIT · Vintage Radio Restorer & Maker',
   intro: "I take apart things other people throw away — radios, phones, tape decks from the 1940s to the 2000s — and figure out what's inside them. This is my notebook: authentic superhet teardowns, salvaged bench power units, and lessons from the workbench.",
-  about: "I'm an Electronics & Telecommunication engineering student at Vishwakarma Institute of Information Technology (VIIT), Pune (2023–present). Outside of coursework, I hunt through scrap markets and junkyards for discarded electronics, driven by curiosity about embedded hardware and circuit working principles, documenting it all on RetroForge.",
+  about: "I'm an Electronics & Telecommunication engineering student at Vishwakarma Institute of Information Technology (VIIT) (2023–present). Outside of coursework, I hunt through scrap markets and junkyards for discarded electronics, driven by curiosity about embedded hardware and circuit working principles, documenting it all on RetroForge.",
   philosophy: "I'm not an expert. I'm a few years into a hobby that started with curiosity about what's actually inside these things, and most of what I know I've learned from getting it wrong first. RetroForge is where I document that process — the repairs that worked, the ones that didn't, and the bench apparatus I build along the way.",
   email: 'shaoor.retroforge@gmail.com',
   upiId: 'shaoor.retroforge@upi',
   github: '',
   linkedin: '',
-  location: 'Pune / Mumbai, India',
+  location: 'India',
   status: 'Diagnosing Murphy filtering stages & intake assessment of Philips Minor 297',
 };
 
@@ -219,8 +219,8 @@ export const journey = [
     date: '2023 — PRESENT',
     type: 'STUDY',
     title: 'B.Tech in Electronics & Telecommunication',
-    place: 'Vishwakarma Institute of Information Technology (VIIT), Pune',
-    description: 'Undergraduate engineering studies in analog circuit design, digital systems, signals & communications, RF fundamentals, and microcontrollers at VIIT Pune. Laboratory analysis connecting theoretical math with physical circuit behavior.',
+    place: 'Vishwakarma Institute of Information Technology (VIIT)',
+    description: 'Undergraduate engineering studies in analog circuit design, digital systems, signals & communications, RF fundamentals, and microcontrollers at VIIT. Laboratory analysis connecting theoretical math with physical circuit behavior.',
   },
   {
     date: '2024 — 2025',
@@ -233,7 +233,7 @@ export const journey = [
     date: '2026 — PRESENT',
     type: 'FOUNDED',
     title: 'Created RetroForge & Hardware Archives',
-    place: 'The Workbench Notebook // Pune',
+    place: 'The Workbench Notebook',
     description: 'Created RetroForge in 2026 as a dedicated laboratory notebook and public archive. Systematically documenting vintage superheterodyne radio teardowns, circuit diagnostics, repair failures, and lessons learned from things other people throw away.',
   },
 ];
@@ -242,13 +242,13 @@ export const hobbies = [
   {
     id: 'camera',
     title: 'Scrap market salvage',
-    label: 'CHOR BAZAAR & JUNK RUNS / PUNE-MUMBAI',
+    label: 'CHOR BAZAAR & JUNK RUNS',
     text: 'Early mornings digging through street stalls, scrap piles, and surplus electronic bins. Looking for heavy steel chassis, vintage Bakelite radios, and salvageable transformers with good iron cores.',
   },
   {
     id: 'repairman',
     title: 'The veteran repairman',
-    label: 'STREET WORKSHOP MENTORSHIP / PUNE',
+    label: 'STREET WORKSHOP MENTORSHIP',
     text: 'I spent hours at the counter of an elderly roadside electronics repairman. He doesn\'t know formal academic jargon or textbook formulas, but carries decades of pure, intuitive practical knowledge gained over a lifetime of fixing radios, tape heads, and circuits. Learning from him gave me the hands-on diagnostic reality that university engineering curricula always lag behind.',
   },
   {
@@ -263,7 +263,7 @@ export const benchGallery = [
   {
     url: '/images/chor-bazaar-scrap-hunt.jpg',
     title: 'Chor Bazaar Scrap Salvage Hunt',
-    subtitle: 'Street stalls and pavement tarpaulins loaded with discarded boomboxes, motors, and vintage electronics in Pune/Mumbai.',
+    subtitle: 'Street stalls and pavement tarpaulins loaded with discarded boomboxes, motors, and vintage electronics.',
   },
   {
     url: '/images/radios-to-come-batch.jpg',

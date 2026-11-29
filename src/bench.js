@@ -35,8 +35,6 @@ document.querySelector('#bench-app').innerHTML = `
       <div class="bench-hero-tag">
         <span class="dot"></span>
         <span>RETROFORGE BENCH RECORD // REV. 06</span>
-        <span>·</span>
-        <span>PUNE / MUMBAI</span>
       </div>
 
       <h1>The Workbench.</h1>
@@ -1284,7 +1282,7 @@ document.querySelector('#bench-app').innerHTML = `
               <strong>Propagation Physics:</strong> SW does not depend on groundwave propagation. Instead, high-frequency electromagnetic waves shoot skyward into the ionosphere. In the F1 and F2 layers (150 to 400 km altitude), intense solar radiation creates dense free-electron clouds that act as a colossal natural mirror, refracting the radio waves back downward.
             </p>
             <p>
-              <strong>Skip Zones & Multi-Hop:</strong> A single "hop" can bridge 2,000 to 4,000 km. The signal strikes the earth or ocean, reflects back up to the ionosphere, and bounces again. Through multiple hops, a 100-watt transmitter in London or Tashkent can be received on a portable radio in Pune or Mumbai.
+              <strong>Skip Zones & Multi-Hop:</strong> A single "hop" can bridge 2,000 to 4,000 km. The signal strikes the earth or ocean, reflects back up to the ionosphere, and bounces again. Through multiple hops, a 100-watt transmitter in London or Tashkent can be received on a portable radio thousands of kilometers away.
             </p>
             <p>
               <strong>The Tuning Experience:</strong> Short Wave is an organic, living medium. You hear the Doppler shift of fading signals, eerie heterodyne whistle tones, Morse code (CW) chirps, time standard station ticks (WWV), and foreign languages fading in and out through atmospheric storm fronts.
@@ -1307,7 +1305,7 @@ document.querySelector('#bench-app').innerHTML = `
     <span>SHAOOR AHMAD // ELECTRONICS & RADIO RESTORATION</span>
     <a class="back-top" href="#top">BACK TO TOP</a>
     <div class="demo-notice">
-      RetroForge Bench Record · Shaoor Ahmad · B.Tech Electronics & Telecommunication (VIIT Pune) · Documentation over polish.
+      RetroForge Bench Record · Shaoor Ahmad · B.Tech Electronics & Telecommunication (VIIT) · Documentation over polish.
     </div>
   </footer>
 

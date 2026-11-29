@@ -77,7 +77,7 @@ document.querySelector('#app').innerHTML = `
         <div class="hero-clarity-card">
           <div class="clarity-header">
             <span class="clarity-stamp">LAB DOSSIER // RF-2026</span>
-            <span class="clarity-loc">VIIT PUNE · HARDWARE RESTORATION</span>
+            <span class="clarity-loc">VIIT · HARDWARE RESTORATION</span>
           </div>
           <p class="clarity-lead">
             <strong>RetroForge</strong> is the hands-on engineering bench of Shaoor Ahmad — dedicated to <strong>rescuing, diagnosing, and rebuilding vintage analog electronics</strong>: 1960s–70s superhet radios, salvaged 19V bench DC power units, cassette transports, and mains safety limiters.
@@ -111,7 +111,7 @@ document.querySelector('#app').innerHTML = `
             <canvas id="instrument-canvas" tabindex="0" role="img" aria-label="Vintage oscilloscope. Drag or use the arrow keys to rotate the case."></canvas>
             <div class="instrument-fallback" hidden>${illustrations.radio}</div>
           </div>
-          <span class="technical-note note-left">RETROFORGE LAB<br/>PUNE / MUMBAI</span>
+          <span class="technical-note note-left">RETROFORGE LAB<br/>BENCH INSTRUMENT</span>
           <span class="technical-note note-right">ROTATE THE CASE<br/>OR TUNE THE SIGNAL</span>
         </div>
         <div class="instrument-controls">
@@ -162,29 +162,149 @@ document.querySelector('#app').innerHTML = `
     </section>
 
     <section class="work section-shell chapter" id="work" aria-labelledby="work-title">
-      <div class="section-kicker"><span>02 / APPARATUS & TEARDOWNS</span><span>VINTAGE RADIOS ON THE BENCH</span></div>
+      <div class="section-kicker">
+        <span>02 / APPARATUS &amp; TEARDOWNS</span>
+        <span>LABORATORY LOGBOOK // FOLIO VOL. I</span>
+      </div>
+
       <div class="section-heading">
         <h2 id="work-title"><span class="heading-line">On the bench.</span></h2>
-        <p class="section-aside">Apparatus case studies &amp; intake archives.<br/>Visit <a href="/bench.html" class="text-link" style="border-bottom:1px solid #7c8965;font-weight:600">The Bench</a> for power supplies, Series Tester Board, MW/SW guides &amp; workbench equipment.</p>
+        <p class="section-aside">
+          Interactive engineering logbook &amp; teardown plates.<br/>
+          Turn leaves or select tabs below. Full lab gear on <a href="/bench.html" class="text-link" style="border-bottom:1px solid #7c8965;font-weight:600">The Bench</a>.
+        </p>
       </div>
-      <div class="project-grid">
-        ${projects.map(p => `
-          <article class="project-card">
-            <button class="project-visual ${p.color}" data-project="${p.id}" aria-label="Open ${p.title}">
-              <span class="project-number">ASSEMBLY / ${p.number}</span>
-              <div class="project-depth">${illustrations[p.id] || illustrations.radio}</div>
-              <span class="project-open">OPEN<br/>${p.number}</span>
-              <span class="visual-label">${p.code} / ${p.decade || 'BENCH'}</span>
+
+      <!-- Compact Interactive Bench Logbook -->
+      <div class="bench-book-container" role="region" aria-label="Bench Radios Logbook" tabindex="0">
+        
+        <!-- Top Book Bookmark Tabs -->
+        <nav class="book-tabs-nav" aria-label="Logbook chapter tabs">
+          ${projects.map((p, idx) => `
+            <button class="book-tab-btn ${idx === 0 ? 'active' : ''}" data-page="${idx}" type="button" aria-selected="${idx === 0}">
+              <span class="tab-index">${p.number}</span>
+              <span class="tab-label">${p.title.split(' ')[0]} ${p.title.split(' ')[1] || ''}</span>
             </button>
-            <div class="project-info">
-              <span class="eyebrow">${p.category}</span>
-              <button data-project="${p.id}" class="project-title">${p.title}</button>
-              <p>${p.subtitle}</p>
-              <div class="project-tags">${p.tags.map(t => `<span>${t}</span>`).join('')}</div>
+          `).join('')}
+        </nav>
+
+        <!-- The Book Frame -->
+        <div class="bench-book-frame">
+          <div class="book-spine-accent" aria-hidden="true"></div>
+
+          <!-- Book Header Bar -->
+          <div class="book-header-bar">
+            <div class="book-header-meta">
+              <span class="book-stamp">RETROFORGE LOGBOOK // RF-FOLIO</span>
+              <span class="book-reg">REGISTRY NO. 1968–2026</span>
             </div>
-          </article>
-        `).join('')}
+            
+            <div class="book-pagination">
+              <button class="book-nav-btn prev-leaf-btn" type="button" aria-label="Previous Leaf">
+                <span class="nav-arrow">←</span>
+                <span>PREV</span>
+              </button>
+              <div class="book-page-indicator">
+                <span>LEAF</span>
+                <strong class="active-page-num">01</strong>
+                <span class="page-sep">/</span>
+                <span class="total-pages-num">${String(projects.length).padStart(2, '0')}</span>
+              </div>
+              <button class="book-nav-btn next-leaf-btn" type="button" aria-label="Next Leaf">
+                <span>NEXT</span>
+                <span class="nav-arrow">→</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Book Pages Viewport -->
+          <div class="book-pages-viewport">
+            ${projects.map((p, idx) => `
+              <div class="book-page-leaf ${idx === 0 ? 'active' : ''}" data-page-index="${idx}">
+                <div class="book-spread">
+                  
+                  <!-- Left Leaf: The Technical Plate -->
+                  <div class="book-leaf-left ${p.color}">
+                    <div class="leaf-corner-fold" aria-hidden="true"></div>
+                    <div class="leaf-plate-header">
+                      <span class="plate-stamp">PLATE // ${p.code}</span>
+                      <span class="plate-cat">${p.decade || 'BENCH LOG'}</span>
+                    </div>
+
+                    <div class="book-plate-visual">
+                      <button class="project-visual ${p.color} ${p.isBw ? 'img-bw' : ''}" data-project="${p.id}" aria-label="Examine ${p.title}">
+                        <div class="project-depth">
+                          ${p.heroImage ? `
+                            <div class="book-photo-display ${p.isBw ? 'img-bw' : ''}">
+                              <img src="${p.heroImage}" alt="${p.title}" class="book-hero-img ${p.isBw ? 'img-bw' : ''}" loading="lazy" />
+                            </div>
+                          ` : (illustrations[p.id] || illustrations.radio)}
+                        </div>
+                        <span class="project-open">OPEN<br/>${p.number}</span>
+                      </button>
+                    </div>
+
+                    <div class="leaf-plate-footer">
+                      <span class="leaf-inspect-hint">CLICK TO EXAMINE FULL DOSSIER</span>
+                      <span class="leaf-tab-index">${p.number} / ${String(projects.length).padStart(2, '0')}</span>
+                    </div>
+                  </div>
+
+                  <!-- Book Gutter Shadow in the center -->
+                  <div class="book-gutter-shadow" aria-hidden="true"></div>
+
+                  <!-- Right Leaf: The Engineering Log -->
+                  <div class="book-leaf-right">
+                    <div class="leaf-log-header">
+                      <span class="leaf-kicker">${p.category} // ${p.code}</span>
+                      <span class="leaf-status-tag ${p.isBw ? 'tag-bw' : ''}">${p.isBw ? 'AWAITING TEARDOWN' : 'BENCH ARCHIVE'}</span>
+                    </div>
+
+                    <h3 class="leaf-radio-title">
+                      <button data-project="${p.id}" class="book-title-btn">${p.title}</button>
+                    </h3>
+
+                    <p class="leaf-radio-subtitle">${p.subtitle}</p>
+
+                    <div class="leaf-specs-panel">
+                      ${p.specs ? Object.entries(p.specs).slice(0, 3).map(([key, val]) => `
+                        <div class="leaf-spec-row">
+                          <span class="spec-label">${key}</span>
+                          <span class="spec-value">${val}</span>
+                        </div>
+                      `).join('') : ''}
+                    </div>
+
+                    <div class="leaf-tags-list">
+                      ${p.tags.map(t => `<span class="leaf-tag">${t}</span>`).join('')}
+                    </div>
+
+                    <div class="leaf-actions">
+                      <button data-project="${p.id}" class="button button-solid book-open-dossier-btn">
+                        <span>Open Complete Dossier &amp; Photos</span>
+                        <span class="button-index">${p.number}</span>
+                      </button>
+                      <a href="/bench.html#radio-restorations" class="text-link book-bench-deep-link">
+                        <span>The Bench Dossiers ➔</span>
+                      </a>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            `).join('')}
+          </div>
+
+          <!-- Bottom Book Footer Accent -->
+          <div class="book-bottom-accent">
+            <span class="book-binding-thread"></span>
+            <span class="book-footer-note">RETROFORGE COMPONENT LOGBOOK · TURN LEAVES WITH ARROWS OR BOOKMARK TABS</span>
+            <span class="book-binding-thread"></span>
+          </div>
+
+        </div>
       </div>
+
       <div class="work-footnote">
         <span>TEARDOWN / RECAP / DISCRETE LOGIC</span>
         <span class="sample-label">RETROFORGE BENCH LOGS</span>
@@ -256,7 +376,7 @@ document.querySelector('#app').innerHTML = `
               <button class="copy-upi" aria-label="Copy UPI ID">Copy UPI</button>
             </div>
           </div>
-          <span class="contact-note">RETROFORGE INBOX & JUNK INTAKE // PUNE & MUMBAI, INDIA</span>
+          <span class="contact-note">RETROFORGE INBOX & JUNK INTAKE // HARDWARE WORKSHOP</span>
           ${profile.github || profile.linkedin ? `<div class="contact-socials">${profile.github ? `<a href="${profile.github}" target="_blank" rel="noopener noreferrer">GitHub</a>` : ''}${profile.linkedin ? `<a href="${profile.linkedin}" target="_blank" rel="noopener noreferrer">LinkedIn</a>` : ''}</div>` : ''}
         </div>
         <div class="correspondence-parallax">
@@ -287,7 +407,7 @@ document.querySelector('#app').innerHTML = `
     <span>${profile.name.toUpperCase()} / HARDWARE RESTORATION & LOGIC</span>
     <button class="motion-toggle" aria-pressed="${motionEnabled}" aria-label="${motionEnabled?'Pause':'Enable'} animations">MOTION: ${motionEnabled?'ON':'OFF'}</button>
     <a class="back-top" href="#home">BACK TO TOP</a>
-    <div class="demo-notice">RetroForge Field Archive · Shaoor Ahmad · B.Tech Electronics & Telecommunication (VIIT Pune) · Documentation over polish.</div>
+    <div class="demo-notice">RetroForge Field Archive · Shaoor Ahmad · B.Tech Electronics & Telecommunication (VIIT) · Documentation over polish.</div>
   </footer>
 
   <dialog class="project-dialog" aria-labelledby="dialog-title">
@@ -428,6 +548,74 @@ document.querySelector('.motion-toggle').addEventListener('click',()=>{motionEna
 motionPreference.addEventListener('change',e=>{if(!storedMotion){motionEnabled=!e.matches;updateMotion();}});
 
 document.querySelectorAll('.hobby-note').forEach(note=>note.addEventListener('transitionend',e=>{if(e.propertyName==='max-height')ScrollTrigger.refresh();}));
+
+// Bench Logbook interactive leaf turn controller
+let currentBookPage = 0;
+const totalBookPages = projects.length;
+const bookLeaves = document.querySelectorAll('.book-page-leaf');
+const bookTabBtns = document.querySelectorAll('.book-tab-btn');
+const activePageNum = document.querySelector('.active-page-num');
+
+function goToBookPage(pageIndex, direction = 1) {
+  if (pageIndex < 0) pageIndex = totalBookPages - 1;
+  if (pageIndex >= totalBookPages) pageIndex = 0;
+  if (pageIndex === currentBookPage && bookLeaves[pageIndex]?.classList.contains('active')) return;
+
+  const prevLeaf = bookLeaves[currentBookPage];
+  const nextLeaf = bookLeaves[pageIndex];
+
+  currentBookPage = pageIndex;
+
+  bookTabBtns.forEach((btn, idx) => {
+    btn.classList.toggle('active', idx === currentBookPage);
+    btn.setAttribute('aria-selected', String(idx === currentBookPage));
+  });
+
+  if (activePageNum) {
+    activePageNum.textContent = String(currentBookPage + 1).padStart(2, '0');
+  }
+
+  if (prevLeaf && nextLeaf && prevLeaf !== nextLeaf) {
+    gsap.killTweensOf([prevLeaf, nextLeaf]);
+    
+    gsap.to(prevLeaf, {
+      opacity: 0,
+      x: direction > 0 ? -28 : 28,
+      rotationY: direction > 0 ? -7 : 7,
+      duration: 0.28,
+      ease: 'power2.in',
+      onComplete: () => {
+        prevLeaf.classList.remove('active');
+        gsap.set(prevLeaf, { clearProps: 'all' });
+      }
+    });
+
+    nextLeaf.classList.add('active');
+    gsap.fromTo(nextLeaf, 
+      { opacity: 0, x: direction > 0 ? 28 : -28, rotationY: direction > 0 ? 8 : -8 },
+      { opacity: 1, x: 0, rotationY: 0, duration: 0.42, ease: 'power2.out', clearProps: 'transform,opacity' }
+    );
+  }
+}
+
+bookTabBtns.forEach((btn, idx) => {
+  btn.addEventListener('click', () => {
+    goToBookPage(idx, idx > currentBookPage ? 1 : -1);
+  });
+});
+
+document.querySelector('.prev-leaf-btn')?.addEventListener('click', () => {
+  goToBookPage(currentBookPage - 1, -1);
+});
+
+document.querySelector('.next-leaf-btn')?.addEventListener('click', () => {
+  goToBookPage(currentBookPage + 1, 1);
+});
+
+document.querySelector('.bench-book-container')?.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowLeft') goToBookPage(currentBookPage - 1, -1);
+  if (e.key === 'ArrowRight') goToBookPage(currentBookPage + 1, 1);
+});
 
 const loaderController=createLoader({
   gsap,
