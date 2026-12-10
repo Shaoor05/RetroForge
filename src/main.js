@@ -188,9 +188,13 @@ document.querySelector('#app').innerHTML = `
           `).join('')}
         </nav>
 
-        <!-- The Book Frame -->
+        <!-- The Book Frame (Leather Hardcover + Brass Corners + Stacked Parchment) -->
         <div class="bench-book-frame">
-          <div class="book-spine-accent" aria-hidden="true"></div>
+          <div class="book-corner book-corner-tl" aria-hidden="true"></div>
+          <div class="book-corner book-corner-tr" aria-hidden="true"></div>
+          <div class="book-corner book-corner-bl" aria-hidden="true"></div>
+          <div class="book-corner book-corner-br" aria-hidden="true"></div>
+          <div class="book-ribbon-bookmark" aria-hidden="true"></div>
 
           <!-- Book Header Bar -->
           <div class="book-header-bar">
@@ -217,15 +221,20 @@ document.querySelector('#app').innerHTML = `
             </div>
           </div>
 
-          <!-- Book Pages Viewport -->
+          <!-- Book Pages Viewport (Stacked Paper Edges) -->
           <div class="book-pages-viewport">
             ${projects.map((p, idx) => `
               <div class="book-page-leaf ${idx === 0 ? 'active' : ''}" data-page-index="${idx}">
                 <div class="book-spread">
                   
-                  <!-- Left Leaf: The Technical Plate -->
+                  <!-- Left Leaf: Brownish Archival Plate -->
                   <div class="book-leaf-left ${p.color}">
-                    <div class="leaf-corner-fold" aria-hidden="true"></div>
+                    <div class="parchment-border" aria-hidden="true">
+                      <span class="p-ornament tl">❦</span>
+                      <span class="p-ornament tr">❦</span>
+                      <span class="p-ornament bl">❦</span>
+                      <span class="p-ornament br">❦</span>
+                    </div>
                     <div class="leaf-plate-header">
                       <span class="plate-stamp">PLATE // ${p.code}</span>
                       <span class="plate-cat">${p.decade || 'BENCH LOG'}</span>
@@ -236,7 +245,7 @@ document.querySelector('#app').innerHTML = `
                         <div class="project-depth">
                           ${p.heroImage ? `
                             <div class="book-photo-display">
-                              <img src="${p.heroImage}" alt="${p.title}" class="book-hero-img img-bw" loading="lazy" />
+                              <img src="${p.heroImage}" alt="${p.title}" class="book-hero-img" loading="lazy" />
                             </div>
                           ` : (illustrations[p.id] || illustrations.radio)}
                         </div>
@@ -245,16 +254,22 @@ document.querySelector('#app').innerHTML = `
                     </div>
 
                     <div class="leaf-plate-footer">
-                      <span class="leaf-inspect-hint">CLICK TO EXAMINE FULL DOSSIER</span>
-                      <span class="leaf-tab-index">${p.number} / ${String(projects.length).padStart(2, '0')}</span>
+                      <span class="leaf-inspect-hint">CLICK PLATE FOR FULL DOSSIER</span>
+                      <span class="leaf-tab-index">FOLIO ${p.number} / ${String(projects.length).padStart(2, '0')}</span>
                     </div>
                   </div>
 
                   <!-- Book Gutter Shadow in the center -->
                   <div class="book-gutter-shadow" aria-hidden="true"></div>
 
-                  <!-- Right Leaf: The Engineering Log -->
+                  <!-- Right Leaf: Specs & Engineering Log -->
                   <div class="book-leaf-right">
+                    <div class="parchment-border" aria-hidden="true">
+                      <span class="p-ornament tl">❦</span>
+                      <span class="p-ornament tr">❦</span>
+                      <span class="p-ornament bl">❦</span>
+                      <span class="p-ornament br">❦</span>
+                    </div>
                     <div class="leaf-log-header">
                       <span class="leaf-kicker">${p.category} // ${p.code}</span>
                       <span class="leaf-status-tag ${p.isBw ? 'tag-bw' : ''}">${p.isBw ? 'AWAITING TEARDOWN' : 'BENCH ARCHIVE'}</span>
