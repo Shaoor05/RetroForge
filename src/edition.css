@@ -916,106 +916,54 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
 }
 
 /* ==========================================================================
-   RETROFORGE BENCH LOGBOOK (THEME-MATCHED FOLIO BOOK WITH TRUE BOOK PROPORTIONS)
+   RETROFORGE BENCH LOGBOOK (OPEN HARDCOVER ARCHIVE BOOK)
    ========================================================================== */
 .bench-book-container {
   position: relative;
-  max-width: 940px;
-  margin: 28px auto 48px auto;
+  max-width: 920px;
+  margin: 32px auto 52px auto;
   outline: none;
-}
-
-/* Logbook Archival Bookmark Tabs */
-.book-tabs-nav {
-  display: flex;
-  align-items: flex-end;
-  gap: 5px;
-  padding: 0 24px;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: thin;
-  scrollbar-color: #66705a transparent;
-}
-.book-tabs-nav::-webkit-scrollbar {
-  height: 4px;
-}
-.book-tabs-nav::-webkit-scrollbar-thumb {
-  background: #66705a;
-  border-radius: 2px;
-}
-
-.book-tab-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 8px 14px 7px 12px;
-  background: linear-gradient(180deg, #e5e0cf, #d6d0bc);
-  border: 1px solid #9fa78d;
-  border-bottom: none;
-  border-radius: 5px 5px 0 0;
-  color: #485239;
-  font: 11px var(--mono);
-  font-weight: 500;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  white-space: nowrap;
-  position: relative;
-  top: 1px;
-}
-.book-tab-btn:hover {
-  background: linear-gradient(180deg, #eee9d9, #e1dbc8);
-  color: #262e1b;
-}
-.book-tab-btn.active {
-  background: linear-gradient(180deg, #444f33, #313a23);
-  color: #f4f0e4;
-  font-weight: 700;
-  border-color: #242b1a;
-  border-top: 2.5px solid #a46545;
-  padding-top: 6px;
-  z-index: 2;
-  box-shadow: 0 -3px 8px rgba(34, 40, 24, 0.22);
-}
-.tab-index {
-  font-size: 9.5px;
-  background: #c5ceb4;
-  color: #2f3822;
-  padding: 1px 5px;
-  border-radius: 2px;
-  letter-spacing: 0.5px;
-}
-.book-tab-btn.active .tab-index {
-  background: #a46545;
-  color: #f8f4ea;
-}
-.tab-label {
-  letter-spacing: 0.4px;
 }
 
 /* The Book Outer Olive-Cloth Hardcover Frame */
 .bench-book-frame {
   position: relative;
-  padding: 14px 16px 18px 16px;
+  padding: 12px 16px 16px 16px;
   background:
-    radial-gradient(circle at 20% 20%, rgba(102, 112, 90, 0.22), transparent 60%),
-    radial-gradient(circle at 80% 80%, rgba(28, 34, 20, 0.45), transparent 60%),
-    linear-gradient(135deg, #424c33 0%, #2d3522 50%, #39422b 100%);
-  border: 2px solid #212718;
-  border-radius: 6px;
+    radial-gradient(circle at 25% 20%, rgba(112, 122, 92, 0.22), transparent 60%),
+    linear-gradient(135deg, #4b543b 0%, #3a422d 50%, #444d35 100%);
+  border: 2px solid #282e1e;
+  border-radius: 5px;
   box-shadow:
-    0 18px 40px rgba(34, 38, 26, 0.28),
-    0 6px 14px rgba(34, 38, 26, 0.18),
-    inset 0 1px 1px rgba(242, 238, 227, 0.18),
-    inset 0 0 18px rgba(15, 19, 10, 0.55);
+    0 24px 48px rgba(34, 38, 26, 0.24),
+    0 10px 20px rgba(34, 38, 26, 0.16),
+    inset 0 1px 1px rgba(242, 238, 227, 0.22),
+    inset 0 0 14px rgba(18, 22, 12, 0.45);
   overflow: visible;
   z-index: 1;
 }
 
-/* Muted Rust-Brass Corner Brackets */
+/* Center Spine Pinch / Binding Valley on Top & Bottom Hardcover */
+.bench-book-frame::before,
+.bench-book-frame::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 56px;
+  height: 8px;
+  background: linear-gradient(90deg, transparent, rgba(24, 28, 16, 0.55) 50%, transparent);
+  z-index: 4;
+  pointer-events: none;
+}
+.bench-book-frame::before { top: 0; border-radius: 0 0 12px 12px; }
+.bench-book-frame::after { bottom: 0; border-radius: 12px 12px 0 0; }
+
+/* Aged Bronze/Brass Corner Protectors */
 .book-corner {
   position: absolute;
-  width: 28px;
-  height: 28px;
+  width: 30px;
+  height: 30px;
   pointer-events: none;
   z-index: 6;
 }
@@ -1023,122 +971,61 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
 .book-corner::after {
   content: '';
   position: absolute;
-  background: linear-gradient(135deg, #c98b68, #a46545 60%, #734229);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  background: linear-gradient(135deg, #988663, #6d5c3e 55%, #4d3f29);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
 }
-.book-corner-tl { top: -2px; left: -2px; }
-.book-corner-tl::before { top: 0; left: 0; width: 26px; height: 6px; border-radius: 5px 2px 0 0; }
-.book-corner-tl::after { top: 0; left: 0; width: 6px; height: 26px; border-radius: 5px 0 0 2px; }
+.book-corner-tl { top: -3px; left: -3px; }
+.book-corner-tl::before { top: 0; left: 0; width: 28px; height: 7px; border-radius: 5px 2px 0 0; }
+.book-corner-tl::after { top: 0; left: 0; width: 7px; height: 28px; border-radius: 5px 0 0 2px; }
 
-.book-corner-tr { top: -2px; right: -2px; }
-.book-corner-tr::before { top: 0; right: 0; width: 26px; height: 6px; border-radius: 2px 5px 0 0; }
-.book-corner-tr::after { top: 0; right: 0; width: 6px; height: 26px; border-radius: 0 5px 2px 0; }
+.book-corner-tr { top: -3px; right: -3px; }
+.book-corner-tr::before { top: 0; right: 0; width: 28px; height: 7px; border-radius: 2px 5px 0 0; }
+.book-corner-tr::after { top: 0; right: 0; width: 7px; height: 28px; border-radius: 0 5px 2px 0; }
 
-.book-corner-bl { bottom: -2px; left: -2px; }
-.book-corner-bl::before { bottom: 0; left: 0; width: 26px; height: 6px; border-radius: 0 0 2px 5px; }
-.book-corner-bl::after { bottom: 0; left: 0; width: 6px; height: 26px; border-radius: 2px 0 0 5px; }
+.book-corner-bl { bottom: -3px; left: -3px; }
+.book-corner-bl::before { bottom: 0; left: 0; width: 28px; height: 7px; border-radius: 0 0 2px 5px; }
+.book-corner-bl::after { bottom: 0; left: 0; width: 7px; height: 28px; border-radius: 2px 0 0 5px; }
 
-.book-corner-br { bottom: -2px; right: -2px; }
-.book-corner-br::before { bottom: 0; right: 0; width: 26px; height: 6px; border-radius: 0 0 5px 2px; }
-.book-corner-br::after { bottom: 0; right: 0; width: 6px; height: 26px; border-radius: 0 2px 5px 0; }
+.book-corner-br { bottom: -3px; right: -3px; }
+.book-corner-br::before { bottom: 0; right: 0; width: 28px; height: 7px; border-radius: 0 0 5px 2px; }
+.book-corner-br::after { bottom: 0; right: 0; width: 7px; height: 28px; border-radius: 0 2px 5px 0; }
 
-/* Hanging Rust-Terracotta Ribbon Bookmark at Center Spine Bottom */
+/* Hanging Taupe-Brown Ribbon Bookmark at Center Spine Bottom */
 .book-ribbon-bookmark {
   position: absolute;
-  bottom: -26px;
+  bottom: -34px;
   left: 50%;
-  transform: translateX(-50%);
-  width: 22px;
-  height: 36px;
-  background: linear-gradient(90deg, #985838, #b57250 45%, #82492d);
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 76%, 0 100%);
-  box-shadow: 0 4px 8px rgba(28, 30, 20, 0.32);
+  transform: translateX(-50%) rotate(4deg);
+  width: 20px;
+  height: 40px;
+  background: linear-gradient(90deg, #8e7e67, #a7967d 45%, #756651);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 82%, 0 100%);
+  box-shadow: 0 4px 10px rgba(28, 30, 20, 0.28);
   z-index: 5;
   pointer-events: none;
 }
 
-/* Book Folio Top Bar (Archival Olive & Cream Header) */
-.book-header-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 9px 18px;
-  background: linear-gradient(180deg, #eae5d6, #ddd7c3);
-  border: 1px solid #9ea68e;
-  border-bottom: 1.5px solid #8c957b;
-  border-radius: 3px 3px 0 0;
-  box-shadow: inset 0 1px 0 rgba(255, 253, 246, 0.75);
-}
-.book-header-meta {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  flex-wrap: wrap;
-}
-.book-stamp {
-  font: 10px var(--mono);
-  font-weight: 700;
-  letter-spacing: 1.3px;
-  color: #364026;
-  text-transform: uppercase;
-}
-.book-reg {
-  font: 9.5px var(--mono);
-  letter-spacing: 0.8px;
-  color: #6b745b;
-}
-
-/* Leaf Turning Navigation Buttons */
-.book-pagination {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-.book-nav-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 11px;
-  background: #ede9da;
-  border: 1px solid #8f987e;
-  border-radius: 2px;
-  color: #323b24;
-  font: 10px var(--mono);
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-.book-nav-btn:hover {
-  background: #444f33;
-  color: #f4f0e4;
-  border-color: #28301c;
-}
-.book-page-indicator {
-  font: 11px var(--mono);
-  color: #545d45;
-  letter-spacing: 1.2px;
-}
-.active-page-num {
-  font-weight: 700;
-  color: #242b18;
-}
-
-/* Pages Viewport with Stacked Page-Edge Depth (True Book Height) */
+/* Pages Viewport with Crisp Stacked Paper Edges */
 .book-pages-viewport {
   position: relative;
-  min-height: 540px;
+  min-height: 550px;
   padding: 0;
-  background: #f2eee3;
+  background: #f3efe4;
   perspective: 1400px;
-  border-left: 5px solid #d4cebb;
-  border-right: 5px solid #d4cebb;
-  border-bottom: 7px solid #c9c2ad;
+  border-radius: 2px;
+  border-left: 8px solid #d7d0be;
+  border-right: 8px solid #d7d0be;
+  border-bottom: 10px solid #ccc4b0;
   box-shadow:
-    inset 4px 0 0 #e5dfd0,
-    inset -4px 0 0 #e5dfd0,
-    inset 0 -4px 0 #ded8c6,
-    0 3px 0 #b8b19c,
-    0 5px 0 #a39c87;
+    inset 3px 0 0 #eae4d4,
+    inset 5px 0 0 #cbc4b0,
+    inset 7px 0 0 #e6e0cf,
+    inset -3px 0 0 #eae4d4,
+    inset -5px 0 0 #cbc4b0,
+    inset -7px 0 0 #e6e0cf,
+    inset 0 -3px 0 #e6e0cf,
+    inset 0 -6px 0 #c9c1ad,
+    0 2px 6px rgba(24, 28, 16, 0.22);
 }
 
 .book-page-leaf {
@@ -1151,105 +1038,150 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   opacity: 1;
 }
 
-/* 2-Page Spread Layout (Equal-Width Pages for Authentic Book Aspect Ratio) */
+/* 2-Page Spread Layout */
 .book-spread {
   display: grid;
-  grid-template-columns: 1fr 22px 1fr;
-  min-height: 540px;
+  grid-template-columns: 1fr 20px 1fr;
+  min-height: 550px;
   position: relative;
 }
 
-/* Ornate Archival Inner Border & Corner Flourishes */
-.parchment-border {
-  position: absolute;
-  inset: 14px;
-  border: 1px solid rgba(90, 102, 70, 0.35);
-  pointer-events: none;
-  z-index: 0;
+/* Top Header Rule Inside Each Page */
+.leaf-top-rule {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 10px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid #c7c1ae;
 }
-.parchment-border::after {
-  content: '';
-  position: absolute;
-  inset: 3px;
-  border: 0.5px dashed rgba(90, 102, 70, 0.22);
+.leaf-top-nav {
+  justify-content: flex-end;
 }
-.p-ornament {
-  position: absolute;
-  font-size: 13px;
-  line-height: 1;
-  color: rgba(164, 101, 69, 0.72);
-  background: #f2eee3;
-  padding: 0 3px;
+.book-stamp {
+  font: 9.5px var(--mono);
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #464e38;
+  text-transform: uppercase;
 }
-.p-ornament.tl { top: -7px; left: -5px; }
-.p-ornament.tr { top: -7px; right: -5px; transform: scaleX(-1); }
-.p-ornament.bl { bottom: -7px; left: -5px; transform: scaleY(-1); }
-.p-ornament.br { bottom: -7px; right: -5px; transform: scale(-1); }
+.book-reg {
+  font: 9px var(--mono);
+  letter-spacing: 0.7px;
+  color: #7b826d;
+}
 
-/* Left Leaf (Theme Paper + Brownish Radio Photo) */
+/* Leaf Turning Navigation Buttons (Inside Top-Right Page) */
+.book-pagination {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.book-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  background: transparent;
+  border: 1px solid #aba593;
+  border-radius: 2px;
+  color: #3b4230;
+  font: 9.5px var(--mono);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.book-nav-btn:hover {
+  background: #3d462f;
+  color: #f4f0e4;
+  border-color: #2b3220;
+}
+.book-page-indicator {
+  font: 10px var(--mono);
+  color: #5e6651;
+  letter-spacing: 1px;
+}
+.active-page-num {
+  font-weight: 700;
+  color: #242b18;
+}
+
+/* Left Leaf (Archival Paper + Graph Grid + Brownish Photo) */
 .book-leaf-left {
   position: relative;
-  padding: 30px 28px 28px 32px;
+  padding: 20px 26px 22px 28px;
   background:
-    radial-gradient(circle at 30% 40%, rgba(255, 253, 245, 0.55), transparent 70%),
+    radial-gradient(circle at 40% 45%, rgba(255, 253, 247, 0.6), transparent 72%),
     linear-gradient(
       to right,
-      #e5e0cf 0%,
-      #f2eee3 14%,
-      #f4f0e6 78%,
-      #dfd9c7 96%,
-      #cbc4af 100%
+      #e6e1d1 0%,
+      #f3efe4 12%,
+      #f5f1e7 80%,
+      #e3decb 95%,
+      #ccc5b1 100%
     );
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 14px;
+  gap: 12px;
 }
 
 .leaf-plate-header {
-  position: relative;
-  z-index: 1;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font: 10px var(--mono);
-  border-bottom: 1px dashed rgba(90, 102, 70, 0.35);
-  padding-bottom: 8px;
+  font: 9.5px var(--mono);
+  padding-top: 2px;
 }
 .plate-stamp {
-  font-weight: 700;
-  letter-spacing: 1.2px;
-  color: #3a442a;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #4f5741;
   text-transform: uppercase;
 }
 .plate-cat {
   letter-spacing: 0.8px;
-  color: #6b745b;
+  color: #777e69;
 }
 
+/* Graph-Paper Engineering Grid Mat with Corner Registration Marks */
 .book-plate-visual {
   position: relative;
-  z-index: 1;
   flex: 1;
   display: flex;
   align-items: center;
   justify-content: center;
   width: 100%;
-  min-height: 300px;
-  max-height: 390px;
-  background: radial-gradient(circle, #ece7d9 0%, #dcd5c2 100%);
-  border: 1.5px solid #aeb79d;
-  border-radius: 2px;
+  min-height: 310px;
+  max-height: 380px;
+  background-color: #ebe6d7;
+  background-image:
+    linear-gradient(rgba(120, 128, 102, 0.11) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(120, 128, 102, 0.11) 1px, transparent 1px);
+  background-size: 22px 22px;
+  border: 1px solid #d2ccb8;
+  border-radius: 1px;
   overflow: hidden;
-  box-shadow:
-    inset 0 0 20px rgba(45, 52, 35, 0.1),
-    0 3px 10px rgba(45, 52, 35, 0.08);
 }
+
+/* 4 L-Shaped Corner Registration Marks */
+.crop-mark {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  pointer-events: none;
+  z-index: 3;
+}
+.crop-mark.tl { top: 10px; left: 10px; border-top: 1px solid #6e755e; border-left: 1px solid #6e755e; }
+.crop-mark.tr { top: 10px; right: 10px; border-top: 1px solid #6e755e; border-right: 1px solid #6e755e; }
+.crop-mark.bl { bottom: 10px; left: 10px; border-bottom: 1px solid #6e755e; border-left: 1px solid #6e755e; }
+.crop-mark.br { bottom: 10px; right: 10px; border-bottom: 1px solid #6e755e; border-right: 1px solid #6e755e; }
 
 .book-plate-visual .project-visual {
   width: 100% !important;
   height: 100% !important;
-  min-height: 300px !important;
+  min-height: 310px !important;
   border: none !important;
   background: transparent !important;
   padding: 0 !important;
@@ -1268,47 +1200,52 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 16px;
+  padding: 24px;
   box-sizing: border-box;
 }
 
 .book-hero-img {
   max-width: 100%;
-  max-height: 310px;
+  max-height: 270px;
   width: auto;
   height: auto;
   object-fit: contain;
   display: block;
-  border-radius: 2px;
-  box-shadow: 0 5px 16px rgba(35, 42, 26, 0.22);
-  border: 3px solid #f7f4ea;
-  outline: 1px solid #9fa88d;
+  border-radius: 1px;
+  box-shadow: 0 6px 18px rgba(32, 34, 24, 0.24);
+  border: 4px solid #f7f4eb;
+  outline: 1px solid #aba48f;
+}
+
+.book-plate-visual .project-open {
+  right: 16px;
+  bottom: 16px;
+  background: rgba(243, 239, 228, 0.92);
+  border: 1px solid #b5af9b;
+  color: #3f4632;
 }
 
 .book-plate-visual svg {
-  max-width: 90%;
+  max-width: 88%;
   max-height: 240px;
   filter: drop-shadow(0 4px 10px rgba(40, 48, 30, 0.14));
 }
 
 .leaf-plate-footer {
-  position: relative;
-  z-index: 1;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-top: 1px dashed rgba(90, 102, 70, 0.35);
-  padding-top: 8px;
+  padding-top: 4px;
 }
 .leaf-inspect-hint {
   font: 9px var(--mono);
-  color: #646e53;
-  letter-spacing: 0.8px;
+  color: #6b725d;
+  letter-spacing: 0.7px;
 }
 .leaf-tab-index {
-  font: 10px var(--mono);
+  font: 9.5px var(--mono);
   font-weight: 700;
-  color: #3a442a;
+  color: #3f4632;
   letter-spacing: 0.6px;
 }
 
@@ -1316,46 +1253,36 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
 .book-gutter-shadow {
   background: linear-gradient(
     to right,
-    #cbc4af 0%,
-    #9c9782 28%,
-    #4c503f 50%,
-    #9c9782 72%,
-    #cbc4af 100%
+    #ccc5b1 0%,
+    #a59f8c 25%,
+    #58594b 50%,
+    #a59f8c 75%,
+    #ccc5b1 100%
   );
   box-shadow:
-    inset 3px 0 6px rgba(24, 28, 18, 0.3),
-    inset -3px 0 6px rgba(24, 28, 18, 0.3);
+    inset 3px 0 6px rgba(24, 28, 18, 0.28),
+    inset -3px 0 6px rgba(24, 28, 18, 0.28);
   height: 100%;
 }
 
-/* Right Leaf (Theme Paper + Specs & Engineering Log) */
+/* Right Leaf (Archival Paper + Specs & Engineering Log) */
 .book-leaf-right {
   position: relative;
-  padding: 30px 32px 28px 28px;
+  padding: 20px 28px 22px 26px;
   background:
-    radial-gradient(circle at 70% 40%, rgba(255, 253, 245, 0.55), transparent 70%),
+    radial-gradient(circle at 60% 45%, rgba(255, 253, 247, 0.6), transparent 72%),
     linear-gradient(
       to right,
-      #cbc4af 0%,
-      #dfd9c7 4%,
-      #f4f0e6 22%,
-      #f2eee3 86%,
-      #e5e0cf 100%
+      #ccc5b1 0%,
+      #e3decb 5%,
+      #f5f1e7 20%,
+      #f3efe4 88%,
+      #e6e1d1 100%
     );
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 12px;
-}
-
-.leaf-log-header,
-.leaf-radio-title,
-.leaf-radio-subtitle,
-.leaf-specs-panel,
-.leaf-tags-list,
-.leaf-actions {
-  position: relative;
-  z-index: 1;
+  gap: 10px;
 }
 
 .leaf-log-header {
@@ -1363,22 +1290,22 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 4px;
+  padding-top: 2px;
 }
 .leaf-kicker {
-  font: 10px var(--mono);
-  font-weight: 700;
-  letter-spacing: 1.2px;
-  color: #556242;
+  font: 9.5px var(--mono);
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #5a634b;
   text-transform: uppercase;
 }
 .leaf-status-tag {
-  font: 9px var(--mono);
-  background: #e1e6d6;
-  color: #3b462c;
+  font: 8.5px var(--mono);
+  background: #e6e2d3;
+  color: #424a34;
   padding: 2px 7px;
   border-radius: 2px;
-  border: 1px solid #aeb89b;
+  border: 1px solid #b8b29e;
   letter-spacing: 0.6px;
 }
 .leaf-status-tag.tag-bw {
@@ -1388,13 +1315,13 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
 }
 
 .leaf-radio-title {
-  margin: 0;
+  margin: 2px 0 0 0;
 }
 .book-title-btn {
   font-family: var(--serif);
-  font-size: clamp(24px, 2.5vw, 31px);
+  font-size: clamp(26px, 2.6vw, 33px);
   font-weight: 600;
-  line-height: 1.15;
+  line-height: 1.12;
   color: #242b18;
   background: none;
   border: none;
@@ -1410,31 +1337,29 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
 }
 
 .leaf-radio-subtitle {
-  font-size: 13.5px;
-  line-height: 1.65;
-  color: #465037;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #4c543e;
   margin: 0;
 }
 
-/* Archival Specs Panel on Theme Paper */
+/* Clean 1px Bordered Specs Box */
 .leaf-specs-panel {
-  background: rgba(226, 221, 204, 0.62);
-  border: 1px solid #b8bfaa;
-  border-left: 4px solid #4d5939;
+  background: rgba(232, 227, 212, 0.55);
+  border: 1px solid #bdb7a4;
   border-radius: 2px;
-  padding: 12px 16px;
+  padding: 10px 15px;
   display: flex;
   flex-direction: column;
   gap: 2px;
-  box-shadow: inset 0 0 10px rgba(45, 52, 35, 0.04);
 }
 .leaf-spec-row {
   display: grid;
-  grid-template-columns: 86px 1fr;
+  grid-template-columns: 82px 1fr;
   align-items: baseline;
   gap: 12px;
   padding: 7px 0;
-  border-bottom: 1px dashed rgba(90, 102, 70, 0.3);
+  border-bottom: 1px solid rgba(170, 165, 145, 0.35);
 }
 .leaf-spec-row:last-child {
   border-bottom: none;
@@ -1442,74 +1367,77 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
 }
 .leaf-spec-row .spec-label {
   font-family: var(--mono);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 1.1px;
-  color: #556240;
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #6a715c;
   text-transform: uppercase;
 }
 .leaf-spec-row .spec-value {
   font-family: var(--mono);
-  font-size: 12px;
+  font-size: 11.5px;
   font-weight: 500;
-  line-height: 1.55;
-  color: #252c1a;
+  line-height: 1.5;
+  color: #262d1b;
   text-align: left;
 }
 
-/* Archival Tags List */
+/* Tags List */
 .leaf-tags-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin: 6px 0 10px 0;
+  gap: 7px;
+  margin: 4px 0 8px 0;
 }
 .leaf-tag {
   font-family: var(--mono);
-  font-size: 10.5px;
-  font-weight: 600;
-  letter-spacing: 0.6px;
-  padding: 4px 10px;
-  background: #e5e0cf;
-  color: #3b462c;
-  border: 1px solid #b5bda4;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  padding: 4px 9px;
+  background: #e6e2d3;
+  color: #3f4731;
+  border: 1px solid #bdb7a3;
   border-radius: 2px;
-  box-shadow: 1px 1px 2px rgba(45, 52, 35, 0.06);
   white-space: nowrap;
   transition: all 0.2s ease;
 }
 .leaf-tag:hover {
-  background: #d8d2be;
+  background: #dbd6c4;
   color: #202616;
-  border-color: #889275;
+  border-color: #8c957b;
 }
 
-/* Leaf Bottom Actions */
+/* Leaf Bottom Actions (Stacked cleanly like the mockup) */
 .leaf-actions {
   display: flex;
-  align-items: center;
-  gap: 14px;
-  flex-wrap: wrap;
-  padding-top: 12px;
-  border-top: 1px dashed rgba(90, 102, 70, 0.35);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding-top: 6px;
 }
 .book-open-dossier-btn {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   padding: 10px 18px;
-  background: linear-gradient(180deg, #444f33, #353e27);
-  color: #f7f4e7 !important;
-  border: 1px solid #242b1a;
+  background: #3b442d;
+  color: #f4f0e4 !important;
+  border: 1px solid #262c1c;
   border-radius: 2px;
   font: 11px var(--mono);
   font-weight: 600;
   cursor: pointer;
   transition: all 0.2s ease;
-  box-shadow: 0 3px 8px rgba(34, 40, 24, 0.2);
+  box-shadow: 0 2px 6px rgba(34, 40, 24, 0.16);
+}
+.book-open-dossier-btn .button-index {
+  border-left: 1px solid rgba(244, 240, 228, 0.28);
+  padding-left: 10px;
+  opacity: 0.85;
 }
 .book-open-dossier-btn:hover {
-  background: linear-gradient(180deg, #52603e, #3e482f);
+  background: #4b563a;
   color: #ffffff !important;
   transform: translateY(-1px);
 }
@@ -1519,45 +1447,15 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   gap: 6px;
   font: 10.5px var(--mono);
   font-weight: 600;
-  color: #556242;
+  color: #4f593e;
   text-decoration: none;
-  border-bottom: 1px solid #8e9c78;
-  padding-bottom: 1px;
+  border-bottom: 1px solid #969f86;
+  padding-bottom: 2px;
   transition: all 0.2s ease;
 }
 .book-bench-deep-link:hover {
   color: #252c1a;
   border-color: #252c1a;
-}
-
-/* Bottom Book Binding Accent */
-.book-bottom-accent {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  padding: 8px 22px;
-  background: linear-gradient(180deg, #ddd7c3, #d1cab3);
-  border: 1px solid #969f86;
-  border-top: none;
-  border-radius: 0 0 3px 3px;
-}
-.book-binding-thread {
-  flex: 1;
-  height: 1px;
-  background: repeating-linear-gradient(
-    90deg,
-    #788267,
-    #788267 4px,
-    transparent 4px,
-    transparent 8px
-  );
-}
-.book-footer-note {
-  font: 9px var(--mono);
-  letter-spacing: 1.1px;
-  color: #4f593e;
-  text-transform: uppercase;
 }
 
 

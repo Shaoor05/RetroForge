@@ -80,27 +80,23 @@
   .section-aside{font-size:10.5px;max-width:none;text-align:left}
   
   /* Bench Logbook Mobile Styles */
-  .bench-book-container { margin-top: 16px; margin-bottom: 30px; }
-  .book-tabs-nav { padding: 0 8px; gap: 3px; }
-  .book-tab-btn { padding: 6px 10px 5px 8px; font-size: 10px; gap: 5px; }
-  .tab-index { font-size: 8.5px; padding: 1px 4px; }
+  .bench-book-container { margin-top: 16px; margin-bottom: 34px; }
   .bench-book-frame { padding: 8px 8px 12px 8px; }
   .book-corner { width: 18px; height: 18px; }
   .book-corner-tl::before, .book-corner-tr::before, .book-corner-bl::before, .book-corner-br::before { width: 18px; height: 4px; }
   .book-corner-tl::after, .book-corner-tr::after, .book-corner-bl::after, .book-corner-br::after { width: 4px; height: 18px; }
-  .book-ribbon-bookmark { width: 16px; height: 24px; bottom: -18px; }
-  .book-pages-viewport { border-left-width: 2px; border-right-width: 2px; border-bottom-width: 4px; min-height: auto; }
-  .book-header-bar { padding: 10px 12px; flex-direction: column; align-items: flex-start; gap: 8px; }
-  .book-header-meta { width: 100%; justify-content: space-between; gap: 6px; }
+  .book-ribbon-bookmark { width: 16px; height: 26px; bottom: -20px; }
+  .book-pages-viewport { border-left-width: 3px; border-right-width: 3px; border-bottom-width: 5px; min-height: auto; }
+  .leaf-top-rule { flex-wrap: wrap; gap: 6px; padding-bottom: 8px; }
   .book-pagination { width: 100%; justify-content: space-between; }
   .book-spread { grid-template-columns: 1fr; min-height: auto; }
   .book-gutter-shadow { display: none; }
-  .parchment-border { inset: 7px; }
-  .book-leaf-left { padding: 20px 18px; border-right: none; border-bottom: 2px dashed rgba(90, 102, 70, 0.35); }
-  .book-plate-visual { min-height: 200px; max-height: 240px; }
-  .book-plate-visual .project-visual { min-height: 200px !important; }
-  .book-hero-img { max-height: 180px; }
-  .book-leaf-right { padding: 20px 18px; }
+  .book-leaf-left { padding: 18px 16px; border-right: none; border-bottom: 2px dashed rgba(90, 102, 70, 0.35); }
+  .book-plate-visual { min-height: 220px; max-height: 260px; }
+  .book-plate-visual .project-visual { min-height: 220px !important; }
+  .book-photo-display { padding: 14px; }
+  .book-hero-img { max-height: 190px; }
+  .book-leaf-right { padding: 18px 16px; }
   .book-title-btn { font-size: 22px; margin-bottom: 6px; }
   .leaf-radio-subtitle { font-size: 12.5px; margin-bottom: 12px; line-height: 1.6; }
   .leaf-specs-panel { gap: 4px; padding: 8px 12px; margin-bottom: 12px; }
@@ -109,10 +105,9 @@
   .leaf-spec-row .spec-value { font-size: 11px; }
   .leaf-tags-list { margin-bottom: 12px; gap: 6px; }
   .leaf-tag { font-size: 9.5px; padding: 3px 7px; }
-  .leaf-actions { flex-direction: column; align-items: stretch; gap: 10px; }
+  .leaf-actions { align-items: stretch; gap: 10px; }
   .book-open-dossier-btn { justify-content: center; }
   .book-bench-deep-link { justify-content: center; }
-  .book-bottom-accent { padding: 8px 14px; flex-direction: column; gap: 6px; text-align: center; }
   .book-binding-thread { display: none; }
   .field-photo-frame { width: 100%; max-width: 250px; }
 

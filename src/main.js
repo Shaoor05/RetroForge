@@ -177,49 +177,14 @@ document.querySelector('#app').innerHTML = `
 
       <!-- Compact Interactive Bench Logbook -->
       <div class="bench-book-container" role="region" aria-label="Bench Radios Logbook" tabindex="0">
-        
-        <!-- Top Book Bookmark Tabs -->
-        <nav class="book-tabs-nav" aria-label="Logbook chapter tabs">
-          ${projects.map((p, idx) => `
-            <button class="book-tab-btn ${idx === 0 ? 'active' : ''}" data-page="${idx}" type="button" aria-selected="${idx === 0}">
-              <span class="tab-index">${p.number}</span>
-              <span class="tab-label">${p.title.split(' ')[0]} ${p.title.split(' ')[1] || ''}</span>
-            </button>
-          `).join('')}
-        </nav>
 
-        <!-- The Book Frame (Leather Hardcover + Brass Corners + Stacked Parchment) -->
+        <!-- The Book Frame (Olive Cloth Hardcover + Bronze Corners + Stacked Pages) -->
         <div class="bench-book-frame">
           <div class="book-corner book-corner-tl" aria-hidden="true"></div>
           <div class="book-corner book-corner-tr" aria-hidden="true"></div>
           <div class="book-corner book-corner-bl" aria-hidden="true"></div>
           <div class="book-corner book-corner-br" aria-hidden="true"></div>
           <div class="book-ribbon-bookmark" aria-hidden="true"></div>
-
-          <!-- Book Header Bar -->
-          <div class="book-header-bar">
-            <div class="book-header-meta">
-              <span class="book-stamp">RETROFORGE LOGBOOK // RF-FOLIO</span>
-              <span class="book-reg">REGISTRY NO. 1968–2026</span>
-            </div>
-            
-            <div class="book-pagination">
-              <button class="book-nav-btn prev-leaf-btn" type="button" aria-label="Previous Leaf">
-                <span class="nav-arrow">←</span>
-                <span>PREV</span>
-              </button>
-              <div class="book-page-indicator">
-                <span>LEAF</span>
-                <strong class="active-page-num">01</strong>
-                <span class="page-sep">/</span>
-                <span class="total-pages-num">${String(projects.length).padStart(2, '0')}</span>
-              </div>
-              <button class="book-nav-btn next-leaf-btn" type="button" aria-label="Next Leaf">
-                <span>NEXT</span>
-                <span class="nav-arrow">→</span>
-              </button>
-            </div>
-          </div>
 
           <!-- Book Pages Viewport (Stacked Paper Edges) -->
           <div class="book-pages-viewport">
@@ -229,18 +194,21 @@ document.querySelector('#app').innerHTML = `
                   
                   <!-- Left Leaf: Brownish Archival Plate -->
                   <div class="book-leaf-left ${p.color}">
-                    <div class="parchment-border" aria-hidden="true">
-                      <span class="p-ornament tl">❦</span>
-                      <span class="p-ornament tr">❦</span>
-                      <span class="p-ornament bl">❦</span>
-                      <span class="p-ornament br">❦</span>
+                    <div class="leaf-top-rule">
+                      <span class="book-stamp">RETROFORGE LOGBOOK // RF-FOLIO</span>
+                      <span class="book-reg">REGISTRY NO. 1968–2026</span>
                     </div>
+
                     <div class="leaf-plate-header">
                       <span class="plate-stamp">PLATE // ${p.code}</span>
                       <span class="plate-cat">${p.decade || 'BENCH LOG'}</span>
                     </div>
 
                     <div class="book-plate-visual">
+                      <span class="crop-mark tl" aria-hidden="true"></span>
+                      <span class="crop-mark tr" aria-hidden="true"></span>
+                      <span class="crop-mark bl" aria-hidden="true"></span>
+                      <span class="crop-mark br" aria-hidden="true"></span>
                       <button class="project-visual ${p.color}" data-project="${p.id}" aria-label="Examine ${p.title}">
                         <div class="project-depth">
                           ${p.heroImage ? `
@@ -264,12 +232,25 @@ document.querySelector('#app').innerHTML = `
 
                   <!-- Right Leaf: Specs & Engineering Log -->
                   <div class="book-leaf-right">
-                    <div class="parchment-border" aria-hidden="true">
-                      <span class="p-ornament tl">❦</span>
-                      <span class="p-ornament tr">❦</span>
-                      <span class="p-ornament bl">❦</span>
-                      <span class="p-ornament br">❦</span>
+                    <div class="leaf-top-rule leaf-top-nav">
+                      <div class="book-pagination">
+                        <button class="book-nav-btn prev-leaf-btn" type="button" aria-label="Previous Leaf">
+                          <span class="nav-arrow">←</span>
+                          <span>PREV</span>
+                        </button>
+                        <div class="book-page-indicator">
+                          <span>LEAF</span>
+                          <strong class="active-page-num">${String(idx + 1).padStart(2, '0')}</strong>
+                          <span class="page-sep">/</span>
+                          <span class="total-pages-num">${String(projects.length).padStart(2, '0')}</span>
+                        </div>
+                        <button class="book-nav-btn next-leaf-btn" type="button" aria-label="Next Leaf">
+                          <span>NEXT</span>
+                          <span class="nav-arrow">→</span>
+                        </button>
+                      </div>
                     </div>
+
                     <div class="leaf-log-header">
                       <span class="leaf-kicker">${p.category} // ${p.code}</span>
                       <span class="leaf-status-tag ${p.isBw ? 'tag-bw' : ''}">${p.isBw ? 'AWAITING TEARDOWN' : 'BENCH ARCHIVE'}</span>
@@ -308,13 +289,6 @@ document.querySelector('#app').innerHTML = `
                 </div>
               </div>
             `).join('')}
-          </div>
-
-          <!-- Bottom Book Footer Accent -->
-          <div class="book-bottom-accent">
-            <span class="book-binding-thread"></span>
-            <span class="book-footer-note">RETROFORGE COMPONENT LOGBOOK · TURN LEAVES WITH ARROWS OR BOOKMARK TABS</span>
-            <span class="book-binding-thread"></span>
           </div>
 
         </div>
@@ -568,8 +542,6 @@ document.querySelectorAll('.hobby-note').forEach(note=>note.addEventListener('tr
 let currentBookPage = 0;
 const totalBookPages = projects.length;
 const bookLeaves = document.querySelectorAll('.book-page-leaf');
-const bookTabBtns = document.querySelectorAll('.book-tab-btn');
-const activePageNum = document.querySelector('.active-page-num');
 
 function goToBookPage(pageIndex, direction = 1) {
   if (pageIndex < 0) pageIndex = totalBookPages - 1;
@@ -580,15 +552,6 @@ function goToBookPage(pageIndex, direction = 1) {
   const nextLeaf = bookLeaves[pageIndex];
 
   currentBookPage = pageIndex;
-
-  bookTabBtns.forEach((btn, idx) => {
-    btn.classList.toggle('active', idx === currentBookPage);
-    btn.setAttribute('aria-selected', String(idx === currentBookPage));
-  });
-
-  if (activePageNum) {
-    activePageNum.textContent = String(currentBookPage + 1).padStart(2, '0');
-  }
 
   if (prevLeaf && nextLeaf && prevLeaf !== nextLeaf) {
     gsap.killTweensOf([prevLeaf, nextLeaf]);
@@ -613,18 +576,12 @@ function goToBookPage(pageIndex, direction = 1) {
   }
 }
 
-bookTabBtns.forEach((btn, idx) => {
-  btn.addEventListener('click', () => {
-    goToBookPage(idx, idx > currentBookPage ? 1 : -1);
-  });
+document.querySelectorAll('.prev-leaf-btn').forEach(btn => {
+  btn.addEventListener('click', () => goToBookPage(currentBookPage - 1, -1));
 });
 
-document.querySelector('.prev-leaf-btn')?.addEventListener('click', () => {
-  goToBookPage(currentBookPage - 1, -1);
-});
-
-document.querySelector('.next-leaf-btn')?.addEventListener('click', () => {
-  goToBookPage(currentBookPage + 1, 1);
+document.querySelectorAll('.next-leaf-btn').forEach(btn => {
+  btn.addEventListener('click', () => goToBookPage(currentBookPage + 1, 1));
 });
 
 document.querySelector('.bench-book-container')?.addEventListener('keydown', (e) => {
