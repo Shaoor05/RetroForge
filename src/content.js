@@ -253,9 +253,9 @@ export const hobbies = [
   },
   {
     id: 'vinyl',
-    title: 'Tape heads & inductors',
-    label: 'MAGNETIC AUDIO / REEL & CASSETTE',
-    text: 'Cracking open inductive cassette adapters and servicing mechanical tape transports. Rebuilding broken strain reliefs, rewiring inductive heads, and keeping analog audio gear alive.',
+    title: 'Oscilloscope & FFT lab',
+    label: 'SIGNAL CAPTURE / TEKTRONIX TBS1102C',
+    text: 'Probing bench waveforms and running real-time FFT spectrum analysis on a 100 MHz Tektronix TBS1102C digital oscilloscope. Inspecting harmonic distortion, local oscillator drift, and audio-stage frequency response.',
   },
 ];
 
@@ -346,15 +346,6 @@ export const benchEquipment = [
     specs: 'Input: 19V DC · Output: 1.25V – 18V Variable · 3A Peak',
     description: 'Steps down the 19V supply to target voltages required by vintage sets: 6.0V DC for the Murphy Mini Master 4, 9V DC for portable superhets, and low-voltage bias rails for Germanium stages.',
     status: 'Calibrated & In Active Service',
-  },
-  {
-    id: 'series-tester',
-    title: 'Series Tester Board (Dim Bulb Limiter)',
-    category: 'MAINS SAFETY & CURRENT LIMITING',
-    origin: 'Custom Hardwood Fabricated Bench Unit',
-    specs: '230V AC Mains · Tungsten Filament Bulbs (40W/60W/100W) · Shuttered Output Socket · Safe Bypass Switch',
-    description: 'A life-saving workbench apparatus that limits catastrophic fault current when powering unknown or repaired vintage radios. Prevents blown transformer windings, destroyed components, and fires.',
-    status: 'Fabrication & Video Build in Documentation',
   },
   {
     id: 'rf-tools',

@@ -40,18 +40,17 @@ document.querySelector('#bench-app').innerHTML = `
       <h1>The Workbench.</h1>
       <p class="bench-hero-lead">
         What sits on the bench, how it is powered, and why vintage superheterodynes matter. 
-        Here is the hardware setup: a salvaged and repaired car cassette battery eliminator delivering a rigid <strong>19.0V DC @ 2.0 Amps</strong> primary power rail, the custom current-limiting <strong>Series Tester Board (Dim Bulb Tester)</strong> to safely resurrect vintage gear without smoke, LM2596 buck regulation, why vintage analog radios are worth rescuing, the atmospheric physics of Medium Wave and Short Wave, and active radio teardown dossiers.
+        Here is the hardware setup: a salvaged and repaired car cassette battery eliminator delivering a rigid <strong>19.0V DC @ 2.0 Amps</strong> primary power rail, LM2596 buck regulation, why vintage analog radios are worth rescuing, the atmospheric physics of Medium Wave and Short Wave, and active radio teardown dossiers.
       </p>
 
       <div class="bench-nav-strip">
         <a href="#power-setup" class="bench-nav-pill"><span>01</span> 19V 2A Power Rail</a>
-        <a href="#series-tester" class="bench-nav-pill"><span>02</span> Series Tester Board</a>
-        <a href="#radio-restorations" class="bench-nav-pill highlight-pill"><span>03</span> Radios Overview</a>
-        <a href="#murphy-dossier" class="bench-nav-pill"><span>04</span> Murphy Mini Master</a>
-        <a href="#philips-dossier" class="bench-nav-pill"><span>05</span> Philips 15A313L</a>
-        <a href="#philips-minor-dossier" class="bench-nav-pill highlight-pill"><span>06</span> Philips Minor 297 <small class="pill-new">NEW</small></a>
-        <a href="#why-radios" class="bench-nav-pill"><span>07</span> Why Vintage Radios?</a>
-        <a href="#mw-sw" class="bench-nav-pill"><span>08</span> What is MW & SW?</a>
+        <a href="#radio-restorations" class="bench-nav-pill highlight-pill"><span>02</span> Radios Overview</a>
+        <a href="#murphy-dossier" class="bench-nav-pill"><span>03</span> Murphy Mini Master</a>
+        <a href="#philips-dossier" class="bench-nav-pill"><span>04</span> Philips 15A313L</a>
+        <a href="#philips-minor-dossier" class="bench-nav-pill highlight-pill"><span>05</span> Philips Minor 297 <small class="pill-new">NEW</small></a>
+        <a href="#why-radios" class="bench-nav-pill"><span>06</span> Why Vintage Radios?</a>
+        <a href="#mw-sw" class="bench-nav-pill"><span>07</span> What is MW & SW?</a>
         <a href="/index.html" class="bench-nav-pill return-pill">← Return to Main Notebook</a>
       </div>
     </section>
@@ -60,7 +59,7 @@ document.querySelector('#bench-app').innerHTML = `
     <section class="section-shell chapter" id="bench-apparatus" style="padding-top:60px;padding-bottom:70px">
       <div class="section-kicker">
         <span>01 / BENCH APPARATUS & POWER INSTRUMENTATION</span>
-        <span>SALVAGED POWER RAILS, BUCK REGULATORS & MAINS LIMITING GEAR</span>
+        <span>SALVAGED POWER RAILS & BUCK REGULATORS</span>
       </div>
 
       <div class="section-heading" style="padding-bottom:10px">
@@ -68,7 +67,7 @@ document.querySelector('#bench-app').innerHTML = `
           Apparatus on the Bench.
         </h2>
         <p class="section-aside" style="max-width:340px">
-          Core workbench power supplies and mains fault protection gear fabricated and rebuilt at RetroForge. Click either card to expand its full build log.
+          Core workbench power supply apparatus rebuilt and regulated at RetroForge. Click the card to expand its full build log.
         </p>
       </div>
 
@@ -314,197 +313,6 @@ document.querySelector('#bench-app').innerHTML = `
               <tr>
                 <td>STATUS</td>
                 <td>Diagnosed, Rewired & Upgraded for Benchtop Power Rail Duties</td>
-              </tr>
-            </table>
-
-            <div class="drawer-collapse-bar">
-              <button type="button" class="btn-collapse-drawer">▲ Collapse Guide</button>
-            </div>
-          </div>
-        </article>
-
-        <!-- CARD 02: Custom Series Tester Board -->
-        <article class="apparatus-card" id="series-tester">
-          <div class="apparatus-header-strip">
-            <span class="apparatus-kicker">APPARATUS 02 // MAINS FAULT PROTECTION</span>
-            <span class="apparatus-badge badge-active">FABRICATED & IN ACTIVE SERVICE</span>
-          </div>
-
-          <div class="apparatus-summary">
-            <div class="summary-media">
-              <img src="/images/shaoor-soldering-bench.jpg" alt="Series Tester Board Assembly Bench" loading="lazy" />
-              <div class="summary-media-tag">PLATE 02 // SERIES CURRENT LIMITER APPARATUS</div>
-            </div>
-
-            <div class="summary-content">
-              <h3>Series Tester Board (Dim Bulb Current Limiter)</h3>
-              <p>
-                The non-negotiable first line of defense before any vintage radio meets 230V mains. When pulling 40- to 60-year-old electronics from scrap, dried filter capacitors and shorted transformer windings will pull tens of amps instantly if connected directly to mains. A series test lamp uses <strong>cold-tungsten positive temperature coefficient (PTC) physics</strong> to harmlessly absorb dead shorts, automatically clamping fault current to safe levels and preventing blown transformers, burnt traces, and fires.
-              </p>
-
-              <div class="summary-chips">
-                <span class="summary-chip">INPUT: <strong>230V AC Mains</strong></span>
-                <span class="summary-chip">BALLAST: <strong>40W / 60W / 100W Tungsten</strong></span>
-                <span class="summary-chip">FUSE: <strong>2A Fast-Blow Ceramic</strong></span>
-                <span class="summary-chip">BYPASS: <strong>Guarded Toggle Switch</strong></span>
-              </div>
-
-              <button type="button" class="dossier-toggle-btn" aria-expanded="false">
-                <span class="toggle-symbol">＋</span>
-                <span class="btn-label">Open Complete Step-by-Step Guide & Photos</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- Expanded Content: Series Tester Board -->
-          <div class="apparatus-expanded-drawer">
-            <div class="guide-header-title">
-              <span class="step-eyebrow">WORKBENCH BUILD LOG // FABRICATION & SAFETY PROCEDURES</span>
-              <h4>Complete Step-by-Step Fabrication Guide</h4>
-            </div>
-
-            <div class="guide-steps-grid">
-              <div class="guide-step-card">
-                <div>
-                  <span class="step-eyebrow">STEP 01 // SUBSTRATE PREPARATION</span>
-                  <h5>Seasoned Hardwood Board Machining</h5>
-                  <p>
-                    Selected a 1-inch thick solid seasoned teakwood baseboard (320mm × 210mm). Timber provides complete electrical insulation from grounded ESD work mats, substantial mechanical mass that stays planted when plugging heavy cords, and natural heat tolerance. Counterbored mounting holes and routed rear wire channels.
-                  </p>
-                </div>
-                <div class="step-field-note">
-                  <strong>SAFETY BASE:</strong> Non-conductive hardwood with 4 rubber vibration pads.
-                </div>
-              </div>
-
-              <div class="guide-step-card">
-                <div>
-                  <span class="step-eyebrow">STEP 02 // HARDWARE MOUNTING</span>
-                  <h5>Porcelain Batten Socket & Shuttered Outlet</h5>
-                  <p>
-                    Mounted a heavy-duty glazed ceramic B22 batten holder (rated 250V/6A). Standard plastic sockets blister and melt when 100W bulbs stay lit under sustained fault conditions; porcelain handles 250°C heat continuously. Installed a safety-shuttered universal 3-pin AC outlet to accept plugs from any vintage radio.
-                  </p>
-                </div>
-                <div class="step-field-note">
-                  <strong>THERMAL LIMIT:</strong> Ceramic holder withstands continuous 100W/150W bulb heat.
-                </div>
-              </div>
-
-              <div class="guide-step-card">
-                <div>
-                  <span class="step-eyebrow">STEP 03 // SERIES CURRENT WIRING</span>
-                  <h5>Live Series Loop & 2A Cartridge Fuse</h5>
-                  <p>
-                    Live mains wire passes first through a panel-mounted 2A fast-acting ceramic cartridge fuse, into the DPST master power switch, and directly into the ceramic lamp holder. The lamp is wired strictly in <em>series</em> with the Live terminal of the output socket. Neutral passes through the switch to the socket, and Earth is solidly bonded.
-                  </p>
-                </div>
-                <div class="step-field-note">
-                  <strong>WIRE SPEC:</strong> 1.5 sq mm fire-retardant copper with dual-wall heat-shrink tubing.
-                </div>
-              </div>
-
-              <div class="guide-step-card">
-                <div>
-                  <span class="step-eyebrow">STEP 04 // BYPASS SAFETY SWITCH</span>
-                  <h5>Guarded Full-Mains Toggle Interlock</h5>
-                  <p>
-                    Wired a heavy-duty SPST toggle switch in parallel across the ceramic bulb socket, protected with an aircraft-style flip guard. In the normal down position, all current must traverse the tungsten bulb. Once the radio is proven free of shorts and idling stably, flipping the guard allows switching to direct unthrottled 230V mains for RF alignment.
-                  </p>
-                </div>
-                <div class="step-field-note">
-                  <strong>INTERLOCK:</strong> Flip-guard prevents accidental switching into full mains mode.
-                </div>
-              </div>
-
-              <div class="guide-step-card">
-                <div>
-                  <span class="step-eyebrow">STEP 05 // CONTINUITY & COLD RESISTANCE TEST</span>
-                  <h5>Bench Verification Before First Power-On</h5>
-                  <p>
-                    Conducted full multimeter continuity checks before plugging into AC mains: confirmed 0.00Ω ground continuity to the Earth pin, verified cold filament resistance (~40Ω with a 100W bulb inserted), and confirmed infinite (&gt;50MΩ) insulation resistance between Live/Neutral and the mounting chassis.
-                  </p>
-                </div>
-                <div class="step-field-note">
-                  <strong>VERIFICATION:</strong> Ground continuity 0.00Ω; zero leakage to chassis.
-                </div>
-              </div>
-            </div>
-
-            <!-- Optical Diagnostics Telemetry -->
-            <div style="margin-top:20px;margin-bottom:28px">
-              <span class="step-eyebrow">OPTICAL TELEMETRY // HOW TO READ THE FILAMENT</span>
-              <h5 style="font-size:22px;color:#3b432e;margin-top:4px;margin-bottom:14px">Filament Glow Diagnostic States</h5>
-
-              <div class="glow-diagnostic-grid">
-                <div class="glow-card alert-ok">
-                  <div class="glow-indicator-head">
-                    <span class="glow-bulb-icon"></span>
-                    <h4>Bright Flash → Dims Down to Faint Ember or Off</h4>
-                  </div>
-                  <p><strong>DIAGNOSIS: EXCELLENT / HEALTHY INRUSH.</strong> The initial flash is normal capacitive charging current filling the power supply reservoir electrolytics. As capacitors reach full DC potential, current drops to quiescent idle. Radio is ready for testing.</p>
-                </div>
-
-                <div class="glow-card alert-short">
-                  <div class="glow-indicator-head">
-                    <span class="glow-bulb-icon"></span>
-                    <h4>Blinding 100% Full Brightness (Sustained)</h4>
-                  </div>
-                  <p><strong>DIAGNOSIS: CATASTROPHIC DEAD SHORT.</strong> The power transformer primary is shorted, the rectifier diodes are punctured, or the main filter capacitor is dead short to ground. Shut down immediately! The series tester saved the radio from total destruction.</p>
-                </div>
-
-                <div class="glow-card">
-                  <div class="glow-indicator-head">
-                    <span class="glow-bulb-icon" style="background:#ff9500;box-shadow:0 0 8px #ff950066"></span>
-                    <h4>Continuous Gentle Dull Orange Glow</h4>
-                  </div>
-                  <p><strong>DIAGNOSIS: NORMAL OPERATING LOAD.</strong> Expected when testing high-tube-count sets or class-A audio stages that draw steady idling current. The filament drops slight voltage, confirming active power draw.</p>
-                </div>
-
-                <div class="glow-card alert-pulsing">
-                  <div class="glow-indicator-head">
-                    <span class="glow-bulb-icon"></span>
-                    <h4>Rhythmic Pulsing / Blinking Filament</h4>
-                  </div>
-                  <p><strong>DIAGNOSIS: MOTORBOATING OR CYCLING PROTECTION.</strong> Common in radios with open-circuit feedback decoupling capacitors (like the Philips 15A313L before repair), causing low-frequency rail oscillation or SMPS hiccup restart cycles.</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="expanded-photo-gallery">
-              <figure class="expanded-photo-plate">
-                <img src="/images/shaoor-soldering-bench.jpg" alt="Shaoor at the bench wiring series safety gear" loading="lazy" />
-                <figcaption>PLATE 02: Point-to-point wiring, dual-wall heat-shrink application, and continuity verification on the RetroForge series test board.</figcaption>
-              </figure>
-            </div>
-
-            <table class="dossier-specs-table">
-              <tr>
-                <td>BASEBOARD</td>
-                <td>Seasoned Solid Teak / Dense Hardwood (320 × 210 × 25 mm)</td>
-              </tr>
-              <tr>
-                <td>LAMP HOLDER</td>
-                <td>Glazed Industrial Porcelain B22 Batten Socket (250V / 6A Continuous Heat)</td>
-              </tr>
-              <tr>
-                <td>BULB COMPLEMENT</td>
-                <td>Genuine Tungsten Filament Incandescent Bulbs: 40W (170mA), 60W (260mA), 100W (435mA)</td>
-              </tr>
-              <tr>
-                <td>OUTPUT OUTLET</td>
-                <td>Heavy-Duty Shuttered 3-Pin Universal AC Socket with Phosphor Bronze Contacts</td>
-              </tr>
-              <tr>
-                <td>PRIMARY FUSE</td>
-                <td>5 × 20 mm Fast-Acting Ceramic Cartridge Fuse (2.0A / 250V)</td>
-              </tr>
-              <tr>
-                <td>BYPASS INTERLOCK</td>
-                <td>250V / 15A SPST Toggle Switch with Aircraft Safety Flip-Cover</td>
-              </tr>
-              <tr>
-                <td>WIRING</td>
-                <td>1.5 sq mm Fire-Retardant Copper with Dual-Wall Adhesive Polyolefin Sleeving</td>
               </tr>
             </table>
 
