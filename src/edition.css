@@ -911,6 +911,26 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   text-transform: uppercase;
 }
 
+.hobby-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+.hobby-card:nth-child(2) {
+  margin-top: 0;
+}
+@media (max-width: 1120px) {
+  .hobby-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .hobby-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .hobby-card.expanded .hobby-note {
   max-height: 260px;
 }

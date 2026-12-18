@@ -257,6 +257,12 @@ export const hobbies = [
     label: 'SIGNAL CAPTURE / TEKTRONIX TBS1102C',
     text: 'Probing bench waveforms and running real-time FFT spectrum analysis on a 100 MHz Tektronix TBS1102C digital oscilloscope. Inspecting harmonic distortion, local oscillator drift, and audio-stage frequency response.',
   },
+  {
+    id: 'spray',
+    title: 'Chassis & bracket finishing',
+    label: 'SURFACE PREP & ENCLOSURE COATING',
+    text: 'Sanding, priming, and spray-coating salvaged metal brackets and enclosure panels with a respirator and protective gloves. Restoring pitted steel hardware so the mechanical build holds up as cleanly as the circuitry inside.',
+  },
 ];
 
 export const benchGallery = [
@@ -300,6 +306,11 @@ export const benchGallery = [
     url: '/images/shaoor-soldering-bench.jpg',
     title: 'Point-to-Point Soldering & Prototyping',
     subtitle: 'Shaoor at the bench wiring custom circuitry with flux smoke & schematic checks.',
+  },
+  {
+    url: '/images/shaoor-spray-painting-chassis.jpg',
+    title: 'Chassis Finishing & Spray Coating',
+    subtitle: 'Shaoor wearing respirator and protective gloves while spray-coating metal brackets and enclosure hardware.',
   },
   {
     url: '/images/murphy-sinus-internal-chassis.jpg',
