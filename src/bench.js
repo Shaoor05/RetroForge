@@ -346,8 +346,8 @@ document.querySelector('#bench-app').innerHTML = `
         <!-- RADIO 01: Murphy Mini Master 4 -->
         <article class="apparatus-card" id="murphy-dossier">
           <div class="apparatus-header-strip">
-            <span class="apparatus-kicker">RADIO 01 // 1968 GERMANIUM SUPERHET</span>
-            <span class="apparatus-badge badge-diag">DIAGNOSING FILTERING STAGES</span>
+            <span class="apparatus-kicker">RADIO 01 // 1968 GERMANIUM SUPERHET · SECOND FIND</span>
+            <span class="apparatus-badge badge-diag">DIAGNOSING "KHURRRRRR" NOISE</span>
           </div>
 
           <div class="apparatus-summary">
@@ -359,19 +359,19 @@ document.querySelector('#bench-app').innerHTML = `
             <div class="summary-content">
               <h3>Murphy Mini Master 4 (1968 Sinus Chassis)</h3>
               <p>
-                A classic late-1960s Indian transistor portable manufactured under licence from Murphy Radio UK. Features a discrete Germanium transistor complement, air-spaced tuning gang capacitor, and the famous high-efficiency Sinus driver. The power supply section tests clean and stable on the bench (delivering solid 6.0V DC with zero rail sag), but degraded decoupling electrolytics are causing DC bias drift, background hum, and suppressing the local oscillator on SW. Currently systematically recapping intermediate filtering stages.
+                My <strong>second radio — and probably the best find so far</strong>. A classic late-1960s Indian transistor portable manufactured under licence from Murphy Radio UK, featuring discrete Germanium stages and the Sinus 3Ω driver. Arrived with <strong>damaged power cables and signs of a previous failed repair attempt</strong> where someone tried to remove and re-solder the leads. Power cables have been replaced and tested using a pair of <strong>Hyper D cells (R20P UM-1U 1.5V D-Battery)</strong>. Current status: powers up, but outputs a continuous <strong>"khurrrrrrrrr"</strong> noise — currently tracing the root cause through the diagnostic checklist below.
               </p>
 
               <div class="summary-chips">
-                <span class="summary-chip">CHASSIS: <strong>Murphy India Sinus</strong></span>
-                <span class="summary-chip">BANDS: <strong>MW (200–550m) & SW (16–60m)</strong></span>
-                <span class="summary-chip">POWER SUPPLY: <strong>6.0V DC Rail (Tested Good)</strong></span>
-                <span class="summary-chip">DRIVER: <strong>3Ω Tropic Proof Alnico</strong></span>
+                <span class="summary-chip">MILESTONE: <strong>2nd Radio · Best Find</strong></span>
+                <span class="summary-chip">BANDS: <strong>MW (200–550m) &amp; SW (16–60m)</strong></span>
+                <span class="summary-chip">CELLS: <strong>Hyper D · R20P UM-1U 1.5V (×2)</strong></span>
+                <span class="summary-chip">STATUS: <strong>Continuous "khurrr" Noise</strong></span>
               </div>
 
               <button type="button" class="dossier-toggle-btn" aria-expanded="false">
                 <span class="toggle-symbol">＋</span>
-                <span class="btn-label">Open Complete Step-by-Step Guide & Photos</span>
+                <span class="btn-label">Open Intake Log, Battery Notes &amp; Possible Problems</span>
               </button>
             </div>
           </div>
@@ -379,61 +379,92 @@ document.querySelector('#bench-app').innerHTML = `
           <!-- Expanded Content: Murphy Mini Master 4 -->
           <div class="apparatus-expanded-drawer">
             <div class="guide-header-title">
-              <span class="step-eyebrow">RESTORATION LOG // COMPONENT-LEVEL DIAGNOSTICS</span>
-              <h4>Complete Step-by-Step Restoration Guide</h4>
+              <span class="step-eyebrow">FIND &amp; POWER LOG // COMPLETED BENCH WORK</span>
+              <h4>Cable Repair, Battery Spec &amp; Current Symptom</h4>
             </div>
 
-            <div class="guide-steps-grid">
-              <div class="guide-step-card">
-                <div>
-                  <span class="step-eyebrow">STEP 01 // TEARDOWN & PRESERVATION</span>
-                  <h5>Casing Separation & Chassis Inspection</h5>
-                  <p>
-                    Extracted the steel chassis from its original fitted leather carrying case. Blew out half a century of accumulated lint and oxidized dust with dry compressed air. Inspected the phenolic paper PCB for stress cracks around mounting screws and verified ferrite rod coil leads are intact.
-                  </p>
-                </div>
-                <div class="step-field-note">
-                  <strong>CHASSIS CONDITION:</strong> Bakelite and leather preserved; phenolic PCB structurally sound.
+            <div class="fault-palettes-grid">
+              <div class="fault-palette-card">
+                <span class="palette-badge olive">FIND 01 // BEST PICK</span>
+                <h5>Second Radio &amp; Probably the Best Find</h5>
+                <p>
+                  Rescued with its classic Murphy India Sinus chassis, dial scale, and leather carrying case intact — easily the standout piece in the collection so far and a huge leap in build quality over modern disposable electronics.
+                </p>
+                <div class="palette-outcome">
+                  <strong>STATUS:</strong> Preserved chassis; active restoration in progress.
                 </div>
               </div>
 
-              <div class="guide-step-card">
-                <div>
-                  <span class="step-eyebrow">STEP 02 // POWER SUPPLY VERIFICATION</span>
-                  <h5>DC Rail Regulation & Isolation Test</h5>
-                  <p>
-                    Connected the chassis battery leads to the bench 19V 2A power rail stepped down to exact 6.0V DC via the LM2596 buck converter. The power supply section tests clean and stable with solid 6.0V DC rail under active resistive load, ruling out transformer or primary power failure.
-                  </p>
-                </div>
-                <div class="step-field-note">
-                  <strong>POWER STATUS:</strong> Primary rail confirmed healthy and stable (6.0V DC).
+              <div class="fault-palette-card">
+                <span class="palette-badge">REPAIR 01 // POWER CABLES</span>
+                <h5>Damaged Cables &amp; Prior Repair Attempt</h5>
+                <p>
+                  The power cables arrived damaged, and somebody had clearly tried to remove and repair the wiring before it reached the bench. Removed the compromised leads and installed fresh replacement wires for the power cable path.
+                </p>
+                <div class="palette-outcome">
+                  <strong>RESULT:</strong> Power cable wires changed and cleanly re-terminated.
                 </div>
               </div>
 
-              <div class="guide-step-card">
-                <div>
-                  <span class="step-eyebrow">STEP 03 // FILTERING RECAP DIAGNOSIS</span>
-                  <h5>Tracing DC Bias Drift & Hum</h5>
-                  <p>
-                    Probing the intermediate frequency (IF) amplifier and audio driver stages revealed severe DC bias drift. Degraded electrolytic decoupling capacitors have dried up, introducing power rail ripple that modulates into audio hum and quenches the local oscillator on Short Wave. Currently desoldering and replacing aged filter electrolytics.
-                  </p>
-                </div>
-                <div class="step-field-note">
-                  <strong>IN PROGRESS:</strong> Systematic recapping of dried stage decoupling capacitors.
+              <div class="fault-palette-card">
+                <span class="palette-badge">POWER 01 // BATTERY CELL SPEC</span>
+                <h5>Hyper D Battery (R20P UM-1U 1.5V) — Pack of 2</h5>
+                <p>
+                  Uses large D-size cells — <strong>Hyper D Battery (R20P UM-1U 1.5V, commonly used in radios, LPG geysers, and torch lights), pack of 2</strong> — to power the portable receiver directly off clean DC without mains ripple.
+                </p>
+                <div class="palette-outcome">
+                  <strong>POWER:</strong> Clean DC battery test confirmed — isolating internal audio/RF noise.
                 </div>
               </div>
 
-              <div class="guide-step-card">
-                <div>
-                  <span class="step-eyebrow">STEP 04 // RF ALIGNMENT & TUNER FLUSH</span>
-                  <h5>Air Gang Cleaning & 455 kHz IF Peaking</h5>
-                  <p>
-                    Cleaned the interleaved brass plates of the air-dielectric variable tuning capacitor with contact cleaner to cure scratchy tuning. Once decoupling recapping is finalized, 455 kHz intermediate frequency transformer cans will be peaked using an RF signal generator and audio output meter.
-                  </p>
+              <div class="fault-palette-card">
+                <span class="palette-badge danger">SYMPTOM // ACTIVE FAULT</span>
+                <h5>Continuous "khurrrrrrrrr" Noise After Power-Up</h5>
+                <p>
+                  After fitting the D cells and replacing the damaged power cable wires, the radio powers on and produces a steady rough <strong>"khurrrrrrrrr"</strong> buzzing/static noise from the speaker rather than clean station audio.
+                </p>
+                <div class="palette-outcome">
+                  <strong>NEXT STEP:</strong> Isolate stage-by-stage (speaker → audio → IF → RF/oscillator).
                 </div>
-                <div class="step-field-note">
-                  <strong>TUNING TARGET:</strong> 455 kHz IF peaking on MW (200–550m) and SW (16–60m).
-                </div>
+              </div>
+            </div>
+
+            <div class="guide-header-title" style="margin-top:26px">
+              <span class="step-eyebrow">DIAGNOSTIC PALETTES // POSSIBLE CAUSES TO CHECK</span>
+              <h4>Possible Problems Behind the "khurrrrrrrrr" Noise</h4>
+            </div>
+
+            <div class="learning-palettes-grid">
+              <div class="learning-palette-card">
+                <span class="palette-badge">CHECK 01 // CAPACITORS</span>
+                <h5>Dried Electrolytic Filter &amp; Decoupling Caps</h5>
+                <p>
+                  55+ year old electrolytics lose capacitance and spike in ESR. Poor decoupling between the audio driver and RF/IF stages lets supply bounce feed back into the speaker as a constant rough rasp, hum, or low-frequency motorboating sound.
+                </p>
+              </div>
+
+              <div class="learning-palette-card">
+                <span class="palette-badge">CHECK 02 // CONTACTS &amp; POT</span>
+                <h5>Oxidized Band Switch &amp; Dirty Volume Pot</h5>
+                <p>
+                  Heavy oxidation inside the MW/SW band selector, wiper track of the volume control, or corroded tuning-gang wiper fingers creates continuous static hash and crackling that mimics a loud "khurrr" background roar.
+                </p>
+              </div>
+
+              <div class="learning-palette-card">
+                <span class="palette-badge">CHECK 03 // GERMANIUM &amp; JOINTS</span>
+                <h5>Leaky Germanium Transistors or Cold Solder</h5>
+                <p>
+                  Vintage germanium transistors drift or develop leakage current with age, generating persistent hiss/rumble even with no signal. Cold or cracked solder joints — especially around areas touched during the earlier failed repair — can also buzz intermittently.
+                </p>
+              </div>
+
+              <div class="learning-palette-card">
+                <span class="palette-badge">CHECK 04 // SPEAKER &amp; EMI</span>
+                <h5>Voice Coil Rub, Battery Contacts or Ambient EMI</h5>
+                <p>
+                  Debris or cone warp inside the Sinus 3Ω speaker causes a raspy rattle; tarnished D-cell spring contacts cause voltage sag under load peaks; and nearby SMPS phone chargers or LED bulbs pump heavy broadband hash straight into the MW ferrite rod aerial.
+                </p>
               </div>
             </div>
 
