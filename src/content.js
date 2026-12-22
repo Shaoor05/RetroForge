@@ -149,8 +149,12 @@ export const projects = [
     decade: '2000s',
     tags: ['DECT 6.0', 'Carbon Keypad Matrix', 'ASIC Baseband', 'Display Flex'],
     color: 'rose',
-    heroImage: '/images/panasonic-phone-teardown.jpg',
+    heroImage: '/images/panasonic-handset-front.jpg',
     images: [
+      {
+        url: '/images/panasonic-handset-front.jpg',
+        caption: 'Panasonic 2.4 GHz Digital Gigarange cordless handset & charging base reference view.',
+      },
       {
         url: '/images/panasonic-phone-teardown.jpg',
         caption: 'Chassis separated into 3 tiers: Rear housing with earpiece driver, central PCB with LCD & keypad carbon contacts matrix, and front faceplate with silicone rubber dome membrane.',

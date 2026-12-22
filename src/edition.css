@@ -856,13 +856,13 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
   transform: scale(1.02) !important;
 }
 
-/* "On the bench" section apparatus photos: warm brownish archival print */
+/* "On the bench" section apparatus plates: subtle archival warmth to keep callouts crisp */
 .book-hero-img {
-  filter: sepia(0.78) contrast(1.1) brightness(0.92) saturate(1.18) hue-rotate(-12deg) !important;
+  filter: sepia(0.16) contrast(1.06) brightness(0.99) !important;
   transition: filter 0.35s ease, transform 0.35s ease;
 }
 .book-plate-visual:hover .book-hero-img {
-  filter: sepia(0.65) contrast(1.14) brightness(0.95) saturate(1.22) hue-rotate(-10deg) !important;
+  filter: sepia(0.08) contrast(1.08) brightness(1.01) !important;
   transform: scale(1.02);
 }
 
