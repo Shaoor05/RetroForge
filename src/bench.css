@@ -996,6 +996,44 @@
     grid-template-columns: 1fr;
     gap: 8px;
   }
+  html, body {
+    overflow-x: clip;
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  .bench-header,
+  .bench-container,
+  .bench-shell,
+  .bench-section {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .bench-nav,
+  .apparatus-header-strip {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .summary-media img {
+    max-height: 260px;
+    object-fit: cover;
+  }
+  table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media (max-width: 480px) {
+  .apparatus-card {
+    padding: 16px 14px;
+  }
+  .apparatus-badge {
+    font-size: 9px;
+  }
 }
 
 

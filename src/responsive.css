@@ -1,16 +1,51 @@
 /* Layout adjustments and responsive typography for RetroForge */
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+img, canvas {
+  max-width: 100%;
+}
+.section-shell {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media(max-width:1280px){
+  .section-shell{padding-left:48px;padding-right:48px}
+  .site-header{padding-left:48px;padding-right:48px}
+  .bench-book-container{max-width:880px}
+}
+
 @media(max-width:1100px){
-  .site-header{padding-left:36px;padding-right:36px;gap:20px}
-  .brand{font-size:26px;gap:12px}
-  .desktop-nav{font-size:13px;gap:20px}
-  .nav-bench-pill{font-size:11px;padding:7px 13px;gap:8px}
-  .nav-contact{font-size:12px;gap:14px}
+  .site-header{padding-left:32px;padding-right:32px;gap:18px}
+  .brand{font-size:26px;gap:10px}
+  .desktop-nav{font-size:12.5px;gap:18px}
+  .nav-bench-pill{font-size:11px;padding:7px 12px;gap:7px}
+  .nav-contact{font-size:12px;gap:12px}
   .contact-body{grid-template-columns:minmax(0,1fr) minmax(260px,.95fr);gap:36px}
-  .contact-content h2{font-size:70px}
-  .correspondence-parallax{max-width:350px}
+  .contact-content h2{font-size:66px}
+  .correspondence-parallax{max-width:340px}
+  .bench-book-container{max-width:100%}
+  .book-leaf-left,.book-leaf-right{padding:18px 20px}
+}
+
+@media(max-width:900px){
+  .section-shell{padding-left:28px;padding-right:28px}
+  .book-spread{grid-template-columns:1fr;min-height:auto}
+  .book-gutter-shadow{display:none}
+  .book-pages-viewport{min-height:auto}
+  .book-leaf-left{padding:22px 20px;border-right:none;border-bottom:2px dashed rgba(90,102,70,.35)}
+  .book-leaf-right{padding:22px 20px}
+  .book-plate-visual{min-height:240px;max-height:300px}
+  .book-plate-visual .project-visual{min-height:240px !important}
+  .book-hero-img{max-height:220px}
+  .book-ribbon-bookmark{bottom:-24px;height:30px;width:18px}
+  .dialog-photo-grid{grid-template-columns:1fr !important}
 }
 
 @media(max-width:760px){
+  .section-shell{padding-left:20px;padding-right:20px}
   /* Keep Bench Pill prominently visible in mobile header */
   .nav-bench-pill{
     display: inline-flex !important;
@@ -24,12 +59,12 @@
   .nav-bench-pill .bench-pill-label{font-size: 10.5px;}
   .nav-bench-pill .bench-pill-tag{display: none;}
 
-  .site-header{padding:16px 20px;min-height:80px;gap:12px}
-  .brand{font-size:clamp(22px,5.8vw,26px);gap:10px}
+  .site-header{padding:14px 20px;min-height:76px;gap:10px}
+  .brand{font-size:clamp(21px,5.6vw,26px);gap:9px;min-width:0}
   .brand-monogram{width:32px;height:38px;font-size:11px;flex-shrink:0}
-  .brand small{font-size:8.5px;letter-spacing:1px;white-space:nowrap}
+  .brand small{font-size:8px;letter-spacing:.9px;white-space:nowrap}
   .nav-contact{display: none;}
-  .menu-toggle{font-size:12px;min-height:40px;min-width:34px;padding:8px 0}
+  .menu-toggle{font-size:12px;min-height:40px;min-width:34px;padding:8px 0;flex-shrink:0}
   
   .hero h1{font-size:clamp(46px,13.4vw,78px);letter-spacing:-1.4px}
   .hero-copy{padding-top:16px}
@@ -143,15 +178,36 @@
   .demo-notice{font-size:9.5px;line-height:1.7}
 }
 
+@media(max-width:480px){
+  .section-shell{padding-left:16px;padding-right:16px}
+  .site-header{padding:12px 16px;gap:8px}
+  .brand small{display:none}
+  .brand-logo-img{width:32px;height:32px}
+  .nav-bench-pill{padding:5px 8px;gap:5px}
+  .nav-bench-pill .bench-pill-label{font-size:10px}
+  .bench-book-frame{padding:6px 6px 10px 6px}
+  .book-leaf-left,.book-leaf-right{padding:14px 12px}
+  .book-plate-visual{min-height:190px;max-height:220px}
+  .book-plate-visual .project-visual{min-height:190px !important}
+  .book-photo-display{padding:10px}
+  .book-hero-img{max-height:165px}
+  .book-stamp,.book-reg{font-size:8.5px;letter-spacing:.5px}
+  .book-nav-btn{padding:5px 9px;font-size:9px;min-height:32px}
+  .book-open-dossier-btn{width:100%;padding:10px 12px;font-size:10px;gap:8px}
+  .contact-upi-block{overflow-wrap:anywhere}
+  .dialog-text{padding:22px 18px}
+  .project-dialog{width:calc(100% - 20px)}
+}
+
 @media(max-width:380px){
-  .site-header{padding-left:16px;padding-right:16px;gap:8px}
-  .brand{font-size:20px;gap:8px}
+  .site-header{padding-left:14px;padding-right:14px;gap:6px}
+  .brand{font-size:19px;gap:7px}
   .brand-monogram{width:28px;height:34px;font-size:10px}
-  .brand small{font-size:7.5px;letter-spacing:.4px}
-  .hero h1{font-size:clamp(42px,13vw,48px)}
+  .hero h1{font-size:clamp(40px,13vw,46px)}
   .hero-footnote{gap:8px;font-size:9.5px}
-  .section-kicker>span:last-child{font-size:9.5px;letter-spacing:.4px}
-  .contact-content h2{font-size:54px}
-  .letter-paper{left:10px;right:10px;padding:18px}
-  .letter-paper strong{font-size:28px}
+  .section-kicker>span:last-child{font-size:9px;letter-spacing:.3px}
+  .contact-content h2{font-size:48px}
+  .letter-paper{left:10px;right:10px;padding:16px}
+  .letter-paper strong{font-size:26px}
+  .field-photo-frame{max-width:100%}
 }
