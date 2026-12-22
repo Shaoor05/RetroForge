@@ -643,26 +643,26 @@ document.querySelector('#bench-app').innerHTML = `
         <article class="apparatus-card" id="philips-minor-dossier">
           <div class="apparatus-header-strip">
             <span class="apparatus-kicker">RADIO 03 // 1970S 2-BAND MAINS SUPERHETERODYNE</span>
-            <span class="apparatus-badge badge-intake">ACQUIRED · INTAKE & PRE-OPENING ASSESSMENT</span>
+            <span class="apparatus-badge badge-intake">PHYSICAL INSPECTION COMPLETE · AWAITING POWER TEST</span>
           </div>
 
           <div class="apparatus-summary">
             <div class="summary-media">
               <img src="/images/philips-minor-297-front.jpg" alt="Philips Minor 297 Two-Band Mains Receiver front faceplate" loading="lazy" />
-              <div class="summary-media-tag">PLATE 06 // PHILIPS MINOR 297 INTAKE</div>
+              <div class="summary-media-tag">PLATE 06 // PHILIPS MINOR 297 INSPECTED</div>
             </div>
 
             <div class="summary-content">
               <h3>Philips Minor 297 Two-Band Mains Receiver (c. 1970s)</h3>
               <p>
-                Recently acquired from a vintage scrap seller: an authentic <strong>Philips Minor 297</strong> two-band mains radio manufactured in India circa the mid-to-late 1970s. The unit is in complete, unrestored condition and is <strong>yet to be opened</strong>. Featuring a 230V AC mains-powered superheterodyne architecture with Medium Wave (MW) and Short Wave (SW) bands, horizontal acoustic loudspeaker grille, and front-panel analog controls for Volume/Power, Band selection, and Station tuning. Below is the full intake dossier, historical context, anticipated internal architecture, and the non-destructive bench protocol prepared for opening and testing.
+                Recently acquired from a vintage scrap seller: an authentic <strong>Philips Minor 297</strong> two-band mains radio manufactured in India circa the mid-to-late 1970s. Initial <strong>physical inspection is complete</strong>; the unit remains unpowered pending internal opening and safety isolation testing. Featuring a 230V AC mains-powered superheterodyne architecture with Medium Wave (MW) and Short Wave (SW) bands, horizontal acoustic loudspeaker grille, and front-panel analog controls for Volume/Power, Band selection, and Station tuning. Below is the intake dossier, historical context, anticipated internal architecture, and the non-destructive bench protocol prepared for testing.
               </p>
 
               <div class="summary-chips">
                 <span class="summary-chip">ORIGIN: <strong>Philips India Ltd. (c. 1970s)</strong></span>
                 <span class="summary-chip">CIRCUIT: <strong>2-Band Superheterodyne (MW/SW)</strong></span>
                 <span class="summary-chip">POWER: <strong>230V AC Mains Operation</strong></span>
-                <span class="summary-chip">STATUS: <strong>Acquired · Yet to be Opened</strong></span>
+                <span class="summary-chip">STATUS: <strong>Physical Inspection Complete</strong></span>
               </div>
 
               <button type="button" class="dossier-toggle-btn" aria-expanded="false">

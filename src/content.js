@@ -15,7 +15,7 @@ export const profile = {
   github: '',
   linkedin: 'https://www.linkedin.com/in/shaoor-ahmad-438473289/',
   location: 'India',
-  status: 'Diagnosing Murphy filtering stages & intake assessment of Philips Minor 297',
+  status: 'Diagnosing Murphy filtering stages & Philips Minor 297 physical inspection complete',
 };
 
 export const projects = [
@@ -107,11 +107,11 @@ export const projects = [
     number: '03',
     code: 'RF-03',
     title: 'Philips Minor 297 Two-Band Mains Receiver',
-    subtitle: 'c. 1970s Indian 2-band superheterodyne mains radio — acquired from scrap, intake & pre-power assessment.',
+    subtitle: 'c. 1970s Indian 2-band superheterodyne mains radio — physical inspection complete, awaiting opening & Series Tester check.',
     category: 'VINTAGE RF / MAINS SUPERHET',
     year: 1975,
     decade: '1970s',
-    tags: ['Philips Minor', '297', '2-Band Mains', 'MW / SW', 'Pre-Teardown'],
+    tags: ['Philips Minor', '297', '2-Band Mains', 'MW / SW', 'Inspected'],
     color: 'ochre',
     heroImage: '/images/philips-minor-297-front.jpg',
     images: [
@@ -128,13 +128,13 @@ export const projects = [
       PowerSupply: '230V AC Mains Operation (Internal Step-Down Transformer)',
       Antenna: 'Internal Ferrite Rod Loopstick (MW) + External Aerial/Earth Terminals (SW)',
       AudioOutput: 'Internal High-Efficiency Permanent Magnet Dynamic Loudspeaker',
-      Status: 'Acquired from scrap; intact chassis awaiting bench isolation & Series Tester check',
+      Status: 'Physical inspection complete; awaiting bench isolation & Series Tester check',
     },
     description: 'Rescued from a vintage scrap seller in uncleaned condition. An authentic 1970s Indian household mains radio featuring a solid horizontal plastic enclosure, acoustic loudspeaker grille, illuminated dial scale, and discrete rotary controls for Volume, Bands, and Station tuning.',
-    challenge: 'Currently completely unpowered and unopened. Powering a 50-year-old AC mains radio directly from 230V wall power without inspection risks catastrophic short-circuit if the power transformer insulation has broken down or if electrolytic filter capacitors have failed short.',
-    approach: 'Bench protocol requires non-destructive intake: first performing chassis external cleaning and back-cover removal, measuring transformer primary cold DC resistance and insulation resistance, followed by initial power-up strictly through the RetroForge Series Tester Board (Dim Bulb Limiter) to safely monitor fault current.',
+    challenge: 'Physical inspection is complete, but the radio remains unpowered. Powering a 50-year-old AC mains radio directly from 230V wall power without internal checks risks catastrophic short-circuit if the power transformer insulation has broken down or if electrolytic filter capacitors have failed short.',
+    approach: 'Bench protocol requires non-destructive intake: next steps are back-cover removal, measuring transformer primary cold DC resistance and insulation resistance, followed by initial power-up strictly through the RetroForge Series Tester Board (Dim Bulb Limiter) to safely monitor fault current.',
     notes: [
-      'Recently acquired from scrap seller — pristine unmolested chassis awaiting opening',
+      'Physical inspection completed — chassis ready for internal bench opening',
       'Non-destructive intake protocol: isolation testing before initial power application',
       'Mandatory first power-up through Series Tester Board to protect internal transformer',
     ],
