@@ -32,6 +32,8 @@ img, canvas {
 
 @media(max-width:900px){
   .section-shell{padding-left:28px;padding-right:28px}
+  .modern-lab-band{padding:48px 0}
+  .modern-lab-inner{grid-template-columns:1fr;gap:30px}
   .book-spread{grid-template-columns:1fr;min-height:auto}
   .book-gutter-shadow{display:none}
   .book-pages-viewport{min-height:auto}
@@ -194,6 +196,9 @@ img, canvas {
   .book-stamp,.book-reg{font-size:8.5px;letter-spacing:.5px}
   .book-nav-btn{padding:5px 9px;font-size:9px;min-height:32px}
   .book-open-dossier-btn{width:100%;padding:10px 12px;font-size:10px;gap:8px}
+  .modern-lab-row{grid-template-columns:52px minmax(0,1fr);gap:8px 10px;padding:14px 14px}
+  .ml-tag{grid-column:2;justify-self:start}
+  .modern-lab-cta{width:100%;justify-content:center}
   .dialog-text{padding:22px 18px}
   .project-dialog{width:calc(100% - 20px)}
 }

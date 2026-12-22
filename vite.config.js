@@ -8,6 +8,7 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         bench: resolve(__dirname, 'bench.html'),
+        lab: resolve(__dirname, 'lab.html'),
       },
       output: {
         manualChunks(id) {
