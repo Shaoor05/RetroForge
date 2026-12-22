@@ -31,7 +31,6 @@ document.querySelector('#app').innerHTML = `
     <nav class="desktop-nav" aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#work">Projects</a>
-      <a href="/lab.html" class="nav-lab-link">Modern Lab ↗</a>
       <a href="#journey">Work & study</a>
       <a href="#off-duty">Field notes</a>
     </nav>
@@ -56,10 +55,6 @@ document.querySelector('#app').innerHTML = `
       <a href="/bench.html" class="mobile-bench-link">
         <span class="mobile-bench-title">The Bench Dossier <span>↗</span></span>
         <span class="mobile-bench-desc">19V 2A DC supply, LM2596 buck & superhet teardowns</span>
-      </a>
-      <a href="/lab.html" class="mobile-bench-link mobile-lab-link">
-        <span class="mobile-bench-title">Modern Lab (Sealed R&amp;D) <span>↗</span></span>
-        <span class="mobile-bench-desc">Smart Battery ML, ESP32-S3, Robo Dog &amp; ByteVision</span>
       </a>
     </div>
     <div class="mobile-nav-kicker">NOTEBOOK SECTIONS</div>
@@ -302,47 +297,6 @@ document.querySelector('#app').innerHTML = `
       <div class="work-footnote">
         <span>TEARDOWN / RECAP / DISCRETE LOGIC</span>
         <span class="sample-label">RETROFORGE BENCH LOGS</span>
-      </div>
-    </section>
-
-    <section class="modern-lab-band" id="modern-lab" aria-labelledby="modern-lab-title">
-      <div class="section-shell modern-lab-inner">
-        <div class="modern-lab-copy">
-          <div class="modern-lab-kicker">
-            <span class="modern-lab-dot" aria-hidden="true"></span>
-            <span>NIGHT BENCH // MODERN R&amp;D INDEX</span>
-          </div>
-          <h2 id="modern-lab-title">Modern builds, <em>kept private.</em></h2>
-          <p>
-            Beyond vintage radios, RetroForge also tracks active R&amp;D across embedded systems, RF tooling, quadruped robotics, and ByteVision 3D enclosure finishing. Full schematics and source remain undisclosed — open the lab for high-level briefs.
-          </p>
-          <a href="/lab.html" class="modern-lab-cta">
-            <span>Enter Modern Lab</span>
-            <span aria-hidden="true">↗</span>
-          </a>
-        </div>
-        <div class="modern-lab-index" aria-label="Modern R&D project index">
-          <a href="/lab.html" class="modern-lab-row">
-            <span class="ml-code">LAB-01</span>
-            <span class="ml-title">Smart Battery Characterisation &amp; Load Response</span>
-            <span class="ml-tag">RESTRICTED</span>
-          </a>
-          <a href="/lab.html" class="modern-lab-row">
-            <span class="ml-code">LAB-02</span>
-            <span class="ml-title">Wi-Fi Packet Analyzer (ESP32-S3)</span>
-            <span class="ml-tag">RESEARCH</span>
-          </a>
-          <a href="/lab.html" class="modern-lab-row">
-            <span class="ml-code">LAB-03</span>
-            <span class="ml-title">Quadruped Robotics Platform (Robo Dog)</span>
-            <span class="ml-tag ml-active">ACTIVE</span>
-          </a>
-          <a href="/lab.html" class="modern-lab-row">
-            <span class="ml-code">LAB-04</span>
-            <span class="ml-title">ByteVision · 3D Modelling &amp; Spray Finishing</span>
-            <span class="ml-tag">NDA</span>
-          </a>
-        </div>
       </div>
     </section>
 
