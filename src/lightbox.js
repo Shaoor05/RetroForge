@@ -11,11 +11,15 @@ export function initLightbox(selector = '.expanded-photo-plate img, .dossier-pho
     overlay.innerHTML = `
       <div class="rf-lightbox-frame">
         <button class="rf-lightbox-close" type="button" aria-label="Close enlarged image">×</button>
+        <button class="rf-lightbox-nav rf-lightbox-prev" type="button" aria-label="Previous image">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
         <div class="rf-lightbox-stage">
-          <button class="rf-lightbox-nav rf-lightbox-prev" type="button" aria-label="Previous image">←</button>
           <img class="rf-lightbox-img" src="" alt="" />
-          <button class="rf-lightbox-nav rf-lightbox-next" type="button" aria-label="Next image">→</button>
         </div>
+        <button class="rf-lightbox-nav rf-lightbox-next" type="button" aria-label="Next image">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
         <div class="rf-lightbox-meta">
           <p class="rf-lightbox-caption"></p>
           <span class="rf-lightbox-counter"></span>

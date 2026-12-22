@@ -120,29 +120,31 @@
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  width: 40px;
-  height: 40px;
+  z-index: 6;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
-  background: rgba(58, 66, 45, 0.88);
+  background: #3a422d;
   color: #f4f0e4;
-  border: 1.5px solid #e6e1d1;
-  font: 18px/1 var(--mono, monospace);
+  border: 2px solid #f2eee3;
   display: grid;
   place-items: center;
   cursor: pointer;
-  transition: background 0.2s ease, opacity 0.2s ease;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.42);
+  transition: background 0.2s ease, transform 0.2s ease;
 }
 
 .rf-lightbox-nav:hover {
   background: #a46545;
+  transform: translateY(-50%) scale(1.07);
 }
 
 .rf-lightbox-prev {
-  left: -20px;
+  left: -24px;
 }
 
 .rf-lightbox-next {
-  right: -20px;
+  right: -24px;
 }
 
 .rf-lightbox-nav[hidden] {
