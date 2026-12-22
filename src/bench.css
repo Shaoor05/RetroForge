@@ -1036,5 +1036,111 @@
   }
 }
 
+/* ==========================================================================
+   FAULT & KEY LEARNING PALETTES (PHILIPS 15A313L FIRST TEARDOWN)
+   ========================================================================== */
+.fault-palettes-grid,
+.learning-palettes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.fault-palette-card,
+.learning-palette-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 18px 20px;
+  background: #f5f1e6;
+  border: 1px solid #c9c3af;
+  border-left: 4px solid #788267;
+  border-radius: 3px;
+  box-shadow: 0 2px 8px rgba(42, 48, 32, 0.06);
+}
+
+.learning-palette-card {
+  background: #eeeadc;
+  border-left-color: #4d5939;
+}
+
+.learning-palette-card.safety-incident-palette {
+  background: #f6ebe6;
+  border-color: #d6a997;
+  border-left: 4px solid #a44933;
+}
+
+.learning-palette-card.working-palette {
+  background: #eaefe2;
+  border-color: #b4c29e;
+  border-left: 4px solid #445a31;
+}
+
+.palette-badge {
+  align-self: flex-start;
+  font: 9px var(--mono);
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 2px;
+  background: #e2dcc9;
+  color: #464f38;
+  border: 1px solid #bfb8a2;
+}
+
+.palette-badge.olive {
+  background: #dfe6d4;
+  color: #364526;
+  border-color: #aebc98;
+}
+
+.palette-badge.danger {
+  background: #a44933;
+  color: #fcf7f4;
+  border-color: #7f3523;
+}
+
+.fault-palette-card h5,
+.learning-palette-card h5 {
+  margin: 2px 0 0;
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #262e1b;
+}
+
+.fault-palette-card p,
+.learning-palette-card p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #485139;
+}
+
+.palette-outcome {
+  margin-top: 4px;
+  padding-top: 9px;
+  border-top: 1px dashed #c8c1ad;
+  font: 10.5px var(--mono);
+  color: #3b462b;
+  line-height: 1.45;
+}
+
+@media (max-width: 760px) {
+  .fault-palettes-grid,
+  .learning-palettes-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .fault-palette-card,
+  .learning-palette-card {
+    padding: 15px 15px;
+  }
+}
+
 
 

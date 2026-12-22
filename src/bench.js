@@ -492,32 +492,32 @@ document.querySelector('#bench-app').innerHTML = `
         <!-- RADIO 02: Philips 15A313L -->
         <article class="apparatus-card" id="philips-dossier">
           <div class="apparatus-header-strip">
-            <span class="apparatus-kicker">RADIO 02 // 1982 DUAL-POWER SUPERHET</span>
-            <span class="apparatus-badge badge-active">RESTORED & ALIGNED</span>
+            <span class="apparatus-kicker">RADIO 02 // FIRST RADIO &amp; FIRST TEARDOWN (1982)</span>
+            <span class="apparatus-badge badge-active">WORKING · TUNING RESTORED</span>
           </div>
 
           <div class="apparatus-summary">
             <div class="summary-media">
               <img src="/images/philips-philetta-front.jpg" alt="Philips 15A313L Philetta Front Panel" loading="lazy" />
-              <div class="summary-media-tag">PLATE 05 // RESTORED FRONT PANEL</div>
+              <div class="summary-media-tag">PLATE 05 // FIRST RADIO TEARDOWN</div>
             </div>
 
             <div class="summary-content">
               <h3>Philips 15A313L Philetta Multi-Band Radio</h3>
               <p>
-                An early-1980s dual-power portable superhet receiver featuring an integrated 230V AC mains step-down transformer and internal DC battery bay, with an auxiliary IC daughterboard and multi-band RF front-end. Arrived dead on AC mains due to fractured secondary transformer leads at the casing hinge; running on battery produced severe audio "motorboating" oscillation. Both faults have been successfully resolved on the bench.
+                My <strong>very first radio and first full teardown</strong> — an early-1980s dual-power portable superhet featuring an internal 230V AC mains transformer, DC battery bay, and auxiliary IC daughterboard. Opened up with four stacked faults: a cardboard piece jamming the tuning line, a damaged power wire, a broken volume pot/on-off switch with zero connections left, and a disconnected tuning PCB gauge / variable capacitor. Tracing power and back-tracing the pot directly from the IC brought tuning back to life — and an accidental shock on live 220V mains cemented why bench safety always comes first.
               </p>
 
               <div class="summary-chips">
-                <span class="summary-chip">CHASSIS: <strong>Philips Dual-Power Portable</strong></span>
+                <span class="summary-chip">MILESTONE: <strong>First Radio &amp; First Teardown</strong></span>
                 <span class="summary-chip">BANDS: <strong>MW / SW1 / SW2 / FM</strong></span>
                 <span class="summary-chip">POWER: <strong>230V AC Mains + DC Battery Bay</strong></span>
-                <span class="summary-chip">STATUS: <strong>Hinge Harness & Motorboating Cured</strong></span>
+                <span class="summary-chip">STATUS: <strong>Working · Tuning Going Fine</strong></span>
               </div>
 
               <button type="button" class="dossier-toggle-btn" aria-expanded="false">
                 <span class="toggle-symbol">＋</span>
-                <span class="btn-label">Open Complete Step-by-Step Guide & Photos</span>
+                <span class="btn-label">Open Fault Palettes, Learnings &amp; Photos</span>
               </button>
             </div>
           </div>
@@ -525,61 +525,92 @@ document.querySelector('#bench-app').innerHTML = `
           <!-- Expanded Content: Philips 15A313L -->
           <div class="apparatus-expanded-drawer">
             <div class="guide-header-title">
-              <span class="step-eyebrow">RESTORATION LOG // FATIGUE REPAIR & RF PEAKING</span>
-              <h4>Complete Step-by-Step Repair Guide</h4>
+              <span class="step-eyebrow">FAULT PALETTES // DIAGNOSED ON FIRST TEARDOWN</span>
+              <h4>Four Physical &amp; Electrical Faults Found Inside</h4>
             </div>
 
-            <div class="guide-steps-grid">
-              <div class="guide-step-card">
-                <div>
-                  <span class="step-eyebrow">STEP 01 // SPLIT CLAMSHELL TEARDOWN</span>
-                  <h5>Disassembly & Hinge Fatigue Tracing</h5>
-                  <p>
-                    Split the two housing halves by removing recessed cabinet screws. Traced the dead mains failure to the rear power transformer secondary leads: decades of opening and closing the clamshell hinge had fatigued and completely severed the copper wiring at the pivot point.
-                  </p>
-                </div>
-                <div class="step-field-note">
-                  <strong>DIAGNOSIS:</strong> Complete copper fatigue fracture at casing pivot joint.
+            <div class="fault-palettes-grid">
+              <div class="fault-palette-card">
+                <span class="palette-badge">FAULT 01 // MECHANICAL</span>
+                <h5>Cardboard Restricting Tuning Line</h5>
+                <p>
+                  A stray piece of cardboard was lodged inside the enclosure, physically blocking and restricting the tuning dial line so the indicator could not travel smoothly across the scale. Clearing the obstruction restored free mechanical travel along the tuning path.
+                </p>
+                <div class="palette-outcome">
+                  <strong>RESULT:</strong> Obstruction cleared — smooth full-scale tuning travel restored.
                 </div>
               </div>
 
-              <div class="guide-step-card">
-                <div>
-                  <span class="step-eyebrow">STEP 02 // REWIRING THE CASING PIVOT</span>
-                  <h5>Flexible Stranded Wire & Stress-Relief Loop</h5>
-                  <p>
-                    Desoldered the severed brittle wires. Resoldered new high-flexibility stranded silicone wire across the hinge pivot, insulated each joint with dual-wall heat-shrink tubing, and engineered a curved stress-relief service loop so future opening and closing cannot place tension on the solder lugs.
-                  </p>
-                </div>
-                <div class="step-field-note">
-                  <strong>REPAIR:</strong> High-flex stranded wiring + stress-relief loop installed.
+              <div class="fault-palette-card">
+                <span class="palette-badge">FAULT 02 // POWER PATH</span>
+                <h5>Damaged Mains / Power Wire</h5>
+                <p>
+                  The power wire was visibly damaged with compromised insulation and broken continuity, preventing safe power delivery. Tracing the entire power path from entry through the transformer and switching nodes identified the exact breaks that had to be repaired and insulated.
+                </p>
+                <div class="palette-outcome">
+                  <strong>RESULT:</strong> Power path traced end-to-end, repaired, and properly re-insulated.
                 </div>
               </div>
 
-              <div class="guide-step-card">
-                <div>
-                  <span class="step-eyebrow">STEP 03 // CURING AUDIO MOTORBOATING</span>
-                  <h5>Replacing Feedback Loop Bypass Capacitor</h5>
-                  <p>
-                    When operated on DC battery, the receiver suffered violent low-frequency "motorboating" audio oscillation. Traced this rail instability to an open-circuit electrolytic bypass capacitor in the audio amplifier feedback loop. Replaced the failed capacitor, instantly restoring clear, undistorted audio across all volume levels.
-                  </p>
-                </div>
-                <div class="step-field-note">
-                  <strong>STABILIZED:</strong> Feedback rail stabilized; motorboating permanently eliminated.
+              <div class="fault-palette-card">
+                <span class="palette-badge">FAULT 03 // AUDIO &amp; SWITCH</span>
+                <h5>Broken Volume Pot &amp; On/Off Switch (No Connections)</h5>
+                <p>
+                  The rotary volume potentiometer with the integrated on/off switch was damaged and left with no connections attached at all. With no schematic on hand, the only way forward was back-tracing the PCB tracks straight from the IC to identify the signal input, variable wiper output, ground leg, and power switch path.
+                </p>
+                <div class="palette-outcome">
+                  <strong>RESULT:</strong> Reconstructed pinout by back-tracing PCB tracks straight to the IC.
                 </div>
               </div>
 
-              <div class="guide-step-card">
-                <div>
-                  <span class="step-eyebrow">STEP 04 // RF COIL PEAKING & TRACKING</span>
-                  <h5>Aligning MW Ferrite Rod & SW Inductors</h5>
-                  <p>
-                    Slid and locked the ferrite loopstick coil position on Medium Wave for maximum signal gain at 600 kHz, then peaked the oscillator trimmer at 1400 kHz. Tuned local oscillator coils across SW1 and SW2 bands for sharp, selective international shortwave reception.
-                  </p>
+              <div class="fault-palette-card">
+                <span class="palette-badge">FAULT 04 // RF FRONT-END</span>
+                <h5>Disconnected Tuning PCB Gauge / Variable Cap</h5>
+                <p>
+                  The tuning PCB gauge / variable capacitor assembly was disconnected from the receiver circuit, preventing station selection and frequency tuning altogether. Re-establishing its proper connections restored front-end tuning response.
+                </p>
+                <div class="palette-outcome">
+                  <strong>RESULT:</strong> Reconnected — tuning is now going fine and the radio works.
                 </div>
-                <div class="step-field-note">
-                  <strong>ALIGNMENT:</strong> Sharp tracking and high sensitivity across MW and SW bands.
-                </div>
+              </div>
+            </div>
+
+            <div class="guide-header-title" style="margin-top:26px">
+              <span class="step-eyebrow">KEY LEARNINGS // FIRST-PRINCIPLES BENCH TAKEAWAYS</span>
+              <h4>What My First Radio Taught Me</h4>
+            </div>
+
+            <div class="learning-palettes-grid">
+              <div class="learning-palette-card">
+                <span class="palette-badge olive">LEARNING 01 // REVERSE TRACING</span>
+                <h5>Back-Tracing the Power Path &amp; Volume Pot to the IC</h5>
+                <p>
+                  Working without a manual forced me to read the physical copper board like a map. Tracing backward from the IC pins revealed exactly how a voltage-divider volume pot works in practice — audio signal enters one end, the opposite leg references ground, and the center wiper feeds a controlled fraction into the IC input. Following each wire systematically made an intimidating mess of disconnected leads logical.
+                </p>
+              </div>
+
+              <div class="learning-palette-card">
+                <span class="palette-badge olive">LEARNING 02 // GROUNDING</span>
+                <h5>Understanding the Grounding Concept</h5>
+                <p>
+                  This teardown made grounding click in the real world rather than on a textbook slide. Seeing how the power section, volume pot reference leg, and signal stages all depend on a shared return path explained why floating or broken ground connections stop a circuit from behaving reliably.
+                </p>
+              </div>
+
+              <div class="learning-palette-card safety-incident-palette">
+                <span class="palette-badge danger">SAFETY INCIDENT // LIVE 220V SHOCK</span>
+                <h5>Shocked While Powering on Live 220V Mains</h5>
+                <p>
+                  While testing the open chassis directly on live 220V mains, I received an electrical shock. It was a sobering first-hand reminder that vintage mains receivers have exposed primary terminals, aged insulation, and zero forgiveness for a single slip. That exact experience is why RetroForge never touches live 220V casually — always unplug before probing, insulate every exposed joint, use one-hand discipline, and power unknown mains sets through a <strong>Series Tester Board (Dim Bulb Limiter)</strong>.
+                </p>
+              </div>
+
+              <div class="learning-palette-card working-palette">
+                <span class="palette-badge olive">MILESTONE // WORKING RESULT</span>
+                <h5>From First Teardown to Working Tuning</h5>
+                <p>
+                  After clearing the cardboard jam, tracing and repairing the power wire, mapping the volume pot back to the IC, and reconnecting the tuning PCB gauge / variable capacitor, <strong>the tuning is going fine and the radio is working</strong> — the exact spark that kicked off RetroForge.
+                </p>
               </div>
             </div>
 
