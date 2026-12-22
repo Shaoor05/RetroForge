@@ -376,7 +376,7 @@ document.querySelector('#bench-app').innerHTML = `
         <article class="apparatus-card" id="murphy-dossier">
           <div class="apparatus-header-strip">
             <span class="apparatus-kicker">RADIO 01 // 1968 GERMANIUM SUPERHET · SECOND FIND</span>
-            <span class="apparatus-badge badge-diag">DIAGNOSING "KHURRRRRR" NOISE</span>
+            <span class="apparatus-badge badge-diag">DIAGNOSING CONTINUOUS NOISE</span>
           </div>
 
           <div class="apparatus-summary">
@@ -388,14 +388,14 @@ document.querySelector('#bench-app').innerHTML = `
             <div class="summary-content">
               <h3>Murphy Mini Master 4 (1968 Sinus Chassis)</h3>
               <p>
-                My <strong>second radio — and probably the best find so far</strong>. A classic late-1960s Indian transistor portable manufactured under licence from Murphy Radio UK, featuring discrete Germanium stages and the Sinus 3Ω driver. Arrived with <strong>damaged power cables and signs of a previous failed repair attempt</strong> where someone tried to remove and re-solder the leads. Power cables have been replaced and tested using a pair of <strong>Hyper D cells (R20P UM-1U 1.5V D-Battery)</strong>. Current status: powers up, but outputs a continuous <strong>"khurrrrrrrrr"</strong> noise — currently tracing the root cause through the diagnostic checklist below.
+                My <strong>second radio — and probably the best find so far</strong>. A classic late-1960s Indian transistor portable manufactured under licence from Murphy Radio UK, featuring discrete Germanium stages and the Sinus 3Ω driver. Arrived with <strong>damaged power cables and signs of a previous failed repair attempt</strong> where someone tried to remove and re-solder the leads. Power cables have been replaced and tested using a pair of <strong>Hyper D cells (R20P UM-1U 1.5V D-Battery)</strong>. Current status: powers up, but outputs <strong>continuous noise</strong> — currently tracing the root cause through the diagnostic checklist below.
               </p>
 
               <div class="summary-chips">
                 <span class="summary-chip">MILESTONE: <strong>2nd Radio · Best Find</strong></span>
                 <span class="summary-chip">BANDS: <strong>MW (200–550m) &amp; SW (16–60m)</strong></span>
                 <span class="summary-chip">CELLS: <strong>Hyper D · R20P UM-1U 1.5V (×2)</strong></span>
-                <span class="summary-chip">STATUS: <strong>Continuous "khurrr" Noise</strong></span>
+                <span class="summary-chip">STATUS: <strong>Continuous Noise</strong></span>
               </div>
 
               <button type="button" class="dossier-toggle-btn" aria-expanded="false">
@@ -448,9 +448,9 @@ document.querySelector('#bench-app').innerHTML = `
 
               <div class="fault-palette-card">
                 <span class="palette-badge danger">SYMPTOM // ACTIVE FAULT</span>
-                <h5>Continuous "khurrrrrrrrr" Noise After Power-Up</h5>
+                <h5>Continuous Noise After Power-Up</h5>
                 <p>
-                  After fitting the D cells and replacing the damaged power cable wires, the radio powers on and produces a steady rough <strong>"khurrrrrrrrr"</strong> buzzing/static noise from the speaker rather than clean station audio.
+                  After fitting the D cells and replacing the damaged power cable wires, the radio powers on and produces steady rough buzzing/static noise from the speaker rather than clean station audio.
                 </p>
                 <div class="palette-outcome">
                   <strong>NEXT STEP:</strong> Isolate stage-by-stage (speaker → audio → IF → RF/oscillator).
@@ -460,7 +460,7 @@ document.querySelector('#bench-app').innerHTML = `
 
             <div class="guide-header-title" style="margin-top:26px">
               <span class="step-eyebrow">DIAGNOSTIC PALETTES // POSSIBLE CAUSES TO CHECK</span>
-              <h4>Possible Problems Behind the "khurrrrrrrrr" Noise</h4>
+              <h4>Possible Problems Behind the Noise</h4>
             </div>
 
             <div class="learning-palettes-grid">
@@ -476,7 +476,7 @@ document.querySelector('#bench-app').innerHTML = `
                 <span class="palette-badge">CHECK 02 // CONTACTS &amp; POT</span>
                 <h5>Oxidized Band Switch &amp; Dirty Volume Pot</h5>
                 <p>
-                  Heavy oxidation inside the MW/SW band selector, wiper track of the volume control, or corroded tuning-gang wiper fingers creates continuous static hash and crackling that mimics a loud "khurrr" background roar.
+                  Heavy oxidation inside the MW/SW band selector, wiper track of the volume control, or corroded tuning-gang wiper fingers creates continuous static hash and crackling across the background noise floor.
                 </p>
               </div>
 
