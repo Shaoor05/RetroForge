@@ -5,6 +5,7 @@ import '@fontsource/manrope/latin-400.css';
 import '@fontsource/manrope/latin-500.css';
 import '@fontsource/ibm-plex-mono/latin-400.css';
 import { profile } from './content.js';
+import { initLightbox } from './lightbox.js';
 import './style.css';
 import './edition.css';
 import './responsive.css';
@@ -1254,6 +1255,9 @@ document.querySelectorAll('.btn-collapse-drawer').forEach(btn => {
     card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   });
 });
+
+// Enable click-to-enlarge full-image lightbox for all gallery & dossier plates
+initLightbox('.expanded-photo-plate img, .dossier-photo-plate img');
 
 // Clicking media preview thumbnail also toggles expansion
 document.querySelectorAll('.summary-media').forEach(media => {

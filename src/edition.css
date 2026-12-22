@@ -287,13 +287,13 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
 .dialog-photo-wrap {
   width: 100%;
   overflow: hidden;
-  background: #282c20;
+  background: #f5f1e6;
 }
 .dialog-photo-wrap img {
   width: 100%;
   height: auto;
-  max-height: 380px;
-  object-fit: cover;
+  max-height: 440px;
+  object-fit: contain;
   display: block;
 }
 .dialog-photo-plate figcaption {

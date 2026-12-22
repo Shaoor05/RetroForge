@@ -1,0 +1,198 @@
+/* ==========================================================================
+   RETROFORGE ARCHIVAL FULL-IMAGE LIGHTBOX
+   Click any plate or bench photograph to view full uncropped resolution.
+   ========================================================================== */
+.rf-lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(24, 28, 20, 0.92);
+  backdrop-filter: blur(8px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease;
+}
+
+.rf-lightbox-backdrop.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.rf-lightbox-frame {
+  position: relative;
+  max-width: min(94vw, 1280px);
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  background: #f2eee3;
+  border: 2px solid #8a9476;
+  border-radius: 3px;
+  padding: 14px 14px 16px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+  transform: scale(0.96);
+  transition: transform 0.22s ease;
+}
+
+.rf-lightbox-backdrop.is-open .rf-lightbox-frame {
+  transform: scale(1);
+}
+
+.rf-lightbox-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ebe6d8;
+  border: 1px solid #c6c0ab;
+  border-radius: 2px;
+  max-width: 100%;
+  max-height: calc(84vh - 86px);
+  overflow: hidden;
+}
+
+.rf-lightbox-img {
+  display: block;
+  max-width: min(90vw, 1220px);
+  max-height: calc(84vh - 90px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.rf-lightbox-img.is-bw {
+  filter: grayscale(100%) contrast(1.12);
+}
+
+.rf-lightbox-meta {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.rf-lightbox-caption {
+  margin: 0;
+  font: 11px/1.5 var(--mono, monospace);
+  color: #3a422d;
+  flex: 1;
+}
+
+.rf-lightbox-counter {
+  font: 10px var(--mono, monospace);
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  color: #6b745b;
+  white-space: nowrap;
+}
+
+.rf-lightbox-close {
+  position: absolute;
+  top: -16px;
+  right: -16px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #3a422d;
+  color: #f4f0e4;
+  border: 2px solid #f2eee3;
+  font: 20px/1 sans-serif;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.rf-lightbox-close:hover {
+  background: #a46545;
+  transform: scale(1.06);
+}
+
+.rf-lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(58, 66, 45, 0.88);
+  color: #f4f0e4;
+  border: 1.5px solid #e6e1d1;
+  font: 18px/1 var(--mono, monospace);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background 0.2s ease, opacity 0.2s ease;
+}
+
+.rf-lightbox-nav:hover {
+  background: #a46545;
+}
+
+.rf-lightbox-prev {
+  left: -20px;
+}
+
+.rf-lightbox-next {
+  right: -20px;
+}
+
+.rf-lightbox-nav[hidden] {
+  display: none;
+}
+
+/* Zoom cursor cue on all enlargeable images */
+.rf-zoomable {
+  cursor: zoom-in !important;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.rf-zoomable:hover {
+  transform: scale(1.012);
+}
+
+@media (max-width: 760px) {
+  .rf-lightbox-backdrop {
+    padding: 12px;
+  }
+  .rf-lightbox-frame {
+    max-width: 96vw;
+    max-height: 92vh;
+    padding: 10px 10px 12px;
+  }
+  .rf-lightbox-img {
+    max-width: 90vw;
+    max-height: calc(86vh - 96px);
+  }
+  .rf-lightbox-close {
+    top: -12px;
+    right: -10px;
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+  }
+  .rf-lightbox-nav {
+    width: 34px;
+    height: 34px;
+    font-size: 16px;
+  }
+  .rf-lightbox-prev {
+    left: 6px;
+  }
+  .rf-lightbox-next {
+    right: 6px;
+  }
+  .rf-lightbox-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}

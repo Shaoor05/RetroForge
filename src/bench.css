@@ -567,8 +567,9 @@
 
 .summary-media img {
   width: 100%;
-  height: 180px;
-  object-fit: cover;
+  height: 190px;
+  object-fit: contain;
+  background: #f5f1e6;
   display: block;
 }
 
@@ -751,9 +752,11 @@
 
 .expanded-photo-plate img {
   width: 100%;
-  height: 260px;
-  object-fit: cover;
+  height: 290px;
+  object-fit: contain;
+  background: #f5f1e6;
   display: block;
+  cursor: zoom-in;
 }
 
 .expanded-photo-plate figcaption {
@@ -1017,7 +1020,7 @@
   }
   .summary-media img {
     max-height: 260px;
-    object-fit: cover;
+    object-fit: contain;
   }
   table {
     display: block;

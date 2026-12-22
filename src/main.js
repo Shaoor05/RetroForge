@@ -10,6 +10,7 @@ import { profile, projects, journey, hobbies, benchGallery } from './content.js'
 import { circuit, illustrations, hobbyArt, notebookArt } from './art.js';
 import { createMotion } from './motion.js';
 import { createLoader } from './loader.js';
+import { initLightbox } from './lightbox.js';
 import './style.css';
 import './edition.css';
 import './responsive.css';
@@ -607,6 +608,8 @@ async function start(){
   }
 }
 start().catch(error=>{loaderController.cancel();console.error('Portfolio initialization failed.',error);});
+
+initLightbox('.dialog-photo-wrap img, .bench-photo-frame img, .field-photo-img');
 
 const sectionObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting)document.querySelectorAll('.desktop-nav a').forEach(a=>a.classList.toggle('active',a.hash===`#${entry.target.id}`));});},{rootMargin:'-20% 0px -55% 0px'});
 document.querySelectorAll('main section').forEach(s=>sectionObserver.observe(s));
