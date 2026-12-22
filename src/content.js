@@ -12,9 +12,8 @@ export const profile = {
   about: "I'm an Electronics & Telecommunication engineering student at Vishwakarma Institute of Information Technology (VIIT) (2023–present). Outside of coursework, I hunt through scrap markets and junkyards for discarded electronics, driven by curiosity about embedded hardware and circuit working principles, documenting it all on RetroForge.",
   philosophy: "I'm not an expert. I'm a few years into a hobby that started with curiosity about what's actually inside these things, and most of what I know I've learned from getting it wrong first. RetroForge is where I document that process — the repairs that worked, the ones that didn't, and the bench apparatus I build along the way.",
   email: 'shaoor.retroforge@gmail.com',
-  upiId: 'shaoor.retroforge@upi',
   github: '',
-  linkedin: '',
+  linkedin: 'https://www.linkedin.com/in/shaoor-ahmad-438473289/',
   location: 'India',
   status: 'Diagnosing Murphy filtering stages & intake assessment of Philips Minor 297',
 };
@@ -257,12 +256,6 @@ export const hobbies = [
     label: 'SIGNAL CAPTURE / TEKTRONIX TBS1102C',
     text: 'Probing bench waveforms and running real-time FFT spectrum analysis on a 100 MHz Tektronix TBS1102C digital oscilloscope. Inspecting harmonic distortion, local oscillator drift, and audio-stage frequency response.',
   },
-  {
-    id: 'spray',
-    title: 'Chassis & bracket finishing',
-    label: 'SURFACE PREP & ENCLOSURE COATING',
-    text: 'Sanding, priming, and spray-coating salvaged metal brackets and enclosure panels with a respirator and protective gloves. Restoring pitted steel hardware so the mechanical build holds up as cleanly as the circuitry inside.',
-  },
 ];
 
 export const benchGallery = [
@@ -306,11 +299,6 @@ export const benchGallery = [
     url: '/images/shaoor-soldering-bench.jpg',
     title: 'Point-to-Point Soldering & Prototyping',
     subtitle: 'Shaoor at the bench wiring custom circuitry with flux smoke & schematic checks.',
-  },
-  {
-    url: '/images/shaoor-spray-painting-chassis.jpg',
-    title: 'Chassis Finishing & Spray Coating',
-    subtitle: 'Shaoor wearing respirator and protective gloves while spray-coating metal brackets and enclosure hardware.',
   },
   {
     url: '/images/murphy-sinus-internal-chassis.jpg',

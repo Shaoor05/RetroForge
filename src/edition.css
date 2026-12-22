@@ -913,14 +913,14 @@ html{scroll-padding-top:calc(var(--header-height,101px) + 20px)}
 
 .hobby-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
   align-items: start;
 }
 .hobby-card:nth-child(2) {
   margin-top: 0;
 }
-@media (max-width: 1120px) {
+@media (max-width: 960px) {
   .hobby-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }

@@ -194,7 +194,6 @@ img, canvas {
   .book-stamp,.book-reg{font-size:8.5px;letter-spacing:.5px}
   .book-nav-btn{padding:5px 9px;font-size:9px;min-height:32px}
   .book-open-dossier-btn{width:100%;padding:10px 12px;font-size:10px;gap:8px}
-  .contact-upi-block{overflow-wrap:anywhere}
   .dialog-text{padding:22px 18px}
   .project-dialog{width:calc(100% - 20px)}
 }

@@ -327,7 +327,7 @@ document.querySelector('#app').innerHTML = `
       <div class="section-kicker"><span>04 / FIELD NOTES</span><span>SALVAGE / AUDIO / LESSONS</span></div>
       <div class="section-heading">
         <h2 id="hobbies-title"><span class="heading-line">Away from</span><span class="heading-line">the soldering iron.</span></h2>
-        <p class="section-aside">A scrap hunt, street mentorship, oscilloscope FFT, and chassis finishing.<br/>Lift a card for the notes.</p>
+        <p class="section-aside">A scrap hunt, street mentorship, and oscilloscope FFT.<br/>Lift a card for the notes.</p>
       </div>
       <div class="hobby-grid">
         ${hobbies.map((h,i) => `
@@ -356,14 +356,6 @@ document.querySelector('#app').innerHTML = `
           <div class="contact-actions">
             <a class="contact-compose" href="mailto:${profile.email}?subject=${encodeURIComponent(`Hello ${profile.firstName} - RetroForge`)}">Write an email</a>
             <button class="copy-email" aria-label="Copy email address">Copy address</button>
-          </div>
-          <div class="contact-upi-block">
-            <span class="eyebrow">OPTIONAL SUPPORT / BENCH PARTS FUND</span>
-            <div class="upi-box">
-              <span class="upi-label">UPI ID</span>
-              <span class="upi-val">${profile.upiId}</span>
-              <button class="copy-upi" aria-label="Copy UPI ID">Copy UPI</button>
-            </div>
           </div>
           <span class="contact-note">RETROFORGE INBOX & JUNK INTAKE // HARDWARE WORKSHOP</span>
           ${profile.github || profile.linkedin ? `<div class="contact-socials">${profile.github ? `<a href="${profile.github}" target="_blank" rel="noopener noreferrer">GitHub</a>` : ''}${profile.linkedin ? `<a href="${profile.linkedin}" target="_blank" rel="noopener noreferrer">LinkedIn</a>` : ''}</div>` : ''}
@@ -510,17 +502,6 @@ document.querySelectorAll('.copy-email').forEach(button=>button.addEventListener
     clearTimeout(button.copyTimer);
     button.copyTimer=setTimeout(()=>{button.textContent=button.dataset.label;button.classList.remove('copied');},2200);
   }catch{toast(profile.email);}
-}));
-
-document.querySelectorAll('.copy-upi').forEach(button=>button.addEventListener('click',async()=>{
-  try{
-    await navigator.clipboard.writeText(profile.upiId);
-    toast('UPI ID copied: ' + profile.upiId);
-    button.dataset.label ||= button.textContent;
-    button.textContent='Copied';button.classList.add('copied');
-    clearTimeout(button.copyTimer);
-    button.copyTimer=setTimeout(()=>{button.textContent=button.dataset.label;button.classList.remove('copied');},2200);
-  }catch{toast(profile.upiId);}
 }));
 
 let instrument;
