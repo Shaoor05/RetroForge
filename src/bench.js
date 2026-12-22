@@ -89,25 +89,54 @@ document.querySelector('#bench-app').innerHTML = `
             <div class="summary-content">
               <h3>Prestige Car Cassette Battery Eliminator (19V DC Salvage → 6V & 12V 2A Bench Supply)</h3>
               <p>
-                Rescued from a scrap market junk bin: an authentic <strong>Original Prestige Car Cassette Battery Eliminator (2 Amps)</strong> with steel casing, pilot lamp, fuse holder, and 6V / 12V selector toggle. During initial bench testing, the secondary was delivering a high <strong>19.0V DC</strong> unloaded because the transformer secondary was wired directly to the diode bridge, completely bypassing the 6V / 12V selector switch. Below is the full diagnostic investigation, the mathematical explanation of the 19V peak, and the step-by-step rebuild into a regulated 6V & 12V 2A bench power supply.
+                Rescued from a scrap market junk bin: an authentic <strong>Original Prestige Car Cassette Battery Eliminator (2 Amps)</strong> with steel casing, pilot lamp, fuse holder, and 6V / 12V selector toggle. Opened it up to find the <strong>transformer secondary disconnected and wired straight past both the switch and the fuse</strong> — causing <strong>no 6V or 12V output</strong> and a raw <strong>19.0V DC</strong> unloaded reading. Fixing the secondary wiring restored safe 6V / 12V selection.
               </p>
 
               <div class="summary-chips">
                 <span class="summary-chip">INPUT: <strong>230V AC Mains (50 Hz)</strong></span>
+                <span class="summary-chip">FOUND FAULT: <strong>Switch &amp; Fuse Bypassed</strong></span>
                 <span class="summary-chip">RAW OUTPUT: <strong>19.0V DC (Unloaded Peak)</strong></span>
-                <span class="summary-chip">SWITCH: <strong>6V / 12V Selector</strong></span>
-                <span class="summary-chip">BENCH TARGET: <strong>Clean 6.0V & 12.0V @ 2.0A</strong></span>
+                <span class="summary-chip">STATUS: <strong>Secondary Fixed · 6V / 12V Restored</strong></span>
               </div>
 
               <button type="button" class="dossier-toggle-btn" aria-expanded="false">
                 <span class="toggle-symbol">＋</span>
-                <span class="btn-label">Open Complete Step-by-Step Guide & Photos</span>
+                <span class="btn-label">Open Fault Palettes, 19V Math &amp; Photos</span>
               </button>
             </div>
           </div>
 
           <!-- Expanded Content: 19V 2A Power Supply -->
           <div class="apparatus-expanded-drawer">
+            <div class="guide-header-title">
+              <span class="step-eyebrow">TEARDOWN PALETTES // FIRST DOUBT, BYPASS FAULT &amp; FIX</span>
+              <h4>What I Found Inside &amp; How It Clicked</h4>
+            </div>
+
+            <div class="fault-palettes-grid" style="margin-bottom:26px">
+              <div class="fault-palette-card">
+                <span class="palette-badge danger">FAULT 01 // BYPASSED PROTECTION</span>
+                <h5>Secondary Disconnected — Bypassed Switch &amp; Fuse</h5>
+                <p>
+                  Inside the steel enclosure, the transformer secondary was disconnected from its proper path and directly wired past <strong>both the 6V/12V selector switch and the fuse</strong>. That defeated the fuse protection entirely and caused <strong>no proper 6V or 12V output</strong>.
+                </p>
+                <div class="palette-outcome">
+                  <strong>FIX:</strong> Secondary wiring corrected through both the fuse and selector switch.
+                </div>
+              </div>
+
+              <div class="fault-palette-card">
+                <span class="palette-badge olive">FIRST DOUBT // REAL LEARNING</span>
+                <h5>"How Is Just a Capacitor Making DC?"</h5>
+                <p>
+                  At first glance I only spotted the big filter capacitor and genuinely wondered <em>how a single capacitor could turn AC into DC</em>. Tracing deeper under the wiring revealed the <strong>rectifier diode circuit soldered directly in line</strong> — converting AC to pulsing DC first, while the capacitor simply smooths and holds the peak voltage.
+                </p>
+                <div class="palette-outcome">
+                  <strong>AHA MOMENT:</strong> Diodes rectify AC → DC; capacitor smooths it to peak voltage.
+                </div>
+              </div>
+            </div>
+
             <!-- Bench Diagnostics Q&A Cards -->
             <div class="guide-header-title">
               <span class="step-eyebrow">BENCH DIAGNOSTICS & FAULT LOG // SHORT Q&A CARDS</span>
