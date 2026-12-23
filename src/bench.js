@@ -26,6 +26,7 @@ document.querySelector('#bench-app').innerHTML = `
       <a href="#radio-restorations">Vintage Radios</a>
       <a href="#why-radios">Why Radios</a>
       <a href="#mw-sw">MW vs SW</a>
+      <a href="/modern.html">Modern Works ↗</a>
     </nav>
     <a href="/index.html#contact" class="nav-contact">Contact <span>05</span></a>
   </header>

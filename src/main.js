@@ -44,6 +44,9 @@ document.querySelector('#app').innerHTML = `
       <span class="bench-pill-dot" aria-hidden="true"></span>
       <span class="bench-pill-label">THE BENCH ↗</span>
     </a>
+    <a href="/modern.html" class="nav-bench-pill" style="background:linear-gradient(135deg,#355b80 0%,#223f5c 100%);border-color:#2b4f73;" aria-label="Open Modern Works Ongoing Projects">
+      <span class="bench-pill-label">MODERN WORKS ↗</span>
+    </a>
     <a href="#contact" class="nav-contact">Contact / Intake <span>05</span></a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">Menu</button>
   </header>
@@ -56,6 +59,10 @@ document.querySelector('#app').innerHTML = `
       <a href="/bench.html" class="mobile-bench-link">
         <span class="mobile-bench-title">The Bench Dossier <span>↗</span></span>
         <span class="mobile-bench-desc">19V 2A DC supply, LM2596 buck & superhet teardowns</span>
+      </a>
+      <a href="/modern.html" class="mobile-bench-link" style="margin-top:8px;border-top:1px dashed #cfd7be;padding-top:8px;">
+        <span class="mobile-bench-title">Modern Works <span>↗</span></span>
+        <span class="mobile-bench-desc">Ongoing embedded, PCB &amp; telemetry projects</span>
       </a>
     </div>
     <div class="mobile-nav-kicker">NOTEBOOK SECTIONS</div>

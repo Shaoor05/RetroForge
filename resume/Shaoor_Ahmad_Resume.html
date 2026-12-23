@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shaoor Ahmad — Hardware, Electronics &amp; RF Engineering Resume</title>
+    <style>
+      :root {
+        --ink: #1c201a;
+        --muted: #4b5246;
+        --accent: #4c5838;
+        --rule: #cfd4c6;
+        --bg: #f6f4ee;
+        --paper: #ffffff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 28px 16px 48px;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        font-size: 10.2pt;
+        line-height: 1.42;
+      }
+
+      .toolbar {
+        max-width: 820px;
+        margin: 0 auto 14px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      .btn-print {
+        background: var(--accent);
+        color: #fff;
+        border: 0;
+        padding: 8px 16px;
+        border-radius: 4px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      .btn-print:hover {
+        opacity: 0.92;
+      }
+
+      .page {
+        max-width: 820px;
+        margin: 0 auto;
+        background: var(--paper);
+        padding: 36px 44px;
+        box-shadow: 0 6px 28px rgba(28, 32, 26, 0.08);
+      }
+
+      header {
+        border-bottom: 2px solid var(--accent);
+        padding-bottom: 10px;
+        margin-bottom: 12px;
+      }
+
+      h1 {
+        margin: 0 0 4px;
+        font-size: 22pt;
+        font-weight: 700;
+        letter-spacing: -0.3px;
+        color: var(--ink);
+      }
+
+      .role-line {
+        font-size: 10.5pt;
+        font-weight: 600;
+        color: var(--accent);
+        margin-bottom: 5px;
+      }
+
+      .contact-line {
+        font-size: 9.2pt;
+        color: var(--muted);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 12px;
+      }
+
+      .contact-line a {
+        color: var(--ink);
+        text-decoration: none;
+        border-bottom: 1px dotted var(--rule);
+      }
+
+      section {
+        margin-bottom: 12px;
+      }
+
+      h2 {
+        font-size: 10.5pt;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.9px;
+        color: var(--accent);
+        border-bottom: 1px solid var(--rule);
+        padding-bottom: 2px;
+        margin: 0 0 7px;
+      }
+
+      p {
+        margin: 0 0 6px;
+      }
+
+      .entry {
+        margin-bottom: 8px;
+      }
+
+      .entry-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        font-weight: 700;
+        font-size: 10pt;
+      }
+
+      .entry-sub {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        font-size: 9.3pt;
+        color: var(--muted);
+        font-style: italic;
+        margin-bottom: 3px;
+      }
+
+      .date {
+        font-weight: 500;
+        font-style: normal;
+        font-size: 9pt;
+        color: var(--muted);
+        white-space: nowrap;
+      }
+
+      ul {
+        margin: 2px 0 0 16px;
+        padding: 0;
+      }
+
+      li {
+        margin-bottom: 2.5px;
+      }
+
+      .skills-list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .skills-list li {
+        margin-bottom: 3px;
+      }
+
+      .placeholder {
+        background: #fff4cc;
+        padding: 0 3px;
+        border-radius: 2px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 9pt;
+      }
+
+      @media print {
+        @page {
+          size: A4;
+          margin: 11mm 13mm;
+        }
+        body {
+          background: #fff;
+          padding: 0;
+          font-size: 9.6pt;
+          line-height: 1.36;
+        }
+        .toolbar {
+          display: none;
+        }
+        .page {
+          max-width: none;
+          padding: 0;
+          box-shadow: none;
+        }
+        .placeholder {
+          background: transparent;
+          padding: 0;
+        }
+        a {
+          border-bottom: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar">
+      <span>Update the highlighted placeholders (<span class="placeholder">[...]</span>) in this file, then click Print / Save as PDF.</span>
+      <button class="btn-print" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+
+    <main class="page">
+      <header>
+        <h1>Shaoor Ahmad</h1>
+        <div class="role-line">Hardware, Electronics &amp; RF Engineering</div>
+        <div class="contact-line">
+          <span>Pune, India</span>
+          <span>&bull;</span>
+          <span class="placeholder">[+91-XXXXXXXXXX]</span>
+          <span>&bull;</span>
+          <a href="mailto:shaoor.retroforge@gmail.com">shaoor.retroforge@gmail.com</a>
+          <span>&bull;</span>
+          <a href="https://www.linkedin.com/in/shaoor-ahmad-438473289/">linkedin.com/in/shaoor-ahmad-438473289</a>
+          <span>&bull;</span>
+          <a href="https://github.com/Shaoor05/RetroForge">github.com/Shaoor05/RetroForge</a>
+        </div>
+      </header>
+
+      <section>
+        <h2>Summary</h2>
+        <p>
+          Electronics &amp; Telecommunication Engineering undergraduate (VIIT, 2023&ndash;Present) with hands-on experience in component-level circuit diagnostics, superheterodyne RF receivers, linear-to-buck bench power supply reconstruction, and oscilloscope FFT analysis. Founder of <strong>RetroForge</strong>, a technical hardware archive documenting real-world fault tracing and schematic-less reverse engineering.
+        </p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="entry">
+          <div class="entry-head">
+            <span>Vishwakarma Institute of Information Technology (VIIT), Pune</span>
+            <span class="date">2023 &ndash; Present (Expected 2027)</span>
+          </div>
+          <div class="entry-sub">
+            <span>B.Tech in Electronics &amp; Telecommunication Engineering</span>
+            <span class="date"><span class="placeholder">[CGPA: X.XX / 10.0]</span></span>
+          </div>
+          <ul>
+            <li><strong>Coursework:</strong> Analog Circuit Design, Digital Systems, Signals &amp; Communications, RF Fundamentals, Microcontrollers.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <ul class="skills-list">
+          <li><strong>Test &amp; Measurement:</strong> Tektronix TBS1102C 100 MHz Digital Oscilloscope (FFT Spectrum Analysis, Dual-Channel Probing), Digital Multimeter (Continuity, Isolation, Cold DC Resistance), 10&Omega; 50W Dummy Load Burn-In Testing.</li>
+          <li><strong>Analog, Power &amp; RF:</strong> Superheterodyne Receiver Architecture, 455 kHz IF Stages, Ferrite Rod &amp; Local Oscillator Alignment, Bridge Rectification, Low-ESR Filtering, LM2596 Buck Regulation, Discrete Germanium &amp; Audio Stages.</li>
+          <li><strong>Repair &amp; Prototyping:</strong> Schematic-less Back-Tracing, Point-to-Point &amp; Through-Hole Soldering, PCB Trace Bridging, Electrolytic Recapping, Electro-Mechanical Servicing, JavaScript / HTML5 / CSS3 / Git.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Hardware &amp; RF Engineering Projects</h2>
+
+        <div class="entry">
+          <div class="entry-head">
+            <span>Salvaged 19V 2A Linear-to-Buck Bench Power Supply</span>
+            <span class="date">RetroForge Lab</span>
+          </div>
+          <ul>
+            <li>Rescued an abandoned Prestige 2A car cassette battery eliminator; diagnosed a 19.0V DC unloaded peak anomaly and identified a miswired transformer secondary bypassing the 6V/12V selector toggle.</li>
+            <li>Rewired multi-tapped secondary windings, bridged fractured PCB traces, upgraded reservoir filtering to low-ESR 2200&micro;F/35V electrolytics, and integrated an LM2596 buck converter with a 10-turn precision cermet potentiometer for clean 6.0V &amp; 12.0V @ 2.0A output (&lt;15 mV RMS ripple under a 45-minute 10&Omega; 50W dummy load).</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <span>Philips 15A313L Philetta Multi-Band Radio Restoration</span>
+            <span class="date">1982 Dual-Power Superhet</span>
+          </div>
+          <ul>
+            <li>Executed a full clamshell teardown without schematics; cleared tuning-cord obstructions, reconnected the variable capacitor gauge, and repaired damaged power wiring.</li>
+            <li>Manually back-traced a disconnected volume potentiometer and integrated power switch directly to the audio/IF IC pins, restoring grounding integrity and MW/SW1/SW2/FM reception.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <span>Oscilloscope Signal Capture &amp; FFT Harmonic Analysis</span>
+            <span class="date">Tektronix TBS1102C</span>
+          </div>
+          <ul>
+            <li>Performed real-time FFT spectrum analysis (Hamming window, dBV RMS) and dual-channel time-domain probing on a 100 MHz Tektronix TBS1102C to evaluate harmonic distortion, oscillator drift, and audio-stage frequency response.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <span>Murphy Mini Master 4 Superheterodyne Diagnostics</span>
+            <span class="date">1968 Germanium Receiver</span>
+          </div>
+          <ul>
+            <li>Replaced damaged power cabling from a prior failed repair on a 1968 Murphy India Sinus 3&Omega; chassis (MW/SW); powered via R20P 1.5V D-cells and structured stage-by-stage noise isolation across the audio driver, 455 kHz IF cans, and local oscillator.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <span>Panasonic DECT 6.0 Cordless Handset Teardown</span>
+            <span class="date">1.9 GHz Telephony</span>
+          </div>
+          <ul>
+            <li>Disassembled 3-tier handset architecture (driver housing, LCD/ASIC baseband PCB, elastomeric keypad); restored oxidized carbon pill contacts with 99% isopropyl alcohol and verified 32&Omega; earpiece transducer continuity.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Experience &amp; Leadership</h2>
+        <div class="entry">
+          <div class="entry-head">
+            <span>Founder &amp; Hardware Documenter &mdash; RetroForge</span>
+            <span class="date">2026 &ndash; Present</span>
+          </div>
+          <ul>
+            <li>Built an open hardware engineering notebook and web archive documenting vintage RF teardowns, bench power rebuilds, and component-level failure analysis.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-head">
+            <span>Independent Scrap Salvage &amp; Street Workshop Mentorship</span>
+            <span class="date">2024 &ndash; Present</span>
+          </div>
+          <ul>
+            <li>Practiced hands-on fault diagnostics alongside a veteran roadside electronics technician, bridging academic E&amp;TC coursework with real-world troubleshooting across 1960s&ndash;2000s hardware.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
