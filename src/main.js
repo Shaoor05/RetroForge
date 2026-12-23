@@ -44,9 +44,6 @@ document.querySelector('#app').innerHTML = `
       <span class="bench-pill-dot" aria-hidden="true"></span>
       <span class="bench-pill-label">THE BENCH ↗</span>
     </a>
-    <a href="/modern.html" class="nav-bench-pill" aria-label="Open Ongoing Projects">
-      <span class="bench-pill-label">PROJECTS ↗</span>
-    </a>
     <a href="#contact" class="nav-contact">Contact / Intake <span>05</span></a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">Menu</button>
   </header>
@@ -59,10 +56,6 @@ document.querySelector('#app').innerHTML = `
       <a href="/bench.html" class="mobile-bench-link">
         <span class="mobile-bench-title">The Bench Dossier <span>↗</span></span>
         <span class="mobile-bench-desc">19V 2A DC supply, LM2596 buck & superhet teardowns</span>
-      </a>
-      <a href="/modern.html" class="mobile-bench-link" style="margin-top:8px;border-top:1px dashed #cfd7be;padding-top:8px;">
-        <span class="mobile-bench-title">Ongoing Projects <span>↗</span></span>
-        <span class="mobile-bench-desc">ESP32-C3 QuadBot, firmware &amp; bench learnings</span>
       </a>
     </div>
     <div class="mobile-nav-kicker">NOTEBOOK SECTIONS</div>
