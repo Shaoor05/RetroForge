@@ -34,8 +34,20 @@ const featuredProject = {
     {
       issue: 'ISSUE 02 // WI-FI CONNECTION FAILURE',
       detail:
-        'Onboard ESP32-C3 Wi-Fi failed to initialize or hold a stable link at default transmit power under load.',
-      fix: 'FIX: Reduced Wi-Fi TX power to 8 dBm, stabilizing RF startup and wireless telemetry.',
+        'Onboard ESP32-C3 Wi-Fi AP failed to initialize or hold a stable link at default transmit power under load.',
+      fix: 'FIX: Reduced Wi-Fi TX power (5–8.5 dBm via WiFi.setTxPower), stabilizing AP startup and web control.',
+    },
+    {
+      issue: 'FIRMWARE 03 // STAGGERED SERVO ATTACH & IN-RUSH CONTROL',
+      detail:
+        'Attaching all 4 MG90 servos simultaneously causes a combined startup current surge. Staggering attach() + HOME homing by 250 ms per leg eliminates boot brownouts.',
+      fix: 'LEARNED: Staggered 250 ms servo initialization + 50 Hz hardware PWM timer allocation.',
+    },
+    {
+      issue: 'FIRMWARE 04 // COSINE EASE-IN/OUT & NON-BLOCKING HTTP',
+      detail:
+        'Implemented 66 Hz cosine gait interpolation (0.5 * (1 - cos(t * PI))) with server.handleClient() inside moveSmooth() so torque ramps gently and STOP commands stay responsive mid-step.',
+      fix: 'LEARNED: Cosine trajectory smoothing + 1k/2k divider on 5V HC-SR04 ECHO to protect 3.3V GPIO.',
     },
   ],
   tags: ['ESP32-C3', 'MG90 Servos', 'HC-SR04', '470µF VIN Decoupling', 'Wi-Fi 8 dBm', '3D-Printed Chassis'],
