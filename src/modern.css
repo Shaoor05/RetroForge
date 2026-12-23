@@ -869,6 +869,63 @@ h1, h2, h3, h4, p {
   }
 }
 
+/* Collapsible Project Drawer */
+.project-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  background: var(--steel-pill);
+  border: 1px solid #b8c9da;
+  border-radius: 4px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+  color: var(--slate-ink);
+  align-self: flex-start;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.project-toggle-btn:hover {
+  background: var(--steel-deep);
+  border-color: var(--steel-deep);
+  color: #ffffff;
+}
+
+.project-collapsible-drawer {
+  display: none;
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px dashed var(--steel-line);
+}
+
+.featured-project-wrap.is-expanded .project-collapsible-drawer {
+  display: block;
+}
+
+.drawer-collapse-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 18px;
+}
+
+.btn-collapse-palettes {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.8px;
+  padding: 7px 14px;
+  border-radius: 4px;
+  background: var(--steel-pill);
+  border: 1px solid #b8c9da;
+  color: var(--slate-ink);
+}
+
+.btn-collapse-palettes:hover {
+  background: var(--steel-deep);
+  color: #ffffff;
+}
+
 /* Learning Palettes — matching retroforge.me/bench clearance, fonts & card structure */
 .learning-palettes-section {
   margin-top: 34px;

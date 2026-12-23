@@ -44,7 +44,7 @@ document.querySelector('#app').innerHTML = `
       <span class="bench-pill-dot" aria-hidden="true"></span>
       <span class="bench-pill-label">THE BENCH ↗</span>
     </a>
-    <a href="/modern.html" class="nav-bench-pill" style="background:linear-gradient(135deg,#355b80 0%,#223f5c 100%);border-color:#2b4f73;" aria-label="Open Ongoing Projects">
+    <a href="/modern.html" class="nav-bench-pill" aria-label="Open Ongoing Projects">
       <span class="bench-pill-label">PROJECTS ↗</span>
     </a>
     <a href="#contact" class="nav-contact">Contact / Intake <span>05</span></a>

@@ -199,60 +199,71 @@ document.querySelector('#modern-app').innerHTML = `
         <p>Current builds actively in progress at RetroForge — separate from the vintage radio restoration archive.</p>
       </div>
 
-      <article class="featured-project-card">
-        <div class="featured-project-media">
-          <img src="${featuredProject.image}" alt="${featuredProject.imageAlt}" loading="lazy" />
-        </div>
-
-        <div class="featured-project-body">
-          <div class="ongoing-card-top">
-            <span class="ongoing-code">${featuredProject.code}</span>
-            <span class="ongoing-status">${featuredProject.status}</span>
+      <div class="featured-project-wrap" id="learnings">
+        <article class="featured-project-card" style="margin-bottom:0">
+          <div class="featured-project-media">
+            <img src="${featuredProject.image}" alt="${featuredProject.imageAlt}" loading="lazy" />
           </div>
 
-          <h3>${featuredProject.title}</h3>
-          <p>${featuredProject.summary}</p>
+          <div class="featured-project-body">
+            <div class="ongoing-card-top">
+              <span class="ongoing-code">${featuredProject.code}</span>
+              <span class="ongoing-status">${featuredProject.status}</span>
+            </div>
 
-          <div class="ongoing-specs">
-            ${featuredProject.specs
+            <h3>${featuredProject.title}</h3>
+            <p>${featuredProject.summary}</p>
+
+            <div class="ongoing-specs">
+              ${featuredProject.specs
+                .map(
+                  (s) => `
+                <div class="ongoing-spec-item">
+                  <span>${s.label}</span>
+                  <strong>${s.value}</strong>
+                </div>
+              `
+                )
+                .join('')}
+            </div>
+
+            <div class="ongoing-tags">
+              ${featuredProject.tags.map((t) => `<span>${t}</span>`).join('')}
+            </div>
+
+            <button type="button" class="project-toggle-btn" id="project-toggle-btn" aria-expanded="false">
+              <span class="toggle-symbol">＋</span>
+              <span class="btn-label">Open Bench Learnings &amp; Debug Palettes</span>
+            </button>
+          </div>
+        </article>
+
+        <div class="project-collapsible-drawer">
+          <div class="learning-palettes-head">
+            <span class="learning-palettes-kicker">BENCH PALETTES // FAULTS, FIXES &amp; HOW IT CLICKED</span>
+            <h3>What Failed &amp; How It Clicked</h3>
+          </div>
+
+          <div class="fault-palettes-grid">
+            ${featuredProject.learnings
               .map(
-                (s) => `
-              <div class="ongoing-spec-item">
-                <span>${s.label}</span>
-                <strong>${s.value}</strong>
+                (item) => `
+              <div class="fault-palette-card">
+                <span class="palette-badge ${item.badgeType === 'danger' ? 'danger' : item.badgeType === 'olive' ? 'olive' : ''}">${item.badge}</span>
+                <h5>${item.title}</h5>
+                <p>${item.body}</p>
+                <div class="palette-outcome">
+                  <strong>${item.outcomeLabel}</strong> ${item.outcomeText}
+                </div>
               </div>
             `
               )
               .join('')}
           </div>
 
-          <div class="ongoing-tags">
-            ${featuredProject.tags.map((t) => `<span>${t}</span>`).join('')}
+          <div class="drawer-collapse-row">
+            <button type="button" class="btn-collapse-palettes" id="btn-collapse-palettes">▲ Collapse Learnings</button>
           </div>
-        </div>
-      </article>
-
-      <div class="learning-palettes-section" id="learnings">
-        <div class="learning-palettes-head">
-          <span class="learning-palettes-kicker">BENCH PALETTES // FAULTS, FIXES &amp; HOW IT CLICKED</span>
-          <h3>What Failed &amp; How It Clicked</h3>
-        </div>
-
-        <div class="fault-palettes-grid">
-          ${featuredProject.learnings
-            .map(
-              (item) => `
-            <div class="fault-palette-card">
-              <span class="palette-badge ${item.badgeType === 'danger' ? 'danger' : item.badgeType === 'olive' ? 'olive' : ''}">${item.badge}</span>
-              <h5>${item.title}</h5>
-              <p>${item.body}</p>
-              <div class="palette-outcome">
-                <strong>${item.outcomeLabel}</strong> ${item.outcomeText}
-              </div>
-            </div>
-          `
-            )
-            .join('')}
         </div>
       </div>
 
@@ -418,3 +429,31 @@ function drawMiniScope() {
   requestAnimationFrame(drawMiniScope);
 }
 drawMiniScope();
+
+// Collapsible Ongoing Project Drawer
+const projectWrap = document.querySelector('.featured-project-wrap');
+const projectToggleBtn = document.getElementById('project-toggle-btn');
+const collapsePalettesBtn = document.getElementById('btn-collapse-palettes');
+
+function setProjectExpanded(expanded) {
+  if (!projectWrap || !projectToggleBtn) return;
+  projectWrap.classList.toggle('is-expanded', expanded);
+  projectToggleBtn.setAttribute('aria-expanded', String(expanded));
+  const label = projectToggleBtn.querySelector('.btn-label');
+  const symbol = projectToggleBtn.querySelector('.toggle-symbol');
+  if (label) label.textContent = expanded ? 'Hide Bench Learnings & Debug Palettes' : 'Open Bench Learnings & Debug Palettes';
+  if (symbol) symbol.textContent = expanded ? '−' : '＋';
+}
+
+if (projectToggleBtn && projectWrap) {
+  projectToggleBtn.addEventListener('click', () => {
+    setProjectExpanded(!projectWrap.classList.contains('is-expanded'));
+  });
+}
+
+if (collapsePalettesBtn && projectWrap) {
+  collapsePalettesBtn.addEventListener('click', () => {
+    setProjectExpanded(false);
+    projectWrap.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+}
