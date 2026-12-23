@@ -869,6 +869,113 @@ h1, h2, h3, h4, p {
   }
 }
 
+/* Learning Palettes — matching retroforge.me/bench clearance, fonts & card structure */
+.learning-palettes-section {
+  margin-top: 34px;
+}
+
+.learning-palettes-head {
+  margin-bottom: 16px;
+}
+
+.learning-palettes-kicker {
+  display: block;
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 1.2px;
+  color: var(--slate-muted);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.learning-palettes-head h3 {
+  font-family: var(--serif);
+  font-size: clamp(28px, 3vw, 36px);
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--slate-ink);
+}
+
+.fault-palettes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.fault-palette-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 18px 20px;
+  background: var(--ice-card);
+  border: 1px solid var(--steel-line);
+  border-left: 4px solid var(--steel);
+  border-radius: 3px;
+  box-shadow: 0 2px 8px rgba(20, 37, 56, 0.05);
+}
+
+.palette-badge {
+  align-self: flex-start;
+  font: 9px var(--mono);
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 2px;
+  background: #e1e9f1;
+  color: #244769;
+  border: 1px solid #c0d0e0;
+}
+
+.palette-badge.olive {
+  background: #dfe6d4;
+  color: #364526;
+  border-color: #aebc98;
+}
+
+.palette-badge.danger {
+  background: #a44933;
+  color: #fcf7f4;
+  border-color: #7f3523;
+}
+
+.fault-palette-card h5 {
+  margin: 2px 0 0;
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--slate-ink);
+}
+
+.fault-palette-card p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--slate-body);
+}
+
+.palette-outcome {
+  margin-top: 4px;
+  padding-top: 9px;
+  border-top: 1px dashed var(--steel-line);
+  font: 10.5px var(--mono);
+  color: var(--steel-deep);
+  line-height: 1.45;
+}
+
+@media (max-width: 760px) {
+  .fault-palettes-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .fault-palette-card {
+    padding: 15px 15px;
+  }
+}
+
 /* Lab & Stack Grid */
 .stack-grid {
   display: grid;

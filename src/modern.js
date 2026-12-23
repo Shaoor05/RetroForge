@@ -26,28 +26,36 @@ const featuredProject = {
   ],
   learnings: [
     {
-      issue: 'ISSUE 01 // ESP32-C3 BROWNOUT & BURNOUT RESET',
-      detail:
-        'Excessive transient current draw from the MG90 servos during leg actuation dragged down the supply rail and triggered ESP32-C3 brownout/burnout instability.',
-      fix: 'FIX: Attached dual 470µF electrolytic filter capacitors across the VIN rails to absorb servo inrush spikes.',
+      badge: 'FAULT 01 // SERVO BROWNOUT',
+      badgeType: 'danger',
+      title: 'ESP32-C3 Burnout & Reset Under MG90 Load',
+      body: 'Excessive transient current draw from the four MG90 servos during leg actuation pulled down the supply rail, triggering ESP32-C3 brownout resets and burnout risk.',
+      outcomeLabel: 'FIX:',
+      outcomeText: 'Attached dual 470µF electrolytic filter capacitors across the VIN rails to buffer inrush spikes.',
     },
     {
-      issue: 'ISSUE 02 // WI-FI CONNECTION FAILURE',
-      detail:
-        'Onboard ESP32-C3 Wi-Fi AP failed to initialize or hold a stable link at default transmit power under load.',
-      fix: 'FIX: Reduced Wi-Fi TX power (5–8.5 dBm via WiFi.setTxPower), stabilizing AP startup and web control.',
+      badge: 'FIX 02 // WI-FI TX POWER',
+      badgeType: 'olive',
+      title: 'Wi-Fi Not Working at Default Transmit Power',
+      body: 'The onboard ESP32-C3 Wi-Fi AP failed to initialize or hold a stable connection at default TX power when servos were wired.',
+      outcomeLabel: 'FIX:',
+      outcomeText: 'Switched Wi-Fi TX power to 8 dBm (5–8.5 dBm via WiFi.setTxPower), restoring reliable AP control.',
     },
     {
-      issue: 'FIRMWARE 03 // STAGGERED SERVO ATTACH & IN-RUSH CONTROL',
-      detail:
-        'Attaching all 4 MG90 servos simultaneously causes a combined startup current surge. Staggering attach() + HOME homing by 250 ms per leg eliminates boot brownouts.',
-      fix: 'LEARNED: Staggered 250 ms servo initialization + 50 Hz hardware PWM timer allocation.',
+      badge: 'FIRMWARE 03 // STARTUP SURGE',
+      badgeType: 'olive',
+      title: 'Staggered Servo Attach to Tame Boot Current',
+      body: 'Attaching all four servos at once causes a combined locked-rotor surge. Staggering servo.attach() and homing by 250 ms per leg keeps startup smooth.',
+      outcomeLabel: 'LEARNED:',
+      outcomeText: '250 ms staggered initialization + dedicated 50 Hz ESP32PWM timers across pins 4–7.',
     },
     {
-      issue: 'FIRMWARE 04 // COSINE EASE-IN/OUT & NON-BLOCKING HTTP',
-      detail:
-        'Implemented 66 Hz cosine gait interpolation (0.5 * (1 - cos(t * PI))) with server.handleClient() inside moveSmooth() so torque ramps gently and STOP commands stay responsive mid-step.',
-      fix: 'LEARNED: Cosine trajectory smoothing + 1k/2k divider on 5V HC-SR04 ECHO to protect 3.3V GPIO.',
+      badge: 'FIRMWARE 04 // SMOOTH GAIT & GPIO',
+      badgeType: 'default',
+      title: 'Cosine Easing & 3.3V Ultrasonic Divider',
+      body: 'Using 66 Hz cosine ease-in/out interpolation with server.handleClient() inside moveSmooth() reduces torque jerk while keeping STOP commands responsive.',
+      outcomeLabel: 'AHA MOMENT:',
+      outcomeText: 'Smooth ramps cut mechanical current spikes; 1k + 2k divider protects 3.3V ECHO GPIO from 5V.',
     },
   ],
   tags: ['ESP32-C3', 'MG90 Servos', 'HC-SR04', '470µF VIN Decoupling', 'Wi-Fi 8 dBm', '3D-Printed Chassis'],
@@ -55,41 +63,18 @@ const featuredProject = {
 
 const ongoingProjects = [];
 
-const labStack = [
-  {
-    index: 'STACK // 01',
-    title: 'Embedded & Firmware',
-    text: 'Bare-metal C/C++, hardware timers, ADC/DMA pipelines, I2C/SPI/UART peripheral bring-up, and deterministic control loops.',
-  },
-  {
-    index: 'STACK // 02',
-    title: 'PCB & Power Design',
-    text: 'KiCad schematic capture, multi-layer mixed-signal layout, synchronous buck converters, and low-noise linear post-regulation.',
-  },
-  {
-    index: 'STACK // 03',
-    title: 'Signal & Bench Test',
-    text: '100 MHz Tektronix TBS1102C oscilloscope probing, FFT harmonic analysis, dummy-load thermal soak tests, and logic tracing.',
-  },
-  {
-    index: 'STACK // 04',
-    title: 'Telemetry & Tooling',
-    text: 'Python data capture, browser-based WebGL/Canvas instrument interfaces, and structured engineering documentation.',
-  },
-];
-
 document.querySelector('#modern-app').innerHTML = `
   <header class="modern-header">
     <div class="modern-header-inner">
       <a class="modern-brand" href="/index.html" aria-label="RetroForge home">
         <img src="/images/retroforge-logo.png" alt="RetroForge Lab Logo" class="modern-brand-logo" />
-        <span class="modern-brand-text">retroforge<small>MODERN WORKS // ${profile.name.toUpperCase()}</small></span>
+        <span class="modern-brand-text">retroforge<small>ONGOING PROJECTS // ${profile.name.toUpperCase()}</small></span>
       </a>
 
-      <nav class="modern-pill-nav" aria-label="Modern Works navigation">
-        <a href="#about">About</a>
-        <a href="#ongoing">Ongoing</a>
-        <a href="#stack">Lab &amp; Stack</a>
+      <nav class="modern-pill-nav" aria-label="Projects navigation">
+        <a href="#about">Overview</a>
+        <a href="#ongoing">Projects</a>
+        <a href="#learnings">Learnings</a>
         <a href="/index.html">The Notebook</a>
         <a href="/bench.html" class="nav-workbench-cta">
           <span class="nav-cta-dot" aria-hidden="true"></span>
@@ -97,14 +82,14 @@ document.querySelector('#modern-app').innerHTML = `
         </a>
       </nav>
 
-      <a href="/index.html#contact" class="modern-contact-link">Contact / Collab <span>04</span></a>
+      <a href="/index.html#contact" class="modern-contact-link">Contact <span>04</span></a>
       <button type="button" class="modern-menu-toggle" aria-expanded="false" aria-label="Open menu">Menu</button>
     </div>
 
     <nav class="modern-mobile-nav" aria-label="Mobile navigation">
-      <a href="#about">About Modern Works</a>
+      <a href="#about">Overview</a>
       <a href="#ongoing">Ongoing Projects</a>
-      <a href="#stack">Lab &amp; Stack</a>
+      <a href="#learnings">Bench Learnings</a>
       <a href="/index.html">← The Notebook (Main)</a>
       <a href="/bench.html">The Bench Dossier ↗</a>
     </nav>
@@ -115,12 +100,12 @@ document.querySelector('#modern-app').innerHTML = `
       <div>
         <div class="hero-eyebrow-pill">
           <span>⚙</span>
-          <span>MODERN PROJECTS &amp; EXPERIMENTAL LAB // ${profile.name.toUpperCase()}</span>
+          <span>ONGOING PROJECTS &amp; BENCH LEARNINGS // ${profile.name.toUpperCase()}</span>
         </div>
 
         <h1 class="modern-hero-title" id="modern-hero-title">
           Built on the<br />
-          <span class="modern-underline-wrap">modern workbench.<svg class="modern-underline-svg" viewBox="0 0 420 18" preserveAspectRatio="none" aria-hidden="true"><path d="M4 11 C80 3, 180 15, 290 7 C345 4, 385 11, 416 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+          <span class="modern-underline-wrap">workbench.<svg class="modern-underline-svg" viewBox="0 0 420 18" preserveAspectRatio="none" aria-hidden="true"><path d="M4 11 C80 3, 180 15, 290 7 C345 4, 385 11, 416 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>
         </h1>
 
         <div class="dossier-hero-card">
@@ -130,24 +115,24 @@ document.querySelector('#modern-app').innerHTML = `
           <span class="bracket br" aria-hidden="true"></span>
 
           <div class="dossier-card-meta">
-            <span>DOSSIER NO. 04 // MODERN WORKS</span>
-            <span>VIIT · EMBEDDED SYSTEMS &amp; ACTIVE BUILDS</span>
+            <span>DOSSIER NO. 04 // ONGOING PROJECTS</span>
+            <span>VIIT · EMBEDDED &amp; HARDWARE BUILDS</span>
           </div>
 
           <div class="dossier-card-body">
             <p>
-              <strong>RetroForge Modern Works</strong> is the active engineering wing of ${profile.name} — dedicated to <strong>ongoing modern hardware prototypes, embedded systems, custom PCBs, and signal telemetry</strong> rather than vintage salvage.
+              <strong>RetroForge</strong> ongoing builds by ${profile.name} — a simple, open record of <strong>current hardware, robotics, and microcontroller projects</strong> alongside the real faults and fixes learned along the way.
             </p>
             <p>
-              Exploring the intersection of physical electronics and intelligent firmware: programmable power controllers, mixed-signal board layouts, FFT instrumentation, and real-time bench telemetry experiments.
+              Focused on what actually happens on the bench: servo brownouts, power-rail decoupling, Wi-Fi TX tuning, and embedded firmware iteration.
             </p>
           </div>
 
           <div class="dossier-pill-row">
-            <span class="dossier-pill">✦ EMBEDDED</span>
-            <span class="dossier-pill">⚙ HARDWARE</span>
-            <span class="dossier-pill">❖ FIRMWARE</span>
-            <span class="dossier-pill">⚡ TELEMETRY</span>
+            <span class="dossier-pill">ESP32-C3</span>
+            <span class="dossier-pill">SERVOS &amp; GAIT</span>
+            <span class="dossier-pill">POWER RAILS</span>
+            <span class="dossier-pill">FIRMWARE</span>
           </div>
         </div>
 
@@ -205,13 +190,13 @@ document.querySelector('#modern-app').innerHTML = `
 
     <section class="modern-section" id="ongoing">
       <div class="modern-kicker">
-        <span>01 / ACTIVE WORKBENCH TRACKS</span>
-        <span>ONGOING EMBEDDED, PCB &amp; TELEMETRY BUILDS</span>
+        <span>01 / ONGOING PROJECTS</span>
+        <span>ACTIVE HARDWARE &amp; FIRMWARE BUILDS</span>
       </div>
 
       <div class="modern-section-head">
         <h2>Ongoing Projects.</h2>
-        <p>Current modern hardware, robotics, and firmware builds actively in development at RetroForge — separate from the vintage radio restoration archive.</p>
+        <p>Current builds actively in progress at RetroForge — separate from the vintage radio restoration archive.</p>
       </div>
 
       <article class="featured-project-card">
@@ -241,30 +226,39 @@ document.querySelector('#modern-app').innerHTML = `
               .join('')}
           </div>
 
-          <div class="debug-log-box">
-            <div class="debug-log-header">BENCH LEARNINGS // HARDWARE &amp; RF DEBUG LOG</div>
-            ${featuredProject.learnings
-              .map(
-                (item) => `
-              <div class="debug-entry">
-                <span class="debug-entry-title">${item.issue}</span>
-                <p>${item.detail}</p>
-                <span class="debug-fix-badge">${item.fix}</span>
-              </div>
-            `
-              )
-              .join('')}
-          </div>
-
           <div class="ongoing-tags">
             ${featuredProject.tags.map((t) => `<span>${t}</span>`).join('')}
           </div>
         </div>
       </article>
 
+      <div class="learning-palettes-section" id="learnings">
+        <div class="learning-palettes-head">
+          <span class="learning-palettes-kicker">BENCH PALETTES // FAULTS, FIXES &amp; HOW IT CLICKED</span>
+          <h3>What Failed &amp; How It Clicked</h3>
+        </div>
+
+        <div class="fault-palettes-grid">
+          ${featuredProject.learnings
+            .map(
+              (item) => `
+            <div class="fault-palette-card">
+              <span class="palette-badge ${item.badgeType === 'danger' ? 'danger' : item.badgeType === 'olive' ? 'olive' : ''}">${item.badge}</span>
+              <h5>${item.title}</h5>
+              <p>${item.body}</p>
+              <div class="palette-outcome">
+                <strong>${item.outcomeLabel}</strong> ${item.outcomeText}
+              </div>
+            </div>
+          `
+            )
+            .join('')}
+        </div>
+      </div>
+
       ${
         ongoingProjects.length
-          ? `<div class="ongoing-grid">
+          ? `<div class="ongoing-grid" style="margin-top:26px">
         ${ongoingProjects
           .map(
             (proj) => `
@@ -298,32 +292,6 @@ document.querySelector('#modern-app').innerHTML = `
           : ''
       }
     </section>
-
-    <section class="modern-section" id="stack" style="border-bottom:0">
-      <div class="modern-kicker">
-        <span>02 / LAB &amp; STACK</span>
-        <span>TOOLS, ECAD &amp; MEASUREMENT WORKFLOW</span>
-      </div>
-
-      <div class="modern-section-head">
-        <h2>Modern Workbench Stack.</h2>
-        <p>The hardware design, firmware, and test instrumentation workflow behind ongoing RetroForge builds.</p>
-      </div>
-
-      <div class="stack-grid">
-        ${labStack
-          .map(
-            (item) => `
-          <div class="stack-card">
-            <span class="stack-index">${item.index}</span>
-            <h3>${item.title}</h3>
-            <p>${item.text}</p>
-          </div>
-        `
-          )
-          .join('')}
-      </div>
-    </section>
   </main>
 
   <footer class="modern-footer">
@@ -331,7 +299,7 @@ document.querySelector('#modern-app').innerHTML = `
       <img src="/images/retroforge-logo.png" alt="RetroForge Lab Logo" />
       <span>retroforge</span>
     </a>
-    <span>${profile.name.toUpperCase()} // MODERN WORKS &amp; ONGOING LAB</span>
+    <span>${profile.name.toUpperCase()} // ONGOING PROJECTS &amp; BENCH LEARNINGS</span>
     <div class="modern-footer-links">
       <a href="/index.html">The Notebook</a>
       <a href="/bench.html">The Bench (Vintage)</a>
